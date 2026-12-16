@@ -7,3 +7,13 @@
 - Pacing: the story moves faster than the explainer; the explainer uses big simple visuals (icebergs, meters, checklists).
 - Use HyperFrames registry blocks (captions, charts, transitions) and our case-file kit; check frames before the final render.
 - QC: watch at 1x on a phone frame; cut any second that you would skip.
+
+## Fast cinematic mode (owner's direction, 16 Dec, the DEFAULT from now on)
+- No slow narration videos. Benchmark: Lore Konnect (see benchmarks.md).
+- A new shot every 1.5-3 s. Never hold a static frame more than 3 s.
+- Camera: low and high angles, Dutch tilts, push-ins, whip pans, over-the-shoulder, extreme close-ups on eyes and hands; each beat gets a different angle of the set.
+- Transitions: diagonal wipes, whip-pan blur, match cuts on motion, zoom-through-object; a whoosh on every transition.
+- Narration: fast, punchy, 3.0-3.5 words per second, no pauses longer than 0.3 s except before the punchline.
+- Big centred word-by-word captions (2-3 words on screen), the key word coloured.
+- Characters: our signature puppet cast (round heads, dot eyes, big expressions) in detailed, realistic 3D Indian sets (Three.js scene pipeline + Playwright render).
+- Format priority: 45-60 s vertical Shorts first (views + subs), plus a 6-8 min long version that reuses the same assets.
