@@ -1,0 +1,45 @@
+PUPPET KIT PROMPTS · EP 1 (paste into ChatGPT with your character sheet attached)
+
+STEP 1 - PASTE FIRST
+I am making a 2D cut-out puppet animation. Use the attached character sheet for faces, hair and clothes, but draw everything in a FLAT 2D PAPER-CUTOUT style (clean flat colours, soft paper shading, no 3D render, no shadows on the background). Every image must be on a SOLID FLAT BRIGHT GREEN background (#00FF00), every piece clearly separated with green space around it, nothing overlapping, nothing touching, no text, no labels, no watermark. Draw large and centred. I will send one request at a time.
+
+STEP 2 - BODY PARTS (one image per character; replace NAME and description)
+Draw a puppet kit of NAME as separate cut-out pieces laid out in a grid on the bright green background, all in the same scale, character facing three-quarters to the right:
+1) head with hair and ears, eyes open, but NO MOUTH (just plain skin where the mouth goes)
+2) torso with neck and clothes, without arms and legs
+3) left arm (shoulder to hand) as one piece, straight down
+4) right arm (shoulder to hand) as one piece, straight down
+5) left leg with shoe as one piece
+6) right leg with shoe as one piece
+7) the same head seen from the side (profile facing right), no mouth
+8) a pair of closed eyes (blinking) drawn on a skin-coloured patch the size of the eye area
+Characters to send, one at a time:
+- ARAV (21): curly black hair, navy hoodie, white t-shirt, blue jeans, white sneakers
+- MEERA (21): long wavy dark hair, pink kurti top, light blue jeans, small gold earrings
+- DAD: glasses, moustache, olive green shirt, beige trousers, brown shoes
+- MOM: purple saree with gold border, hair in a bun, bindi (for the saree draw the lower body as ONE piece instead of two legs)
+- BUA: mustard yellow salwar suit with dupatta, bindi
+- LITTLE ARAV (child): curly hair, navy vest over white shirt, navy shorts, sneakers
+- PIHU (little girl): pigtails with pink bands, pink frock with flowers, white shoes (draw the frock with the torso; legs separate)
+
+STEP 3 - MOUTH SHAPES (one image per character)
+Draw 8 separate mouths for NAME, the right size for the head you drew, each on a small skin-coloured oval patch, in a row on the bright green background: 1) closed relaxed 2) closed smile 3) "A" wide open 4) "E" wide flat 5) "O" round 6) "U" small round 7) "M/B/P" lips pressed 8) "F/V" teeth on lower lip.
+
+STEP 4 - EXTRA POSES (only these)
+- MOM kneeling, seen from the side, facing left, full body, no mouth, on bright green.
+- DAD sitting on a rooftop ledge seen from behind, and LITTLE ARAV sitting next to him seen from behind (one image, two separate figures), on bright green.
+- PIHU sitting on the floor hugging a red ball, no mouth, on bright green.
+- ARAV (21) holding a phone in his right hand, arm bent, as a separate arm piece, on bright green.
+
+STEP 5 - BACKGROUNDS (no characters, 16:9 wide, same flat paper-cutout style, NOT on green)
+1) College rooftop at night with string lights, city lights behind, blurred party crowd silhouettes
+2) Cosy Indian living room, Sunday afternoon, sofa, carpet, golden sunlight through windows
+3) Small home garden in late afternoon with plants and a garden chair
+4) Home rooftop at sunset, orange-pink sky, city skyline, birds
+5) Rooftop stairway at night with fairy lights
+Ask for each background as a separate image.
+
+TIPS
+- If a piece touches another one, reply "separate the pieces more, nothing touching" and regenerate.
+- If ChatGPT gives a transparent background instead of green, that's fine too.
+- Name files like ARAV_body, ARAV_mouths, MOM_kneel, BG_livingroom and send them to me in the chat.

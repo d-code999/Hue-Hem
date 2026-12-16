@@ -1,0 +1,121 @@
+BETE KI PARVARISH · EP 1 "ना" · SHOT LIST + IMAGE PROMPTS
+=========================================================
+
+HOW TO USE (free)
+1. Open the same app you used to make the character sheet
+   (ChatGPT / Gemini / etc.).
+2. Attach the character sheet image to the chat.
+3. First paste the STYLE LINE below, then paste ONE shot prompt at a time.
+4. Ask for 16:9 landscape and the largest size it allows.
+5. Save each image named by its shot number (S01.png, S02.png ...).
+6. Send them to me (a few at a time is fine).
+   I will animate them: camera moves, depth, light flicker, rain/bokeh,
+   expression changes and mouth movement, synced to your voice.
+
+STYLE LINE (paste before every prompt):
+"Use the exact characters from the attached character sheet, same faces,
+hair, clothes and 3D animated-film style. Cinematic film still, 16:9
+landscape, dramatic movie lighting, shallow depth of field, no text,
+no captions, no watermark."
+
+If a face drifts from the sheet, reply: "Keep the face exactly like the
+character sheet" and regenerate.
+
+---------------------------------------------------------
+PART 1 · FAREWELL PARTY (night, college rooftop)
+Lighting: dark blue night, warm string-lights, pink/purple party glow.
+---------------------------------------------------------
+S01  WIDE ESTABLISHING. College rooftop farewell party at night, string
+     lights, students dancing in soft focus, city lights behind.
+     Arav (21) stands near the railing laughing with friends.
+S02  MEDIUM. Arav (21) smiling confidently, holding a cold drink,
+     warm string-light bokeh behind him. Lit from the side by pink light.
+S03  MEDIUM. Meera (21) picking up her bag, tired polite smile, checking
+     her phone (time 11:04 PM visible as glow only, no readable text).
+S04  OVER-THE-SHOULDER from behind Meera: Arav steps closer, smiling,
+     one hand raised as if saying "just ten minutes".
+S05  CLOSE-UP. Meera, uncomfortable, eyebrows tense, holding her bag
+     strap tightly, saying "no". Cool blue light on her face.
+S06  EXTREME CLOSE-UP. Arav's eyes, his smile fading, unsure. Frozen
+     moment, party blurred behind.
+S07  WIDE, everything frozen: Arav and Meera facing each other in the
+     middle of the party, crowd blurred, cold blue grade. (freeze frame)
+
+---------------------------------------------------------
+PART 2 · 16 YEARS EARLIER - SUNDAY AFTERNOON (home living room)
+Lighting: warm golden sunlight through windows, dust in the air.
+---------------------------------------------------------
+S08  WIDE. Cosy Indian middle-class living room, Sunday afternoon,
+     sunlight through curtains. Dad, Mom and Bua on the sofa with tea.
+S09  MEDIUM. Little Arav playfully tickling Little Girl (Pihu) on the
+     carpet; both laughing. Innocent, family moment.
+S10  CLOSE-UP. Pihu laughing but eyes squeezed, hands pushing him away.
+S11  CLOSE-UP. Pihu upset now, tearful, calling for mummy.
+S12  MEDIUM. Bua laughing and waving her hand dismissively.
+S13  MEDIUM. Dad laughing proudly, pointing at Little Arav.
+S14  LOW ANGLE. Little Arav looking up at the laughing adults, proud,
+     grown-ups towering and blurred above him.
+
+---------------------------------------------------------
+PART 3 · MOM STEPS IN
+Lighting: same room, slightly cooler, softer.
+---------------------------------------------------------
+S15  MEDIUM. Mom standing up from the sofa, serious, calm, one hand
+     raised: "stop".
+S16  CLOSE-UP. Little Arav frozen, confused, mid-giggle.
+S17  MEDIUM, eye level. Mom kneeling in front of Little Arav, holding
+     his hands, gentle but serious. Window light on both.
+S18  CLOSE-UP. Little Arav looking down, guilty, lip pushed out.
+S19  OVER-THE-SHOULDER from behind Mom: Little Arav listening.
+S20  MEDIUM. Little Arav saying sorry to Pihu; Pihu sniffling, small
+     smile returning.
+
+---------------------------------------------------------
+PART 4 · BUA'S HUG
+---------------------------------------------------------
+S21  MEDIUM. Bua in the doorway with arms wide open, big smile.
+S22  MEDIUM. Little Arav stepping back shyly behind Mom's saree.
+S23  MEDIUM. Dad a bit embarrassed, gesturing "go on".
+S24  MEDIUM. Mom smiling politely but firmly, hand on Arav's shoulder.
+S25  MEDIUM. Little Arav doing namaste with folded hands, sweet smile.
+S26  CLOSE-UP. Bua slightly offended, eyebrow raised.
+
+---------------------------------------------------------
+PART 5 · THE BALL (home courtyard/garden, late afternoon)
+---------------------------------------------------------
+S27  MEDIUM. Little Arav grabbing a red ball near Pihu.
+S28  MEDIUM. Dad sitting on a chair, eyebrow raised, kind smile.
+S29  TWO-SHOT. Little Arav politely asking Pihu, hands behind back.
+S30  CLOSE-UP. Pihu cheeky, holding the ball, shaking her head "no".
+S31  CLOSE-UP. Little Arav disappointed but nodding "okay".
+
+---------------------------------------------------------
+PART 6 · ROOFTOP WITH DAD (sunset)
+Lighting: orange-pink sunset, long shadows, rim light on hair.
+---------------------------------------------------------
+S32  WIDE SILHOUETTE. Dad and Little Arav sitting on the home rooftop
+     edge/parapet from behind, huge orange sunset, birds.
+S33  CLOSE-UP. Dad looking at the horizon, eyes a little wet, thoughtful.
+S34  CLOSE-UP. Little Arav looking up at Dad, listening.
+S35  MEDIUM. Dad smiling softly, hand on Little Arav's head.
+
+---------------------------------------------------------
+PART 7 · BACK TO THE PARTY
+---------------------------------------------------------
+S36  CLOSE-UP. Meera, firm and scared: "no". Same as S05, but closer.
+S37  CLOSE-UP. Arav (21) pausing, eyes softening, remembering.
+     (A faint warm glow on his face - the memory.)
+S38  MEDIUM. Arav stepping back, hands raised gently, apologetic.
+S39  MEDIUM. Arav showing his phone screen to Meera (cab app glow,
+     no readable text); Meera relieved.
+S40  WIDE. Meera walking toward the stairs, turning back with a small
+     grateful smile; Arav stays by the railing.
+
+---------------------------------------------------------
+PART 8 · ENDING
+---------------------------------------------------------
+S41  WIDE. Empty living room from Part 2 at golden hour, toys on the
+     carpet, quiet.
+S42  MEDIUM. Mom and Dad on the sofa, Little Arav and Pihu playing
+     calmly between them. Warm, peaceful.
+S43  CLOSE-UP. Arav (21) at night, looking at the city, calm face.
