@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@900&family=Special+Elite&display=swap" rel="stylesheet"><style>
+body{margin:0}#t{position:relative;width:1280px;height:720px;overflow:hidden;background:#1a0f0a}
+.tag{position:absolute;left:34px;top:30px;font:900 24px Inter;letter-spacing:3px;color:#F4EFE6;z-index:3}.tag span{background:#FF1E1E;color:#fff;padding:3px 10px;margin-right:10px}
+.big{position:absolute;left:40px;bottom:36px;font:96px/0.95 Anton;color:#F4EFE6;z-index:3;text-shadow:0 4px 24px rgba(0,0,0,.9)}
+.lbl{position:absolute;font:30px 'Special Elite';background:#F4EFE6;color:#111;padding:7px 14px;transform:rotate(-3deg);box-shadow:0 6px 18px rgba(0,0,0,.55);z-index:3}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 62% 45%,transparent 40%,rgba(0,0,0,.65) 100%);z-index:2}
+</style><script src="lib.js"></script></head><body><div id="t"><div id="s"></div><div class="vig"></div><div class="tag"><span>CASE FILE #01</span>BIGG BOSS 20</div><div class="big">NOBODY<br>NOTICED.</div><div class="lbl" style="left:640px;top:560px">watch her smile.</div></div>
+<script>
+let bk='';[[150,120,'#ffb347'],[1150,150,'#ff5fa2'],[700,80,'#ffd27a'],[420,300,'#c77dff'],[1220,520,'#ff8a3d']].forEach(([x,y,c],i)=>bk+=`<circle cx="${x}" cy="${y}" r="${110+i*10}" fill="${c}" opacity=".45" filter="url(#b40)"/>`);
+document.getElementById('s').innerHTML=`<svg width="1280" height="720" viewBox="0 0 1280 720">${DEFS}<rect width="1280" height="720" fill="#1a0f0a"/>${bk}
+<g filter="url(#b8)" opacity=".9">${P({who:'qazi',x:300,y:420,s:1.55,mouth:'smile',look:1,tilt:10})}</g>
+<g transform="translate(500 470) rotate(-8) scale(.9)"><path d="M-40 -50 h80 l-10 70 h-60z" fill="#f4efe6"/><path d="M40 -30 q30 0 25 25 q-5 20 -30 15" fill="none" stroke="#f4efe6" stroke-width="10"/><path d="M-20 -70 q10 -20 0 -40 M10 -70 q10 -20 0 -40" stroke="#fff" stroke-width="5" fill="none" opacity=".6"/></g>
+${P({who:'uditi',x:840,y:400,s:2.35,mouth:'soft',down:true,look:-.4,tilt:-4})}</svg>`;
+</script></body></html>

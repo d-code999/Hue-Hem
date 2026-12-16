@@ -1,0 +1,117 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Mukta:wght@800&family=Inter:wght@700;900&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0B0B0B}
+.sc{position:absolute;inset:0}
+.sc svg{width:1080px;height:1920px;display:block}
+#cap{position:absolute;left:0;right:0;top:1330px;text-align:center;font-family:Mukta;font-weight:800;font-size:96px;line-height:1.05;color:#fff;-webkit-text-stroke:14px #000;paint-order:stroke fill;letter-spacing:-1px;padding:0 60px;z-index:20}
+#cap b{color:#FFE600}
+#ov{position:absolute;inset:0;z-index:15;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%)}
+#grain{position:absolute;inset:-50px;z-index:16;opacity:.13;mix-blend-mode:overlay}
+#tag{position:absolute;z-index:21;left:60px;top:90px;font-family:Inter;font-weight:900;font-size:34px;color:#F4EFE6;letter-spacing:3px;opacity:.9}
+#tag span{background:#FF1E1E;color:#fff;padding:4px 12px;margin-right:12px}
+#lbl{position:absolute;z-index:21;font-family:'Special Elite';font-size:44px;background:#F4EFE6;color:#111;padding:10px 18px;transform:rotate(-2deg);box-shadow:0 8px 24px rgba(0,0,0,.5)}
+</style></head><body>
+<div id="stage"><div id="A" class="sc"></div><div id="B" class="sc"></div><div id="ov"></div>
+<svg id="grain" width="1180" height="2020"><filter id="gn"><feTurbulence id="tb" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/></filter><rect width="100%" height="100%" filter="url(#gn)"/></svg>
+<div id="tag"><span>CASE FILE #01</span>BIGG BOSS 20</div><div id="cap"></div><div id="lbl" style="display:none"></div></div>
+<script>
+const SK='#F4EFE6';
+function face(o){ // head centred 0,0 r100
+ const bl=o.blink||0, ry=16*(1-bl)+1.5, ey=(o.down?12:0), lx=(o.look||0)*8;
+ let m={smile:'M-30 44 Q0 74 30 44',soft:'M-22 50 Q0 60 22 50',flat:'M-20 52 L20 52',open:''}[o.mouth||'smile'];
+ let mouth=o.mouth==='open'?`<ellipse cx="0" cy="54" rx="${16+(o.mo||0)*4}" ry="${10+(o.mo||0)*10}" fill="#3a1010"/>`:`<path d="${m}" stroke="#2a1a1a" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+ let lids='';
+ return `<circle r="100" fill="url(#skin)"/><ellipse cx="-52" cy="30" rx="20" ry="12" fill="#f3a3a3" opacity=".55"/><ellipse cx="52" cy="30" rx="20" ry="12" fill="#f3a3a3" opacity=".55"/>
+ <ellipse cx="${-38+lx}" cy="${-8+ey}" rx="11" ry="${ry}" fill="#111"/><ellipse cx="${38+lx}" cy="${-8+ey}" rx="11" ry="${ry}" fill="#111"/>
+ <circle cx="${-34+lx}" cy="${-14+ey}" r="3.5" fill="#fff" opacity="${bl>.5?0:1}"/><circle cx="${42+lx}" cy="${-14+ey}" r="3.5" fill="#fff" opacity="${bl>.5?0:1}"/>${lids}${mouth}`;}
+function P(o){ // puppet
+ const w=o.who; let back='',hair='',body='',extra='';
+ if(w==='uditi'){back=`<path d="M70 -60 Q190 40 120 220 Q100 120 60 40Z" fill="#2b1a12"/>`;
+  hair=`<path d="M-104 10 Q-110 -110 0 -112 Q110 -110 104 10 Q90 -70 30 -82 Q-50 -66 -104 -6Z" fill="#2b1a12"/><circle cx="-98" cy="30" r="7" fill="#e7b84a"/><circle cx="98" cy="30" r="7" fill="#e7b84a"/>`;
+  body=`<path d="M-95 120 Q-120 330 -110 520 H110 Q120 330 95 120 Q0 80 -95 120Z" fill="#F2C230"/><path d="M-40 112 Q0 150 40 112" stroke="#d9a21a" stroke-width="10" fill="none"/>`;}
+ if(w==='mom'){hair=`<circle cx="0" cy="-112" r="38" fill="#8f8f8f"/><path d="M-104 0 Q-104 -104 0 -106 Q104 -104 104 0 Q60 -70 0 -72 Q-60 -70 -104 0Z" fill="#9a9a9a"/><circle cx="0" cy="-48" r="7" fill="#d2141e"/>`;
+  body=`<path d="M-100 120 Q-130 330 -120 520 H120 Q130 330 100 120 Q0 80 -100 120Z" fill="#7a1f3d"/><path d="M-100 125 Q-10 260 110 470" stroke="#d9a441" stroke-width="34" fill="none" opacity=".9"/>`;}
+ if(w==='qazi'){hair=`<path d="M-100 -20 Q-104 -108 0 -110 Q104 -108 100 -20 Q80 -80 0 -84 Q-80 -80 -100 -20Z" fill="#111"/>`;
+  extra=`<path d="M-92 20 Q-90 100 0 104 Q90 100 92 20 Q70 70 0 74 Q-70 70 -92 20Z" fill="#1d1d1d" opacity=".92"/><path d="M-26 58 Q0 50 26 58" stroke="#1d1d1d" stroke-width="12" fill="none"/>
+  <g fill="none" stroke="#111" stroke-width="7"><rect x="-74" y="-36" width="62" height="50" rx="14"/><rect x="12" y="-36" width="62" height="50" rx="14"/><path d="M-12 -14 h24 M-74 -18 l-26 -6 M74 -18 l26 -6"/></g>
+  <path d="M-64 -30 l18 0" stroke="#fff" stroke-width="5" opacity="${o.glint||0}"/><path d="M22 -30 l18 0" stroke="#fff" stroke-width="5" opacity="${o.glint||0}"/>`;
+  body=`<path d="M-105 120 Q-130 330 -120 520 H120 Q130 330 105 120 Q0 80 -105 120Z" fill="#161616"/><path d="M-38 112 L0 260 L38 112Z" fill="#eee"/><path d="M-38 112 L-70 300 L-10 200Z M38 112 L70 300 L10 200Z" fill="#262626"/>`;}
+ if(w==='fam'){body=`<path d="M-95 120 Q-120 330 -110 520 H110 Q120 330 95 120 Q0 80 -95 120Z" fill="${o.c||'#222'}"/>`;
+  return `<g transform="translate(${o.x},${o.y}) scale(${o.s||1}) rotate(${o.r||0})">${body}<circle r="100" fill="${o.c||'#222'}"/></g>`;}
+ const arms = o.hug? `<path d="M-95 150 Q-200 250 -40 300" stroke="${o.who==='mom'?'#7a1f3d':'#F2C230'}" stroke-width="44" fill="none" stroke-linecap="round"/>`:'';
+ return `<g transform="translate(${o.x},${o.y}) scale(${o.s||1}) rotate(${o.r||0})"><g transform="rotate(${o.tilt||0})">${back}${body}${arms}<g transform="translate(0,${o.bob||0})">${face(o)}${hair}${extra}${o.down?'<path d="M-64 -30 L-24 -44 M64 -30 L24 -44" stroke="#2b1a12" stroke-width="8" stroke-linecap="round"/>':''}</g></g></g>`;}
+const DEFS=`<defs><radialGradient id="skin" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#fffdf8"/><stop offset=".7" stop-color="${SK}"/><stop offset="1" stop-color="#d9d0c2"/></radialGradient>
+<filter id="b8"><feGaussianBlur stdDeviation="8"/></filter><filter id="b20"><feGaussianBlur stdDeviation="20"/></filter><filter id="b40"><feGaussianBlur stdDeviation="40"/></filter>
+<radialGradient id="door" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#fff8e6"/><stop offset="1" stop-color="#ffcf7a"/></radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05060f"/><stop offset="1" stop-color="#2a1240"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>`;
+const E=(t,a,b,d)=>{t=Math.min(1,Math.max(0,(t-a)/d));return b?1-Math.pow(1-t,3):t}; // easeOut
+function cam(x,y,s,r){return `translate(540 960) rotate(${r||0}) scale(${s}) translate(${-540+x} ${-960+y})`}
+// ---- sets
+function livingRoom(p){p=p||0;return `<rect width="1080" height="1920" fill="#2b1838"/>
+<g transform="translate(${p*0.4} 0)"><circle cx="260" cy="560" r="300" fill="#c2185b" opacity=".85"/><circle cx="860" cy="480" r="240" fill="#00897b" opacity=".85"/><path d="M-200 1100 Q540 300 1280 1100Z" fill="#e0a526" opacity=".35"/>
+<rect x="420" y="250" width="240" height="420" rx="120" fill="#1a0f22" stroke="#e0a526" stroke-width="14"/><circle cx="540" cy="420" r="60" fill="#e0a526" opacity=".9"/></g>
+<rect y="1150" width="1080" height="770" fill="#3d2a1f"/><ellipse cx="540" cy="1500" rx="700" ry="200" fill="#5e2b4a"/>
+<g transform="translate(${p} 0)"><path d="M-60 1000 Q540 860 1140 1000 L1140 1260 H-60Z" fill="#e8457a"/><path d="M-60 1180 H1140 V1300 H-60Z" fill="#c22e60"/>
+<g fill="#2e7d32"><ellipse cx="80" cy="900" rx="60" ry="160"/><ellipse cx="150" cy="940" rx="50" ry="130"/></g><rect x="950" y="700" width="14" height="450" fill="#222"/><circle cx="957" cy="690" r="70" fill="#ffd27a" filter="url(#b20)"/></g>`}
+function exterior(t){let w='';for(let r=0;r<6;r++)for(let c=0;c<5;c++){const o=.45+.5*Math.abs(Math.sin(r*3.1+c*1.7+t*.7));w+=`<rect x="${170+c*150}" y="${780+r*115}" width="130" height="95" fill="#ffcf7a" opacity="${o.toFixed(2)}"/>`}
+ let st='';for(let i=0;i<60;i++)st+=`<circle cx="${(i*197)%1080}" cy="${(i*131)%650}" r="${1+i%3}" fill="#fff" opacity="${.3+.6*Math.abs(Math.sin(i+t*2))}"/>`;
+ const b=(a)=>`<polygon points="0,0 -90,-1300 90,-1300" fill="url(#beam)" transform="translate(${a[0]} 1560) rotate(${a[1]})"/>`;
+ return `<rect width="1080" height="1920" fill="url(#sky)"/>${st}${b([120,-18+12*Math.sin(t*1.3)])}${b([960,15-12*Math.sin(t*1.1)])}
+<rect x="140" y="740" width="800" height="740" fill="#0d0d14"/>${w}<rect x="120" y="700" width="840" height="50" fill="#ff2e88"/><rect x="120" y="700" width="840" height="50" fill="#ff2e88" filter="url(#b20)"/>
+<rect y="1480" width="1080" height="440" fill="#07070c"/><g opacity=".25" transform="translate(0 2960) scale(1 -1)"><rect x="140" y="1480" width="800" height="740" fill="#ffcf7a" filter="url(#b40)"/></g>
+<g fill="#050507"><path d="M40 1480 L70 900 L95 1480Z"/><path d="M70 900 q-120 -20 -180 60 q100 -40 180 -60 q-60 -100 -10 -170 q20 100 10 170 q120 -60 200 -10 q-110 -10 -200 10Z"/><path d="M990 1480 L1010 960 L1040 1480Z"/><path d="M1010 960 q-130 -10 -200 60 q110 -40 200 -60 q-30 -110 30 -160 q0 100 -30 160 q110 -40 170 20 q-100 -20 -170 -20Z"/></g>`}
+function cctv(x,y,s,r){return `<g transform="translate(${x},${y}) scale(${s}) rotate(${r})"><rect x="-20" y="0" width="40" height="300" fill="#151515"/><rect x="-160" y="-70" width="240" height="110" rx="20" fill="#e6e6e6"/><rect x="-190" y="-55" width="50" height="80" rx="10" fill="#333"/><circle cx="-165" cy="-15" r="22" fill="#0a0a0a"/><circle cx="-170" cy="-20" r="7" fill="#6cf"/><circle cx="40" cy="-40" r="9" fill="#ff1e1e"/></g>`}
+// ---- scenes (local time u, global t)
+const S=[
+{a:0,b:1.15,draw(u){const s=1+.04*Math.sin(u*40)*(u<.4?1:0);let lines='';for(let i=0;i<14;i++)lines+=`<rect y="${(i*151+u*2400)%1920}" width="1080" height="${6+i%4*4}" fill="#fff" opacity=".07"/>`;
+ return `<svg viewBox="0 0 1080 1920">${DEFS}<rect width="1080" height="1920" fill="#0b0b0b"/>${lines}
+ <g transform="translate(540 900) scale(${u<.15?0.01:(u<.27?1+1.6*(1-(u-.15)/.12):1)}) rotate(-6)" opacity="${u<.15?0:1}"><rect x="-380" y="-100" width="760" height="200" fill="none" stroke="#FF1E1E" stroke-width="14"/><text x="0" y="40" text-anchor="middle" font-family="Anton" font-size="130" fill="#FF1E1E" letter-spacing="4">CASE FILE #01</text></g>
+ <text x="540" y="1080" text-anchor="middle" font-family="Special Elite" font-size="52" fill="#F4EFE6" opacity="${E(u,.45,0,.2)}">◀◀ REWIND · FAMILY WEEK</text></svg>`}},
+{a:1.15,b:2.8,draw(u){const k=E(u,0,1,1.65);return `<svg viewBox="0 0 1080 1920">${DEFS}<g transform="${cam(-60+120*k,80-160*k,1.15+.25*k,-3+3*k)}">${exterior(u)}</g>${cctv(980-120*k,330+40*k,1.3,-14+8*k)}</svg>`}},
+{a:2.8,b:5.2,draw(u){const op=E(u,.1,1,1.1), sw=4*Math.sin(u*3);let fam='';
+ [[-170,'#1b1b1b',.15],[30,'#252525',0],[220,'#1e1e1e',.3]].forEach(([dx,c,d],i)=>{const k=E(u,.5+d,0,1.6);fam+=P({who:'fam',c,x:540+dx*(.6+.6*k),y:1120+180*k,s:.35+.55*k})});
+ return `<svg viewBox="0 0 1080 1920">${DEFS}<g transform="${cam(0,-40+60*E(u,0,1,2.4),1.08+.12*E(u,0,1,2.4),2)}"><rect width="1080" height="1920" fill="#0f2a33"/>
+ <rect x="240" y="420" width="600" height="900" fill="url(#door)"/><rect x="240" y="420" width="600" height="900" fill="#fff4d6" filter="url(#b40)" opacity="${op}"/>
+ <path d="M0 1320 L1080 1320 L1080 1920 L0 1920Z" fill="#14363f"/>${[...Array(9)].map((_,i)=>`<path d="M540 1320 L${-600+i*285} 1920" stroke="#0a2329" stroke-width="5"/>`).join('')}
+ <path d="M240 1320 L840 1320 L1180 1920 L-100 1920Z" fill="#fff4d6" opacity="${.25*op}"/>${fam}
+ <rect x="${240-300*op}" y="420" width="300" height="900" fill="#5a3b22" stroke="#2e1d10" stroke-width="12"/><rect x="${540+300*op}" y="420" width="300" height="900" fill="#5a3b22" stroke="#2e1d10" stroke-width="12"/>
+ <g transform="translate(540 300) rotate(${sw})"><path d="M-330 -120 L-300 0 M330 -120 L300 0" stroke="#999" stroke-width="5"/><rect x="-330" y="0" width="660" height="150" fill="#7a1f3d" stroke="#d9a441" stroke-width="10"/><text x="0" y="110" text-anchor="middle" font-family="Anton" font-size="104" fill="#d9a441" letter-spacing="8">FAMILY WEEK</text></g></g></svg>`}},
+{a:5.2,b:8.4,draw(u){const k=E(u,0,1,3.2),hg=E(u,.2,1,.6);return `<svg viewBox="0 0 1080 1920">${DEFS}<g transform="${cam(80-160*k,0,1.05+.15*k,-4+6*k)}">${livingRoom(-60*k)}
+ ${P({who:'mom',x:400+90*hg,y:1030,s:1.25,mouth:'smile',tilt:8*hg,hug:hg>.5,blink:(u>1.8&&u<1.95)?1:0})}${P({who:'uditi',x:700-90*hg,y:1030,s:1.25,mouth:'smile',tilt:-8*hg,hug:hg>.5,look:-1,bob:-6*Math.abs(Math.sin(u*6))*hg})}
+ <text x="${540}" y="${700-80*E(u,.6,1,1)}" text-anchor="middle" font-size="110" opacity="${E(u,.6,0,.3)*(1-E(u,2.2,0,.4))}">❤️</text></g></svg>`}},
+{a:8.4,b:10.0,draw(u){const k=E(u,0,1,1.6);const rec=(Math.floor(u*2)%2)?1:0;return `<svg viewBox="0 0 1080 1920">${DEFS}<g transform="translate(540 960) scale(${1.02+.12*k}) translate(-540 -900)" filter="none">${livingRoom(0)}
+ ${P({who:'mom',x:430,y:1030,s:1.2,tilt:8,mouth:'smile'})}${P({who:'uditi',x:610,y:1030,s:1.2,tilt:-8,mouth:'smile'})}${P({who:'qazi',x:930,y:1080,s:1.1,mouth:'smile',look:-1})}${P({who:'fam',c:'#3b3b3b',x:150,y:1100,s:1.05})}</g>
+ <rect width="1080" height="1920" fill="#0f3" opacity=".08"/>${[...Array(40)].map((_,i)=>`<rect y="${i*48}" width="1080" height="2" fill="#000" opacity=".35"/>`).join('')}
+ <g font-family="Inter" font-weight="700" font-size="40" fill="#fff"><circle cx="90" cy="300" r="16" fill="#ff1e1e" opacity="${rec}"/><text x="120" y="314">REC</text><text x="1000" y="314" text-anchor="end">CAM 07 · DAY 88</text><text x="1000" y="1260" text-anchor="end">21:14:${String(20+Math.floor(u*10)).padStart(2,'0')}</text></g>
+ <g stroke="#fff" stroke-width="6" fill="none" opacity=".8"><path d="M60 250 v-60 h60 M1020 250 v-60 h-60 M60 1240 v60 h60 M1020 1240 v60 h-60"/></g></svg>`}},
+{a:10.0,b:13.7,draw(u){const k=E(u,0,0,3.7);const gl=Math.max(0,1-Math.abs(u-1.65)*5);let bk='';[[200,500,'#ffb347'],[880,420,'#ff5fa2'],[640,260,'#ffd27a'],[120,1000,'#ff8a3d'],[960,900,'#ffcf7a'],[420,700,'#c77dff']].forEach(([x,y,c],i)=>bk+=`<circle cx="${x+30*Math.sin(u+i)}" cy="${y}" r="${90+i*12}" fill="${c}" opacity=".55" filter="url(#b40)"/>`);
+ return `<svg viewBox="0 0 1080 1920">${DEFS}<rect width="1080" height="1920" fill="#1a0f0a"/>${bk}<rect y="1380" width="1080" height="540" fill="#2a1a12"/>
+ <g transform="${cam(0,0,1+.22*k,-9+3*k)}">${P({who:'qazi',x:540,y:1000,s:2.7,mouth:u>1.6?'open':'smile',mo:Math.abs(Math.sin(u*18)),glint:gl,look:.5})}</g></svg>`}},
+{a:13.7,b:15.9,draw(u){const cuts=[[0,.55,-12,2.3,430,'#ffb347'],[.55,1.1,10,2.9,650,'#ff5fa2'],[1.1,1.5,-5,3.8,540,'#ffd27a']];
+ for(const [a,b,r,s,x,c] of cuts) if(u<b){const l=u-a;return `<svg viewBox="0 0 1080 1920">${DEFS}<rect width="1080" height="1920" fill="#150c08"/><circle cx="${1080-x}" cy="600" r="380" fill="${c}" opacity=".5" filter="url(#b40)"/>
+ <g transform="${cam(0,0,1+.08*l,r)}">${P({who:'qazi',x:x,y:900,s:s,mouth:'open',mo:Math.abs(Math.sin(l*20)),look:x<540?1:-1})}</g>
+ <text x="${x<540?820:260}" y="560" text-anchor="middle" font-family="Anton" font-size="200" fill="#FFE600" stroke="#000" stroke-width="10" paint-order="stroke" transform="rotate(${-r} ${x<540?820:260} 560)">×${cuts.findIndex(q=>q[0]===a)+1}</text></svg>`}
+ const l=u-1.5;return `<svg viewBox="0 0 1080 1920">${DEFS}<g transform="${cam(0,0,1.35+.1*l,0)}" filter="url(#b8)">${livingRoom(0)}</g><g transform="${cam(0,0,1+.05*l,0)}">${P({who:'uditi',x:540,y:1000,s:2.4,mouth:'soft',look:-.5})}</g></svg>`}},
+{a:15.9,b:18.6,draw(u){const k=E(u,0,0,2.7);const dn=u>1.75;return `<svg viewBox="0 0 1080 1920">${DEFS}<g transform="${cam(0,0,1.5,0)}" filter="url(#b20)">${livingRoom(0)}</g>
+ <g transform="${cam(0,60*k,1+.18*k,2-2*k)}">${P({who:'uditi',x:540,y:1060,s:4.3,mouth:u<.5?'smile':'soft',down:dn,look:dn?0:.3,blink:(u>1.2&&u<1.32)?1:0})}</g></svg>`}}];
+const CAP=[[0.12,'तो हुआ क्या था?'],[1.16,'<b>BIGG BOSS 20</b> में'],[2.8,'एक <b>FAMILY WEEK</b>'],[4.1,'जिसमें सबके'],[5.2,'घरवाले आए थे'],[6.72,'उदिती की'],[7.6,'<b>MOM</b> आई थी'],[8.44,'और जब'],[8.82,'उनकी mom आई थी'],[10.0,'उसी के'],[10.52,'<b>AROUND</b>'],[11.6,'क़ाज़ी जी ने'],[13.76,'उदिती को'],[14.26,'<b>बहुत बार</b>'],[14.68,'<b>COMPLIMENT</b>'],[15.22,'कर दिया था'],[16.12,'उस दिन कि'],[16.52,'"आप बहुत <b>ख़ूबसूरत</b>'],[17.3,'लग रही हो"'],[17.85,'']];
+const TR=[[1.15,'cut'],[2.8,'diag'],[5.2,'whip'],[8.4,'diag'],[10.0,'zoom'],[13.7,'whip'],[15.9,'diag']];
+window.render=function(t){const A=document.getElementById('A'),B=document.getElementById('B');
+ const i=S.findIndex(s=>t<s.b), s=S[i<0?S.length-1:i];A.innerHTML=s.draw(t-s.a);A.style.cssText='';B.innerHTML='';B.style.cssText='display:none';
+ for(const [c,ty] of TR){const d=t-c; if(ty==='cut')continue; if(d>-0.001&&d<0.22){const p=d/0.22, q=1-Math.pow(1-p,3);const prev=S[S.findIndex(x=>x.b===c)];
+   B.innerHTML=A.innerHTML;B.style.cssText='display:block;z-index:2';A.innerHTML=prev.draw(c-prev.a+d);A.style.cssText='z-index:1';
+   if(ty==='diag'){const x=-400+ (1080+800)*q;B.style.clipPath=`polygon(${x-300}px 0,${x+400}px 0,${x-400+700}px 0,${x+300}px 1920px,${x-800}px 1920px)`;B.style.clipPath=`polygon(-900px 0, ${x+500}px 0, ${x-300}px 1920px, -900px 1920px)`;A.style.filter=`blur(${8*p}px)`;A.style.transform=`translate(${180*q}px,${-120*q}px)`;}
+   if(ty==='whip'){A.style.transform=`translateX(${-1080*q}px)`;A.style.filter=`blur(${30*Math.sin(p*Math.PI)}px)`;B.style.transform=`translateX(${1080*(1-q)}px)`;B.style.filter=`blur(${30*Math.sin(p*Math.PI)}px)`;}
+   if(ty==='zoom'){A.style.transform=`scale(${1+3*q})`;A.style.opacity=1-q;A.style.filter=`blur(${20*q}px)`;B.style.transform=`scale(${1.4-.4*q})`;}
+ }}
+ if(t>=1.15&&t<1.25){A.style.filter='contrast(1.6) hue-rotate(40deg)';A.style.transform='translateX(-18px)'}
+ if(t>17.85){A.style.filter='saturate(.25) contrast(1.1)'}
+ let c='';for(const [ct,tx] of CAP) if(t>=ct)c=[ct,tx];const cap=document.getElementById('cap');cap.innerHTML=c[1]||'';const pk=Math.min(1,(t-c[0])/0.09);cap.style.transform=`scale(${1.22-.22*pk})`;
+ cap.style.top=(t>=15.9?'1500px':'1330px');
+ const lb=document.getElementById('lbl');if(t>17.85){lb.style.display='block';lb.textContent='watch her smile.';lb.style.left='560px';lb.style.top='1680px';lb.style.opacity=Math.min(1,(t-17.85)/.15)}else lb.style.display='none';
+ document.getElementById('tag').style.opacity=t<1.15?0:.9;
+ document.getElementById('tb').setAttribute('seed',Math.floor(t*30)%97);document.getElementById('grain').style.transform=`translate(${(t*37%50)-25}px,${(t*53%50)-25}px)`;}
+</script></body></html>
