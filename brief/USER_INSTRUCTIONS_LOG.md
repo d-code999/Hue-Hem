@@ -61,7 +61,7 @@ Compiled 16–17 Dec 2026 by the main production session. Quotes are verbatim wh
 - Don't publish to social without showing the draft and getting explicit approval (vidIQ publish).
 - Don't post to @divyatripathi-y2h.
 - Don't use slow narration; no obvious clickbait; no Hindi titles.
-- Don't delete the owner's project folders (hueandhem/psych_reel, reel/work, parenting/ep2) without an explicit yes. Asked; not yet given.
+- Deleted with owner approval on 17 Dec: hueandhem/psych_reel, reel/work, parenting/ep2 and the Granny Regretta video. Ask before deleting anything else.
 - Don't share the owner's personal details with external services.
 
 ## 10. Produced so far
@@ -82,7 +82,7 @@ Compiled 16–17 Dec 2026 by the main production session. Quotes are verbatim wh
 - ❌ edge-tts: the proxy doesn't support WebSockets (SSL/cert error). No workaround.
 - ❌ Chatterbox Hindi: unintelligible. ⚠️ Kokoro Hindi (hf_alpha/hf_beta): intelligible but robotic. Unused, since the owner records.
 - ❌ editly (GL build). ❌ Downloading YouTube/IG videos: blocked by policy; ask the owner for files.
-- ⚠️ Disk: under 1 GB free; renders blocked until cleanup is approved.
+- Disk: 17 GB free after the 17 Dec cleanup.
 
 ## 11. Bots
 - **Instagram bot**: scheduled task trig_01Fd1oGE2dF6QXZMJqncFvhu, 23:13 IST. Instructions in bots/ (IG files).
