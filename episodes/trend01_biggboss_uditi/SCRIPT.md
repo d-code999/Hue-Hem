@@ -12,7 +12,14 @@ Status: DRAFT v1 for the owner's approval (16 Dec 2026). Length ~5–6 min. Hind
 - **No Bigg Boss footage, stills or audio.** The show's owner claims clips through YouTube Content ID, which can mean blocked videos or copyright strikes, and 3 strikes delete a channel. Use our sketch-style recreation, quote cards citing the news source, and text.
 - **Qazi is not the villain.** The point is the *reaction*, not him. Say clearly that he may have meant it kindly. This keeps us fair and legally safe, and it's more persuasive to boys who'd get defensive otherwise.
 
-## Titles
+## PACKAGING v2 (owner feedback 16 Dec: English, curiosity, don't give the gist away)
+- **Title:** The One Thing Even Bigg Boss Missed About Uditi & Qazi
+- Backups: "Everyone Saw Uditi Cry. Nobody Noticed THIS." / "Bigg Boss 20: The Detail Nobody Is Talking About"
+- **Thumbnail:** dark red, intense grade. Qazi on the left (face clear), Uditi on the right with a red circle on her SMILE. Text: EVERYONE MISSED THIS.
+- **The payoff (the missed detail): her smile.** Everyone read weeks of smiling as "she was fine with it". Psychology calls it an *appeasement smile*. In a Yale study (Woodzicka & LaFrance, 2001), 50 women faced harassing questions in what they thought was a real job interview. Most did NOT confront the interviewer, smiled politely and moved on, and the authors said fear, not welcome, drove it. So a smile isn't a yes, and telling a friend first (as Uditi did) is the normal way discomfort comes out. The reveal lands at about 60% of the video.
+- **New hook (0:00):** "पूरे देश ने Uditi को रोते हुए देखा। लेकिन उससे हफ़्तों पहले… एक चीज़ थी जो हर episode में दिख रही थी। और किसी ने नोटिस नहीं की।"
+
+## Titles (v1, superseded)
 1. **उसने बस इतना कहा "मैं comfortable नहीं हूँ"… और माफ़ी उसी से मँगवाई गई | Bigg Boss 20** ← lead
 2. Bigg Boss 20: दोस्ती के बाद "ना" कहना ग़लत है? Uditi–Qazi पर वो बात जो किसी ने नहीं कही
 3. English metadata: *She Said "I'm Uncomfortable" — And Everyone Made HER Apologise | Bigg Boss 20*
@@ -56,5 +63,6 @@ Status: DRAFT v1 for the owner's approval (16 Dec 2026). Length ~5–6 min. Hind
 #BiggBoss20 #BB20 #UditiSingh #QaziTouqeer #WeekendKaVaar #Consent #NoMeansNo #RespectWomen #बेटेकीपरवरिश #NoExpiry
 
 ## Sources
+- Yale news, 30 May 2001: https://news.yale.edu/2001/05/30/most-women-are-not-confrontational-when-faced-sex-harassment-yale-study-shows
 - https://newsable.asianetnews.com/entertainment/uditi-singh-eliminated-from-bigg-boss-20-amidst-controversy-with-qazi-articleshow-qgqe48i
 - https://english.publictv.in/bigg-boss-20-uditi-singh-gets-evicted-leaves-friend-arishfa-emotional/
