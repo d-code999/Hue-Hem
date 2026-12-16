@@ -4,8 +4,8 @@ Tone: warm, serious, cinematic Hindi family drama. Never explicit or fear-monger
 
 | Day | Date | Long episode topic |
 |---|---|---|
-| 1 | 17 Dec | Ep2: Ads in kids' games (the "curtain" puzzle ad) |
-| 2 | 18 Dec | Ep3: "Boys don't cry": letting sons feel |
+| 1 | 17 Dec | Ep2: "भारतीय लड़कों को सिर्फ़ एक Emotion की इजाज़त है": 7 household stereotypes + anger psychology (script: episodes/ep02_stereotypes/SCRIPT.md; made in the main session, NOT by the bot) |
+| 2 | 18 Dec | Ep3: Ads in kids' games (the "curtain" puzzle ad) |
 | 3 | 19 Dec | Ep4: The tickle game: when "stop" must mean stop |
 | 4 | 20 Dec | Ep5: Body names and body safety for a 5-year-old |
 | 5 | 21 Dec | Ep6: "He's just a boy": excuses that teach entitlement |
@@ -34,3 +34,10 @@ Tone: warm, serious, cinematic Hindi family drama. Never explicit or fear-monger
 | 28 | 13 Jan | Ep29: Marriage expectations: partner, not servant |
 | 29 | 14 Jan | Ep30: Grandparents' old sayings: what to keep, what to drop |
 | 30 | 15 Jan | Ep31: Letter to my son (recap and the movement) |
+
+
+## Rules from 16 Dec (owner)
+- Every episode needs an untold angle and a curiosity title (a promise of something surprising), not a known message.
+- Format: strong twist story, then a sourced psychology explainer in Hindi (named phenomena, early signs, quick daily tools for teens and adults, what parents should say instead).
+- Each episode gets its own movement line; Ep2 onward: "बेटे को रोने दो… ताकि वो कभी किसी को रुलाए नहीं।" (#बेटेकोरोनेदो).
+- Long videos may be 10-15 min.

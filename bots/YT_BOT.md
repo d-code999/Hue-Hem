@@ -18,7 +18,8 @@ Runs nightly at 11:41 pm IST and prepares TOMORROW's two uploads. Divya approves
 2. Otherwise make one with the Ep2 pipeline (`pipelines/parenting/ep2/`).
    - script.py (Hindi + English lines: story → why → 4 tips) → voice.py hi (Kokoro, /root/.bkp/kokoro) → scene.html + render.js → mix.py → overlays.py.
    - Keep the warm, serious, cinematic tone. Never preachy, never explicit, no real ad or explicit imagery.
-3. Always append the movement end card (`pipelines/parenting/endcard/cta1-4.png`, about 20 s). The cards cover:
+3. Follow the rules at the bottom of bots/yt_calendar.md (curiosity angle, story + psychology explainer, episode-specific movement line). If the day's episode says it is made in the main session, skip making it and only report.
+4. Always append the movement end card (`pipelines/parenting/endcard/cta1-4.png`, about 20 s). The cards cover:
    - speaking to parents of boys;
    - the spotlight "बलात्कार रोकने की शुरुआत घर से होती है।";
    - "ना मतलब ना", share with a parent of a son, and comment "ना मतलब ना".
