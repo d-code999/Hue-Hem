@@ -41,3 +41,10 @@ Tone: warm, serious, cinematic Hindi family drama. Never explicit or fear-monger
 - Format: strong twist story, then a sourced psychology explainer in Hindi (named phenomena, early signs, quick daily tools for teens and adults, what parents should say instead).
 - Each episode gets its own movement line; Ep2 onward: "बेटे को रोने दो… ताकि वो कभी किसी को रुलाए नहीं।" (#बेटेकोरोनेदो).
 - Long videos may be 10-15 min.
+
+## Second daily slot: "Trending POV" (owner, 16 Dec)
+- One video a day on a live internet or TV moment (India or US) and the wrong message it sends boys, with our POV and a fix. 4-6 min plus a Short. First one: episodes/trend01_biggboss_uditi/SCRIPT.md.
+- Never use show or news footage, stills or audio (Content ID and copyright strikes). Use the sketch-style recreation, quote cards naming the source, and text.
+- Be fair to the real people: critique the behaviour and the reaction, never label a named person a harasser or criminal unless a court has.
+- Rape and assault news: never name, picture or hint at the identity of a survivor (BNS s.72 makes this illegal), no graphic detail, no speculation; focus on patterns, upbringing and prevention; add the Tele-MANAS 14416 and police 112 card. Expect limited ads on these.
+- Upload budget: vidIQ free plan allows 3 YouTube uploads a day = educational long + trending long + 1 Short.
