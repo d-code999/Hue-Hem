@@ -1,10 +1,17 @@
 # YouTube bot runbook (Boyneedstoknow @bntk09, बेटे की परवरिश)
 
+> **Read first:** `brief/USER_BRIEF.md`, `brief/GOALS.md`, then the head's plan for tomorrow, `bots/daily_plan/<tomorrow YYYY-MM-DD>.md`.
+> The head's plan **overrides the calendar**: build exactly the pieces assigned to you, with the look, hooks and packaging it specifies.
+> If no plan exists for tomorrow, use the calendar and say so in your review message.
+> When you finish, note in the log what you made, any deviation from the brief and why, so the head can review it at 10:23 am.
+
+
 > **First, read `skill/youtube-showrunner/SKILL.md` and all its references and follow them** (brand bible, packaging, hooks, editing, launch, analytics, policy). They override anything below that conflicts.
 
 Runs nightly at 11:41 pm IST and prepares TOMORROW's two uploads. Divya approves in the morning with one reply.
 
 ## Targets
+- **Volume from 17 Dec (owner's 10-a-day goal):** 2 Shorts (12:37 pm and 5:37 pm) plus 1 long episode (7:37 pm), which uses the full vidIQ cap of 3, plus 1 Community post (10:07 am). If the long episode isn't ready, make a 3rd Short. Assignments may be changed by the head's daily plan.
 - Every day for 30 days (17 Dec 2026 to 15 Jan 2027): 1 Short at 12:37 pm IST and 1 long episode at 7:37 pm IST.
 - vidIQ free plan: 3 YouTube uploads a day. Use 2 and keep 1 spare for fixes.
 - Channel id: UCS84u0_rWGDevHkBflQ6INg. NEVER post to "Divya Tripathi" @divyatripathi-y2h.

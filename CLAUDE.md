@@ -1,0 +1,10 @@
+# Hue-Hem content studio: rules for every Claude session in this repo
+
+1. Read `brief/USER_BRIEF.md` and `brief/GOALS.md` before doing anything. They hold the owner's goals and standing rules.
+2. Find your role:
+   - head (`bots/HEAD_BOT.md`, skill `skill/studio-head`)
+   - YouTube bot (`bots/YT_BOT.md`)
+   - Instagram bot (`bots/IG_BOT.md`)
+3. Follow today's plan in `bots/daily_plan/` when one exists. It overrides the calendars.
+4. Never publish, spend credits or money, or post to the personal channel "Divya Tripathi" without the owner's explicit yes.
+5. Log results in `bots/*_log.md`, then commit and push to main.

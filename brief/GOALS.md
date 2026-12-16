@@ -1,0 +1,40 @@
+# Goals, maths and the daily scorecard (head updates the numbers every morning)
+
+## Baseline on 16 Dec 2026 (verified)
+| Platform | Account | Now | Target 30 Dec | Needed per day (14 days) |
+|---|---|---|---|---|
+| YouTube | Boyneedstoknow @bntk09 | 0 subs, 2 uploads (Ep1 + Short) | 500,000 subs | ~35,700 subs/day |
+| Instagram | hue.hemapp | 155 followers, 10 posts | 10,000 followers | ~700 followers/day |
+
+Last 30 days on Instagram: Reels averaged about 260 views and 0-2 shares each. The best was 778 views ("get your first colour free").
+
+## Honest maths (planning numbers, not guarantees)
+- **Instagram 10k.** At a 0.5-1% follow rate from non-follower views, we need roughly **1-2M Reel views in 14 days**. That means 1-3 Reels must break out to 300k+ views.
+  The lever is **shares (sends)**: build every Reel to be sent to a named friend. Hard, but possible.
+- **YouTube 500k in 14 days from zero.** A few channels have done it, almost always with a **single breakout format (usually Shorts) reaching tens to hundreds of millions of views**.
+  At typical Shorts conversion, 500k subs needs on the order of **100M+ views**. Treat it as a stretch target: we plan **as if** it is reachable and report the true trajectory daily.
+- Checkpoints the head tracks (red / amber / green):
+  - **YouTube:** 1k subs by 20 Dec, 10k by 24 Dec, 50k by 27 Dec, 500k by 30 Dec.
+  - **Instagram:** 500 by 20 Dec, 2,000 by 24 Dec, 5,000 by 27 Dec, 10,000 by 30 Dec.
+- If a checkpoint goes red, the head **changes the strategy within 24 h**: format, topic or volume. It never repeats what is failing.
+
+## Daily slate: 10 pieces minimum
+| # | Platform | Piece | Time (IST) | Owner |
+|---|---|---|---|---|
+| 1 | YouTube | Short #1 | 12:37 pm | YT bot |
+| 2 | YouTube | Short #2 (trend or cut-down) | 5:37 pm | YT bot |
+| 3 | YouTube | Long episode (or a 3rd Short if no long is ready) | 7:37 pm | YT bot |
+| 4 | YouTube | Community post (poll or image teaser; not an upload, so no vidIQ cap) | 10:07 am | YT bot |
+| 5 | Instagram | Reel #1 (trend) | 1:07 pm | IG bot |
+| 6 | Instagram | Reel #2 (series) | 8:07 pm | IG bot |
+| 7 | Instagram | Carousel (saves + follows) | 10:37 am | IG bot |
+| 8 | Instagram | Story set A (poll or quiz) | 11:07 am | IG bot |
+| 9 | Instagram | Story set B (reshare tonight's Reel + link sticker) | 8:37 pm | IG bot |
+| 10 | Flex | 3rd Reel, a collab, or a LinkedIn/Threads post once connected | head decides | either |
+
+Constraint: on the free vidIQ plan, YouTube uploads are capped at **3 a day**. More needs another publishing route (see `brief/ACCESS_AND_SKILLS.md`).
+
+## Scorecard (head appends one row a day)
+| Date | YT subs | YT views 24h | Best YT piece | IG followers | IG reach 24h | IG shares 24h | Best IG piece | Status | Change tomorrow |
+|---|---|---|---|---|---|---|---|---|---|
+| 16 Dec | 0 | - | Ep1 | 155 | - | - | Wardrobe Wrapped | baseline | head starts 17 Dec |

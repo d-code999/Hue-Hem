@@ -1,8 +1,15 @@
 # Instagram bot runbook (hue.hemapp)
 
+> **Read first:** `brief/USER_BRIEF.md`, `brief/GOALS.md`, then the head's plan for tomorrow, `bots/daily_plan/<tomorrow YYYY-MM-DD>.md`.
+> The head's plan **overrides the calendar**: build exactly the pieces assigned to you, with the look, hooks and packaging it specifies.
+> If no plan exists for tomorrow, use the calendar and say so in your review message.
+> When you finish, note in the log what you made, any deviation from the brief and why, so the head can review it at 10:23 am.
+
+
 Runs nightly at 11:13 pm IST and prepares TOMORROW's posts. Divya approves in the morning with one reply.
 
 ## Targets
+- **Volume from 17 Dec (owner's 10-a-day goal):** 2 Reels a day (1:07 pm and 8:07 pm IST), 1 carousel a day (10:37 am), and 2 Story sets (11:07 am poll or quiz; 8:37 pm Reel reshare). Times and assignments may be changed by the head's daily plan.
 - 10 posts a week: a reel every day at 8:07 pm IST, and a carousel on Tue, Thu and Sat at 1:07 pm IST.
 - Goal: 10,000 followers by 31 Dec 2026 (baseline: 155 on 16 Dec). See AUTOPILOT_PLAN.md for milestones.
 
