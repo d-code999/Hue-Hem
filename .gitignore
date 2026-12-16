@@ -1,0 +1,6 @@
+node_modules/
+fr/
+*.mp4
+*.wav
+seg/
+*.log

@@ -1,0 +1,112 @@
+# Divya's taste: the rules and where they came from
+
+Quotes are her own words from feedback sessions (Dec 2026). They are the source of truth: when a rule and a quote
+seem to disagree, follow the quote.
+
+## 1. Story and hooks
+- Context before results: explain any study like to a 5-year-old (question → what they did → how they judged →
+  drum-roll → result → lesson). The maker knows the context; the viewer doesn't.
+- The hook is the strongest line in the video. It should "either challenge the audience watching it or should be so
+  relatable that people can't help but watch. Like, it should be very hard to ignore the video."
+- A storytelling arc, not a lecture: "It should sound like a storytelling, a very interesting storytelling."
+- Situations with characters beat narration over pictures: "It has to be in a storytelling narration, in a situation
+  kind of a film where characters are talking, expressing… A character should hold gravity."
+- Proper flow: "It should communicate the entire message… what [happened], why they are doing [it]… that's the
+  problem and what's the solution." Reorder until it stops feeling "patchy", "here and there" or "scattered".
+- Make lines easy to grasp. She rejected "3 sangeets, 1 outfit, 12 pictures" as hard to follow: "Something that
+  everybody will be able to relate to."
+- End with a share trigger that names a friend ("Share it with one of your friends whom you think would need the
+  reel") and keep CTAs short: "You can shorten it down so that it doesn't get stretched."
+- Thumbnails and covers: "not using much visuals and not disclosing the idea of the video, but one controversial or very
+  engaging hook", and the story keeps the promise "till the very end".
+
+## 2. Performance: expressions, timing, voice
+- "Expressions and the timing should say more than the dialogue." (YouTube Short reference P3WwWuEa7BQ)
+- The Santa beat is the template for comedy: the wish in a hopeful voice, then "a good pause, and then… a punch line,
+  which is the sarcasm", then disappointment: "what human would feel when… Santa has just rubbed something on my
+  face".
+- Emphasis and tone changes: "a little bit of tone enhancement… when they are talking about something important.
+  Emphasis should be there… a transition in tones from when they are narrating something."
+- Character voices have personality: Granny Regretta's voice is "like a witch, bit of a husky, nasal, sharp, with a good
+  tempo". The minions are "cartoonic", murmuring, and "a particular variation in their voice, some emphasis on the
+  word, a particular pause".
+- Drama when calling out the viewer: the "Pooja, if it bothers you then you pick it up" energy. "I wanted to call out the
+  user." Mouths must move.
+- Bodies must act: "I actually wanted the characters to move, to walk, to make movements like real person… it was
+  so robotic." "Speech delivery and the hand movements… are very not in alignment with the characters." So gestures
+  must be timed to words, use elbows and natural arcs, and settle between lines; mouths need real lip sync.
+- Voice she likes for Pinny: Chatterbox's default male voice, calm ("the second one"). For parenting, natural Hindi
+  delivery, ideally from her own acted recordings converted per character (she offered to record every line).
+- Pronunciation matters (for example "Sangeet"). Check names and Hindi words by ear.
+
+## 3. Editing and pacing
+- Use only takes with no errors. She repeats lines; take the cleanest and most pronounced. Remove "invalid pauses",
+  flat delivery, grammatical slips and incomplete sentences "without impacting the context".
+- "Remove this colour changing… should happen only once." No colour transitions between shots.
+- Remove background noise when the location changes.
+- B-roll must show exactly what is said: "When talking about someone doomscrolling and seeing their fav influencer…
+  should have source videos showing exactly that."
+- Reference edits: AVTV-style clean visuals. Writer-style text that builds line by line, with the hero visual given room
+  (she asked to widen a painting panel by 5–10%).
+- Length: Reels about 60–75 s for trial reels. A founder explainer may run 2.5–3.5 min if earned. Combine parts into one
+  flowing video rather than splitting when it fits in 3 min.
+
+## 4. Sound
+- Dramatic sound on graphic moments, but "not overpowering my sound": a stamp thud, a "twing" on question
+  marks, ASMR on peel and fill, a pencil scribble on underlines, a whoosh on cuts.
+- And restraint: "don't put sound effects every time. It was so irritating." Sound only where something happens.
+- A drum or bounce intro is fine for art reels ("poing poing" colour droplets).
+
+## 5. Look: colour, type, graphics
+- Not greyscale: "not a very big fan of black, white and gray… add a little bit of colour… shades… light and
+  dark".
+- Serif is "kind of overdone". Use modern sans or condensed display fonts; offer pairings when it is a new style.
+- Motion graphics should "leave the user in an awe… very high quality, expressive and understandable yet should look
+  top notch… It shouldn't look like it has been created by a machine."
+- Balance collage and motion graphics: "should not look messy or too much… sophisticated yet so demonstrative and
+  expressive."
+- Real colours and textures for products and garments: "Don't sketch it out yourself." Use Wikimedia and free stock.
+- Make the key distinction pop (bigger or a different colour), and make thin graphic lines visible.
+- 3D characters must be consistent across shots and look like the reference. Generate every angle first, then animate.
+- Covers: keep her face clear of overlapping objects, balanced proportions, and leave space between her face and props.
+
+## 6. Truth and tone
+- Qualify or remove shaky statistics: "Your argument is stronger when you don't rely on questionable statistics."
+- Educate, don't ridicule: "Avoid making the trend-led side look ugly; the point is to educate."
+- Hue & Hem is "a voice that understands the psychology, economics and environmental consequences of fashion", not
+  a typical fashion-influencer channel.
+- Parenting channel: no explicit imagery, ever. Never use real ad or porn imagery. Teach consent with warmth, not fear.
+
+## 7. Working style
+- She wants ratings: rate her script, shots and storytelling out of 10, name the weak spots to reshoot, and rate your own
+  edit against the best video of its kind.
+- Notify her when the render is being put together, and deliver in one go.
+- She likes reusable libraries: save every new style as an artifact for later use.
+- Free tools only. vidIQ only within free credits. Never buy.
+- Daily Hue & Hem routine: top viral Instagram trends (India and USA), then one animated-character reel on that trend.
+
+## Feedback log (append new entries at the top)
+- 2026-12-16: Myth reel v1: "amazing aesthetics", but the study lacked context. Rule: before any result, build the
+  experiment like you're telling a 5-year-old (the question, what they bought, what they did, how they judged), then
+  reveal. Sound must make people feel it: drum-roll before reveals, ta-da and sparkle for good news, sad trombone,
+  deflate and a minor bed for disappointment, bright bed for tips. Show the feeling on Pinny too.
+- 2026-12-16: Pinny must feel like a real character: fabric texture, light and dark, real eyes with lids and lashes,
+  accurate mouth shapes. Done in `daily/pinny_hd` (Rhubarb visemes, felt normal map, iris texture, GTAO, bokeh, grain).
+- 2026-12-16: Every video, edit or post ships with a ready caption and viral hashtags, unasked.
+- 2026-12-16: "Every time whenever I ask you to make any video, to edit any video, to make a post, you got to give me the
+  right hashtags to make it viral and the caption without even me having to ask." Liked Pinny Dear Santa v2.
+  Wants myth-busting fashion explainers (like "an apple a day" debunk) and practical styling guides (white shirt).
+- 2026-12-16: Sent the Nick Saraev toolkit (cinematic-skill, OpenMontage, Remotion, Earshot, VideoLingo) and 20 design
+  repos. Wants all this saved as a skill so bots work without her instructions.
+- 2026-12-16: Dear Santa v1 → v2: wish, pause, sarcastic Santa punchline, deflated reaction. Male calm voice approved.
+- 2026-12-15: Ep1 puppet film: speech delivery and hand movements out of sync with the characters.
+- 2026-12-15: Characters must walk and move like real people; picture slideshows with dialogue are not enough.
+- 2026-12-14: Granny Regretta: 3D, consistent, witchy husky voice, a very strong hook, real Balenciaga images.
+- 2026-12-12: Psychology of Buying: one colour grade, sound on cuts but not everywhere, B-roll that matches the words.
+
+- 2026-12-16 Covers v2 (her feedback: "more mysterious or more put together… as per the right design theme"): parchment
+  paper (grain + fibres), maroon ink, Oswald display number, Inter letterspaced kicker and footer, a redacted answer
+  (black bar with mustard "??"), the hero in a dark vignetted arch with a thin ink outline, and one prop (swing tag).
+  Never reveal the answer on the cover. Template: /home/user/hueandhem/covers/cover2.html (`node make.js spec.json out.jpg cover2.html`).
+- 2026-12-16 Cover hooks: she prefers an experiment frame ("We put a ₹40,000 T-shirt to the test") over a teaser
+  ("Ranked #?? of 47"). Lead with the test or the stakes, hide the verdict. Spec: covers/myth01_v3.json.
