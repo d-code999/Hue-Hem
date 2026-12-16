@@ -1,7 +1,7 @@
 import json,sys,numpy as np,soundfile as sf,subprocess,os
 from kokoro_onnx import Kokoro
 from script import S
-LANG=sys.argv[1];K='/tmp/claude-0/s/150566073075/scratchpad/kokoro/'
+LANG=sys.argv[1];K=os.environ.get('KOKORO_DIR','/root/.bkp/kokoro/')
 k=Kokoro(K+'kokoro-v1.0.onnx',K+'voices-v1.0.bin');SR=24000
 SP={'hi':{'N':('hm_omega',.88,1.0,'hi'),'D':('hm_psi',.88,.88,'hi'),'K':('hm_psi',.98,1.24,'hi'),'R':('hf_alpha',1.0,1.22,'hi')},
     'en':{'N':('am_onyx',.92,1.0,'en-us'),'D':('am_michael',.9,.92,'en-us'),'K':('am_puck',1.0,1.22,'en-us'),'R':('af_bella',1.0,1.2,'en-us')}}[LANG]

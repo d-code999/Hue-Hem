@@ -1,0 +1,41 @@
+# YouTube bot runbook (Boyneedstoknow @bntk09, बेटे की परवरिश)
+
+Runs nightly at 11:41 pm IST and prepares TOMORROW's two uploads. Divya approves in the morning with one reply.
+
+## Targets
+- Every day for 30 days (17 Dec 2026 to 15 Jan 2027): 1 Short at 12:37 pm IST and 1 long episode at 7:37 pm IST.
+- vidIQ free plan: 3 YouTube uploads a day. Use 2 and keep 1 spare for fixes.
+- Channel id: UCS84u0_rWGDevHkBflQ6INg. NEVER post to "Divya Tripathi" @divyatripathi-y2h.
+
+## Setup each run
+1. Load the skill `video-taste` (brands.md: tone, cast, Hindi rules). Also use the cinematic-film skill and youtube-shorts / youtube-long-form if available.
+2. Read `bots/yt_calendar.md` and `bots/yt_log.md`. Pick the next unmade episode.
+
+## Long episode (3-6 min, Hindi, 16:9)
+1. Use the finished episode in `episodes/queue/` if one is there.
+   - This is where the other "YouTube video production" thread drops sketch-style films.
+   - It must be an MP4 plus a meta.json with title, description and chapters.
+2. Otherwise make one with the Ep2 pipeline (`pipelines/parenting/ep2/`).
+   - script.py (Hindi + English lines: story → why → 4 tips) → voice.py hi (Kokoro, /root/.bkp/kokoro) → scene.html + render.js → mix.py → overlays.py.
+   - Keep the warm, serious, cinematic tone. Never preachy, never explicit, no real ad or explicit imagery.
+3. Always append the movement end card (`pipelines/parenting/endcard/cta1-4.png`, about 20 s). The cards cover:
+   - speaking to parents of boys;
+   - the spotlight "बलात्कार रोकने की शुरुआत घर से होती है।";
+   - "ना मतलब ना", share with a parent of a son, and comment "ना मतलब ना".
+4. Thumbnail: one face plus one Hindi hook line (Mukta ExtraBold) that doesn't give the idea away. 1280x720, under 2 MB.
+5. Metadata:
+   - Hindi title under 100 characters.
+   - Description that starts with the movement line, then the story, the CTA block and the chapters.
+   - Hashtags led by #नामतलबना #बेटेकीपरवरिश #NaMatlabNa, max 15. Tags as in bots/AUTOPILOT_PLAN.md.
+
+## Short (20-45 s, 9:16)
+- Cut the strongest 20-30 s moment from the newest episode: blurred-fill background, a big Hindi hook on top, and the punchline caption.
+- End card "पूरी कहानी चैनल पर". Each episode can feed 2-3 Shorts on later days.
+- Title ends with #shorts. The description carries the movement line and hashtags.
+
+## Post through vidIQ
+1. vidiq_video_upload → `bots/vidiq_put.sh` → ready.
+2. vidiq_social_post_draft_create: YOUTUBE, privacyStatus public, publishAt tomorrow 12:37+05:30 (Short) and 19:37+05:30 (long), with thumbnailImageId.
+3. DO NOT PUBLISH. End with a review message: thumbnail, a 720p preview, title, the first lines of the description, times, and "Publish these to Boyneedstoknow?".
+   - After she says yes in this session, call vidiq_social_post_publish.
+4. Append to `bots/yt_log.md`. Commit and push to main.
