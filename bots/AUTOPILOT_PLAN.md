@@ -48,3 +48,8 @@
 - Instagram: hue.hemapp, platformAccountId 30166064089746620.
 - YouTube (parenting): "Boyneedstoknow" @bntk09, platformAccountId UCS84u0_rWGDevHkBflQ6INg (0 subs, 0 videos on 16 Dec 2026).
   Never post to "Divya Tripathi" @divyatripathi-y2h (personal channel).
+
+## YouTube notes (16 Dec 2026)
+- vidIQ free plan: max 3 YouTube uploads/day (resets midnight Pacific = 1:30 pm IST). Plan = 1 long + 1 Short/day; keep 1 spare for fixes.
+- Every parenting episode ends with the movement end card: parents-of-boys address -> spotlight "बलात्कार रोकने की शुरुआत घर से होती है।" -> "ना मतलब ना" + share + comment CTA. Hashtags lead with #नामतलबना #बेटेकीपरवरिश #NaMatlabNa.
+- Ep1 live: KYhMUYQZWKs (public 7:37 pm 16 Dec). Short: KAwvzpGwWkw (9:37 pm). Old Ep1 mgqpaPqSos4 cancelled, private.
