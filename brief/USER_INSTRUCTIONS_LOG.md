@@ -1,0 +1,91 @@
+# USER INSTRUCTIONS LOG (owner = Divya). Read this before ANY work.
+Compiled 16–17 Dec 2026 by the main production session. Quotes are verbatim where marked "…". Newest rule wins if two conflict.
+
+## 1. Goals / targets
+- Instagram (Hue & Hem): **10k followers within December 2026** (baseline 155 on ~13 Dec).
+- YouTube: **"500k subscribers with first 15 videos"**, **monetized within 4–5 videos**, **"I want millions of views, so that's your target."**
+- "I don't want to keep on telling you what to do next": act like "the best YouTuber, video editor and controversial media house". Decide next steps yourself.
+- Engagement in the **first 2 hours** after upload matters; plan for it.
+
+## 2. Channels & handles
+- **YouTube: "Boyneedstoknow" @bntk09** (logo reads "BOYS NEED TO KNOW"). Niche: boys' upbringing, stereotypes, consent, psychology; plus trending-POV videos.
+  - Ep1 live: KYhMUYQZWKs; its Short: KAwvzpGwWkw. The old Ep1 mgqpaPqSos4 was cancelled and made private.
+- **NEVER post to the personal YouTube channel "Divya Tripathi" @divyatripathi-y2h.**
+- **Instagram: Hue & Hem** (fashion: myths, colour, psychology of buying, styling).
+- Language: YouTube videos are in Hindi/Hinglish. **Titles and thumbnails are in ENGLISH** ("I don't think so Hindi topic would work").
+
+## 3. Content topics
+- Two YouTube videos a day: (a) a **trending POV** (India or US), "how this can impact society and how it can shape the society's thinking"; (b) an **educational** episode on upbringing/stereotypes, "why rapes are going up". Rape news may be covered (see the safety rules in bots/yt_calendar.md).
+- Ep2: Indian stereotypes around boys; anger (why it's born, early signs, quick daily fixes for teens, no books); be blunt; make parents question their upbringing; "teach your son to respect women". Script: episodes/ep02_stereotypes/SCRIPT.md.
+- Later: narcissists, misogynists.
+- **CASE FILE #01: Bigg Boss 20, Uditi Singh × Qazi Touqeer.** POV: discomfort has no timeline; intent ≠ impact.
+- Each episode gets its **own movement line** (not "ना मतलब ना"). The movement: **"Stopping rape starts at home"** with spotlight; parents of a boy are the audience, with a CTA to share with parents.
+- Ep1 feedback: "not strong because its message is well known". Pick sharper, less obvious angles.
+
+## 4. Video style / editing / motion
+- **"I don't want slow narration videos anymore. I want fast moving videos… one shot to another and the whole transition."**
+- Benchmark: **Lore Konnect** (Indian channel, 6 Shorts, about 5M views). Copy the feel: "very different angles of the environment… the transition is very diagonal, and it's super cinematic"; 2D puppet-like but entertaining, with great sets, emotion and script.
+- Rules (skill/youtube-showrunner/references/editing.md, "Fast cinematic mode"):
+  - a new shot every 1.5–3 s;
+  - varied camera angles;
+  - diagonal, whip and match transitions with whooshes;
+  - big word-by-word captions;
+  - Shorts first (45–60 s vertical), then a long cut.
+- Earlier taste (skill video-taste): the "penny" character video liked; wants realism (eyelids, lashes, texture, light), accurate mouth movement, sound effects, explain "like to a 5-year-old". The puppet film's speech and hands were disliked.
+- **Every time a video/post is made or edited: ALWAYS give caption + viral hashtags without being asked.**
+
+## 5. Voice / narration
+- AI Hindi voices tried and rejected: Chatterbox ("doesn't make any sense"). The owner said: **"Okay, I will record the voice."** The owner records their own voiceover.
+- For owner recordings: fact-check, remove errors and long pauses, "make my speech more crisp and enhanced".
+- The persona/brand voice "Didi" is in skill/youtube-showrunner/references/brand.md: "not too perfect, not too flawed… organic and raw".
+
+## 6. Thumbnails / titles / descriptions
+- Titles must create curiosity and **not give away the gist** (the "one thing even Bigg Boss missed…" style). "Who should apologise?" was rejected as weak.
+- Use **real photos** of people where relevant (from the internet). **Don't cover faces** (e.g. Qazi's). Make it intense.
+- **But not obvious clickbait:** "it is looking already like a clickbait… I want some genuinity". Remove the big circles and arrows; keep it subtle and real.
+- Learn from MrBeast/top channels and the top 100 boys/men channels; study Spill Bee.
+- Descriptions: use high-traction words (bots/yt_keywords.md).
+- Channel character: its own patterns, font, voice and feel (brand.md).
+
+## 7. Fact-checking rules
+- **"Don't just take my source as the only source."** Cross-check on Reddit and the internet (Reddit blocks automated fetches; say so, and use 2+ news outlets).
+- Remove anything in a script or recording that doesn't match reported facts. Be fair to real people; no defamatory insinuations. No show footage or audio (Content ID).
+
+## 8. Tools / repos / skills to use
+- Skills: youtube-showrunner, video-taste, cinematic-film, HyperFrames set, framejam, ffmpeg-skill, hf-* community skills; the 60 tools from the @shwetacreates carousel (status in video-taste/references/tools-catalog.md).
+- vidIQ MCP: free tools OK. Credits: the owner said "You can spend the credits" (for BB work); give a heads-up first otherwise. About 2 credits left until 15 Jan.
+- Repo: https://github.com/d-code999/Hue-Hem.git (main).
+
+## 9. Do NOT
+- Don't buy anything or start anything paid without a heads-up. Avoid Windsor.ai posting (costs money).
+- Don't publish to social without showing the draft and getting explicit approval (vidIQ publish).
+- Don't post to @divyatripathi-y2h.
+- Don't use slow narration; no obvious clickbait; no Hindi titles.
+- Don't delete the owner's project folders (hueandhem/psych_reel, reel/work, parenting/ep2) without an explicit yes. Asked; not yet given.
+- Don't share the owner's personal details with external services.
+
+## 10. Produced so far
+| Item | Status | Where |
+|---|---|---|
+| YT Ep1 (parenting, "Stopping rape starts at home") + Short | **Published** (KYhMUYQZWKs, KAwvzpGwWkw); metadata v2 applied | bots/ep1_metadata_v2.md |
+| YT Ep2 stereotypes/anger | Script ready; not produced | episodes/ep02_stereotypes/SCRIPT.md |
+| CASE FILE #01 Bigg Boss | Recording script v3; **owner's voice edited** (8:30, 5 fact-check cuts); visuals not started | episodes/trend01_biggboss_uditi/ (RECORDING_SCRIPT.md, EDIT_NOTES_owner_voice.md, thumb/) |
+| BB thumbnails | v2 real-photo mock; owner: too clickbait. Redo, genuine | scratchpad only (photos not committed: copyright) |
+| IG myth reel (v3 parchment cover) | **Scheduled** 16 Dec 8:07 pm IST via vidIQ | — |
+| IG white-shirt reel, orange reel, carousels, teacher-cat posts, Psychology of Buying | Delivered; posts 7, 3, 8, 5, 10 await go-ahead | hueandhem folders |
+| Style guide artifact | Live | https://claude.ai/artifact/PAz8TX7MeAABzzYyng1ki9 |
+
+### Pipelines: worked / failed
+- ✅ Thumbnails: HTML/CSS → Playwright 1280×720; rembg (Python API) cutouts.
+- ✅ Free keyword research: YouTube autocomplete (suggestqueries…ds=yt).
+- ✅ Audio edit: faster-whisper medium (decode with ffmpeg to numpy; the av decoder errors) → envelope pause detection → numpy cuts → EQ/comp/2-pass loudnorm −14 LUFS. Note: about 0.3× real time on 4 CPUs; transcribe in chunks.
+- ❌ edge-tts: the proxy doesn't support WebSockets (SSL/cert error). No workaround.
+- ❌ Chatterbox Hindi: unintelligible. ⚠️ Kokoro Hindi (hf_alpha/hf_beta): intelligible but robotic. Unused, since the owner records.
+- ❌ editly (GL build). ❌ Downloading YouTube/IG videos: blocked by policy; ask the owner for files.
+- ⚠️ Disk: under 1 GB free; renders blocked until cleanup is approved.
+
+## 11. Bots
+- **Instagram bot**: scheduled task trig_01Fd1oGE2dF6QXZMJqncFvhu, 23:13 IST. Instructions in bots/ (IG files).
+- **YouTube bot**: scheduled task trig_01EKDKnc4nMGUPrWTxhaSUdh, 23:41 IST. bots/YT_BOT.md → reads skill/youtube-showrunner first; bots/yt_calendar.md; skips episodes marked "made in the main session".
+- Neither has the vidIQ connector attached yet; the owner must add it manually.
+- This main session (session_01FxeaHrivs4veef4sbZvvV5) makes the hero videos (Ep2, CASE FILEs).
