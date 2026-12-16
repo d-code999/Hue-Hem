@@ -43,3 +43,35 @@ Status key: ✅ installed · ⭐ worth installing for her work · 📌 saved for
 | Apinex (apinex.bond) | "Free API access to top models" reseller site | unknown | ⚠️ do not use: unknown reseller, keys and data at risk |
 | Experiential Labs (platform.experientiallabs.ai) | Signup platform for an API key | account needed | 📌 she signs up herself if wanted |
 | "13 Instagram skills" and "Agency Agents in Claude Code" links | Both go to the Skool "Maker School" page | 💰 paid community | skip unless she wants to pay |
+
+## Batch 3: "60 free video tools" carousel (@shwetacreates), added 16 Dec 2026
+Status: ✅ installed and working here · 📦 already had · 🖥️ needs the owner's own computer or app · 🎮 needs a GPU (not in the cloud container) · ⛔ skipped (reason)
+
+| # | Tool | Repo | Status |
+|---|---|---|---|
+| 1-5, 58-59 | HyperFrames skills (hyperframes, cli, registry, media-use, remotion-to-hyperframes, slideshow, figma) + reverse-any-video, style-sampling | heygen-com/hyperframes | ✅ skills + `hyperframes` CLI 0.10.46. Telemetry OFF: set HYPERFRAMES_NO_TELEMETRY=1 HYPERFRAMES_NO_FEEDBACK=1 HYPERFRAMES_NO_CAPTURE_DOTENV=1, and always say no to the "usage note" |
+| 6-15 | Remotion skills | remotion-dev/skills | 📦 (company licence needed only for companies above Remotion's size limit) |
+| 16 | ffmpeg-skill | kajisho5/ffmpeg-skill | ✅ (stdlib scripts, FFmpeg 6.1) |
+| 17 | auto-editor | WyattBlue/auto-editor | ✅ venv 31.12.0 (silence cutting) |
+| 18 | editly | mifi/editly | ⛔ native GL build fails in the container; use ffmpeg-skill or HyperFrames |
+| 19 | MoviePy | Zulko/moviepy | ✅ venv |
+| 20 | PySceneDetect | Breakthrough/PySceneDetect | ✅ venv (opencv-headless) |
+| 21-25 | DaVinci Resolve MCP, Resolve AI Bridge, After Effects MCP, Premiere+Photoshop MCP, VectCut (CapCut) | various | 🖥️ need the desktop app on the owner's computer |
+| 26 | OpenMontage | OpenMontageInc/OpenMontage | ⛔ not installed yet: large agent framework, review before use |
+| 27 | FrameJam | moritzkremb/framejam | ✅ skill + 18 playbooks; its review page (localhost:2400) only works on the owner's computer. Never use `share: true` without asking |
+| 28 | HyperFrames community skills | heygen-com/hyperframes-community-skills | ✅ as hf-* (vox-explainer, camera-3d-captions, p5-paint-animation, duo, …). session-story sends frames to Gemini only if GEMINI_API_KEY is set: keep it unset |
+| 29 | Revideo | midrender/revideo | ✅ `revideo` CLI |
+| 30 | Motion Canvas | motion-canvas/motion-canvas | 📦 use via npm per project |
+| 31, 34 | Blender MCP, TouchDesigner MCP | | 🖥️ |
+| 32 | Manim | ManimCommunity/manim | ✅ venv 0.22.1 (needed libpango1.0-dev) |
+| 33, 35 | Manim MCP, Nakkas | | ⛔ not needed: Claude drives Manim / SVG directly |
+| 36 | Kokoro | hexgrad/kokoro | 📦 kokoro-onnx in the venv |
+| 37-40 | Coqui TTS, Bark, CosyVoice, Fish Speech | | 🎮 GPU-heavy; Chatterbox + Kokoro already cover voice |
+| 41-43 | Whisper, WhisperX, whisper.cpp | | 📦 faster-whisper in the venv covers word timestamps |
+| 44-45 | YouTube transcript MCPs | | ⛔ vidIQ's video_transcript does this already |
+| 46-50 | ComfyUI, Comfy Pilot, Wan 2.2, FramePack, LivePortrait | | 🎮 need a good GPU |
+| 51-53 | LatentSync, Real-ESRGAN, RIFE | | 🎮 GPU (RIFE/ESRGAN possible on CPU but very slow) |
+| 54 | rembg | danielgatis/rembg | ✅ venv (CPU) |
+| 55 | yt-dlp | yt-dlp/yt-dlp | ✅ venv: only for the owner's own or licensed videos |
+| 56-57 | MusicGen, ACE-Step | | 🎮 GPU; MusicGen weights are non-commercial, so don't use them for Hue & Hem |
+| 60 | OBS MCP | royshil/obs-mcp | 🖥️ |
