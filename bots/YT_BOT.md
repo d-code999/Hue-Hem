@@ -24,14 +24,16 @@ Runs nightly at 11:41 pm IST and prepares TOMORROW's two uploads. Divya approves
    - "ना मतलब ना", share with a parent of a son, and comment "ना मतलब ना".
 4. Thumbnail: one face plus one Hindi hook line (Mukta ExtraBold) that doesn't give the idea away. 1280x720, under 2 MB.
 5. Metadata:
-   - Hindi title under 100 characters.
-   - Description that starts with the movement line, then the story, the CTA block and the chapters.
+   - Follow `bots/yt_keywords.md` exactly (keyword bank, title formula, description template, tags order).
+   - Hindi title under 100 characters: curiosity hook + one Tier-1 phrase + one topic phrase.
+   - The description's first 150 characters hold a Tier-1 phrase and a topic phrase, then the movement line, the story, the CTA block and the chapters.
+   - Refresh the keyword bank monthly with its free script (no paid credits without the owner's OK).
    - Hashtags led by #नामतलबना #बेटेकीपरवरिश #NaMatlabNa, max 15. Tags as in bots/AUTOPILOT_PLAN.md.
 
 ## Short (20-45 s, 9:16)
 - Cut the strongest 20-30 s moment from the newest episode: blurred-fill background, a big Hindi hook on top, and the punchline caption.
 - End card "पूरी कहानी चैनल पर". Each episode can feed 2-3 Shorts on later days.
-- Title ends with #shorts. The description carries the movement line and hashtags.
+- Title ends with #shorts and uses a Tier-3 phrase from `bots/yt_keywords.md`. The description carries the movement line and hashtags.
 
 ## Post through vidIQ
 1. vidiq_video_upload → `bots/vidiq_put.sh` → ready.
