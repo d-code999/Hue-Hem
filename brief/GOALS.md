@@ -30,7 +30,7 @@ Last 30 days on Instagram: Reels averaged about 260 views and 0-2 shares each. T
 | 7 | Instagram | Carousel (saves + follows) | 10:37 am | IG bot |
 | 8 | Instagram | Story set A (poll or quiz) | 11:07 am | IG bot |
 | 9 | Instagram | Story set B (reshare tonight's Reel + link sticker) | 8:37 pm | IG bot |
-| 10 | Flex | 3rd Reel, a collab, or a LinkedIn/Threads post once connected | head decides | either |
+| 10 | Flex | Trend piece made the same afternoon by the 2:47 pm flex-slot task (follows the head's slot-10 brief if there is one; default: Instagram Reel) | 6:37 pm default, or as the plan says | flex-slot task (production session) |
 
 Constraint: on the free vidIQ plan, YouTube uploads are capped at **3 a day**. More needs another publishing route (see `brief/ACCESS_AND_SKILLS.md`).
 

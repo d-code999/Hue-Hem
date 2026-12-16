@@ -50,3 +50,7 @@ Run a strategy review covering niche fit, format mix, series performance and the
 - You may reassign any piece between bots and change formats, times or volume to hit the goals.
 - You may **not** publish, spend credits or money, or post to the personal channel without Divya's yes. Ask in one clear line.
 - Be honest: if the target is slipping, say so with numbers and say what you are changing.
+
+## Flex slot (#10)
+A separate task in the production session runs at **2:47 pm IST** and makes slot #10 for that same evening (default: an Instagram Reel at 6:37 pm).
+To steer it, write a full brief for slot #10 in the day's plan. If there is no brief, it picks the strongest fresh trend that isn't already planned. Review its output in the morning run like any other piece.
