@@ -6,12 +6,13 @@ Load the skill `studio-head` (`skill/studio-head/SKILL.md`) and follow it.
 
 ## Setup each run
 1. Get the code. Call add_repo for d-code999/Hue-Hem with push access, then clone it to /home/user/Hue-Hem.
-2. Copy `skill/studio-head`, `skill/video-taste`, `skill/youtube-showrunner` and `skill/third_party/*` into `~/.claude/skills/`.
-3. Read, in order:
+2. Run `bash tools/setup_free_tools.sh` (free toolbox: see `tools/CATALOG.md`).
+3. Copy `skill/studio-head`, `skill/video-taste`, `skill/youtube-showrunner` and `skill/third_party/*` into `~/.claude/skills/`.
+4. Read, in order:
    - `brief/USER_BRIEF.md`
    - `brief/GOALS.md`
    - `brief/USER_INSTRUCTIONS_LOG.md` (if present)
-   - `brief/ACCESS_AND_SKILLS.md`
+   - `brief/ACCESS_AND_SKILLS.md`, `brief/PUBLISHING.md`, `brief/YOUTUBE_DIRECTION.md`, `tools/CATALOG.md`
    - `bots/yt_log.md`, `bots/ig_log.md`, `bots/yt_learnings.md`
    - the last 3 files in `bots/daily_plan/`
 

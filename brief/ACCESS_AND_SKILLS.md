@@ -4,7 +4,7 @@
 | # | Item | Status | Why it matters | Fix |
 |---|---|---|---|---|
 | 1 | **vidIQ credits** | **2 left**; most research and analytics tools cost 5 | Trending/outlier search, keyword research, title and thumbnail scoring, IG post analytics | Buy credits or upgrade the vidIQ plan. This is the single biggest unlock for research. |
-| 2 | vidIQ YouTube upload cap | 3 uploads a day on the free plan | Caps YouTube at 3 videos a day | A paid plan, or uploading directly in YouTube Studio |
+| 2 | vidIQ YouTube upload cap | 3 uploads a day on the free plan. **Uploading and publishing through vidIQ is free (0 credits)** | Caps YouTube at 3 videos a day | Manual publish pack + YouTube Studio scheduling (`brief/PUBLISHING.md`) |
 | 3 | Windsor YouTube connector | Connected to a different Google account than the vidIQ one | We may be reading the wrong channel's analytics | Confirm it's Boyneedstoknow; if not, reconnect Windsor with the channel's account |
 | 4 | Windsor plan | Trial: 30 days of history | Fine for now | Upgrade only if it is still needed in January |
 | 5 | LinkedIn / Threads | Not connected | Extra slots toward 10 a day | Connect them in Windsor (or vidIQ) if wanted |
@@ -23,7 +23,7 @@
 
 Honest view: **skills are not the gap.** Credits, access and analytics visibility are.
 
-## Free additions worth considering (say yes and a bot installs them)
-- **pytrends** (free, unofficial Google Trends client): India trend curves for topic scoring.
+## Free additions: APPROVED by Divya on 17 Dec and installed via `tools/setup_free_tools.sh` (see `tools/CATALOG.md`)
+- **trendspyg** (MIT) replaces pytrends, which was archived in 2025: India trend curves and daily trending searches.
 - **yt-dlp + Whisper** (free): download reference videos *for analysis only*, then transcribe them for hook and structure breakdowns. Don't re-upload anyone's footage.
 - **Manim Community** (free, MIT licence): precise animated diagrams and data for documentary explainers.

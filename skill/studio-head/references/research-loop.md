@@ -21,8 +21,8 @@ Spend free sources first. Paid credits (vidIQ, Apify) are only used with Divya's
 | What's breaking on YouTube in India (Hindi, parenting, Bigg Boss, social issues)? | WebSearch `mode: extended` for news from the last 48 h; YouTube trending via web | `vidiq_trending_videos`, `vidiq_outliers`, `vidiq_youtube_search`, `vidiq_keyword_research` |
 | Which Shorts formats are exploding? | skills `youtube-shorts`, `viral-reverse-engineering`, vidIQ skill `vidiq-shorts-inspiration` | `vidiq_watch_shortform_content` |
 | Which Reels formats and audio are trending (India + US)? | skills `ig-viral`, `trend-jacking`; @creators and Later/Hootsuite trend posts via WebSearch | `vidiq_instagram_tiktok_outlier_search`, `vidiq_tiktok_trending_sound_search` |
-| What is the internet arguing about today? | WebSearch, Google Trends (India) pages | `vidiq_x_trending_post_search` |
-| Competitors and outliers in our niche | skill `competitor-analysis`; repo skill `skill/third_party/reverse-any-video` | `vidiq_list_competitors`, `vidiq_similar_channels`, Apify scrapers |
+| What is the internet arguing about today? | **trendspyg** (`download_google_trends_rss(geo='IN')`, plus interest-over-time for candidate topics); WebSearch | `vidiq_x_trending_post_search` |
+| Competitors and outliers in our niche | skill `competitor-analysis`; **yt-dlp + PySceneDetect + faster-whisper** to break down reference videos (pace, hook and structure); **youtube-comment-downloader** for audience language; repo skill `skill/third_party/reverse-any-video` | `vidiq_list_competitors`, `vidiq_similar_channels`, Apify scrapers |
 | Seasonal moments (Christmas, New Year, wedding season, year-end "Wrapped") | skill `seasonal-and-moment-marketing` | - |
 
 ## 3. Score each opportunity (keep 8/10 and above)

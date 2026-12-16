@@ -17,6 +17,7 @@ Runs nightly at 11:41 pm IST and prepares TOMORROW's two uploads. Divya approves
 - Channel id: UCS84u0_rWGDevHkBflQ6INg. NEVER post to "Divya Tripathi" @divyatripathi-y2h.
 
 ## Setup each run
+0. Run `bash tools/setup_free_tools.sh` (free tools: `tools/CATALOG.md`). Publishing and timing rules: `brief/PUBLISHING.md`. If vidIQ fails or the daily cap is hit, deliver the manual publish pack described there.
 1. Load the skill `video-taste` (brands.md: tone, cast, Hindi rules). Also use the cinematic-film skill and youtube-shorts / youtube-long-form if available.
 2. Read `bots/yt_calendar.md` and `bots/yt_log.md`. Pick the next unmade episode.
 

@@ -14,6 +14,7 @@ Runs nightly at 11:13 pm IST and prepares TOMORROW's posts. Divya approves in th
 - Goal: 10,000 followers by 31 Dec 2026 (baseline: 155 on 16 Dec). See AUTOPILOT_PLAN.md for milestones.
 
 ## Setup each run
+0. Run `bash tools/setup_free_tools.sh` (free tools: `tools/CATALOG.md`). Publishing and timing rules: `brief/PUBLISHING.md`. If vidIQ fails or the daily cap is hit, deliver the manual publish pack described there.
 1. Load the skill `video-taste` first and follow it. It holds the brand, taste log, quality bar and caption rule.
 2. Third-party skills to use: ig-reel (hooks + hookscore.py), ig-caption, ig-carousel, ig-viral, ig-human (de-slop every caption), marketing-psychology.
 3. Read `bots/ig_calendar.md` and `bots/ig_log.md`. Pick tomorrow's row; skip topics already in the log.

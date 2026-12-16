@@ -7,4 +7,5 @@
    - Instagram bot (`bots/IG_BOT.md`)
 3. Follow today's plan in `bots/daily_plan/` when one exists. It overrides the calendars.
 4. Never publish, spend credits or money, or post to the personal channel "Divya Tripathi" without the owner's explicit yes.
-5. Log results in `bots/*_log.md`, then commit and push to main.
+5. Free tools: `bash tools/setup_free_tools.sh` (`tools/CATALOG.md`). Publishing and timing: `brief/PUBLISHING.md`.
+6. Log results in `bots/*_log.md`, then commit and push to main.
