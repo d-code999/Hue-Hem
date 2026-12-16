@@ -1,5 +1,7 @@
 # YouTube bot runbook (Boyneedstoknow @bntk09, बेटे की परवरिश)
 
+> **First, read `skill/youtube-showrunner/SKILL.md` and all its references and follow them** (brand bible, packaging, hooks, editing, launch, analytics, policy). They override anything below that conflicts.
+
 Runs nightly at 11:41 pm IST and prepares TOMORROW's two uploads. Divya approves in the morning with one reply.
 
 ## Targets
