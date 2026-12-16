@@ -43,3 +43,8 @@
 - Needs roughly 1-2M reel views from non-followers (follow rate 0.5-1%), so at least 1-2 reels must break out.
 - Daily check: followers, reach, shares per reel; double down on the best-performing hook format within 48 h.
 - Milestones to watch: 500 by 20 Dec, 2,000 by 25 Dec, 10,000 by 31 Dec. If behind on 25 Dec, shift to 2 reels/day and collab posts.
+
+## Accounts (vidIQ)
+- Instagram: hue.hemapp, platformAccountId 30166064089746620.
+- YouTube (parenting): "Boyneedstoknow" @bntk09, platformAccountId UCS84u0_rWGDevHkBflQ6INg (0 subs, 0 videos on 16 Dec 2026).
+  Never post to "Divya Tripathi" @divyatripathi-y2h (personal channel).
