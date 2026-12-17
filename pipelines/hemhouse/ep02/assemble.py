@@ -2,8 +2,8 @@
 import sys, json, subprocess, os, numpy as np, soundfile as sf
 sys.path.insert(0, '.'); from script import L
 SR = 24000; RH = '/root/.bkp/rhubarb/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb'
-HOLD = {'p4': 2.8, 'h1': .2}
-TEMPO = 1.04   # Chatterbox reads a little slow; this keeps the talk snappy   # extra beats for intros / soap zooms / doorbell
+HOLD = {'p4': 2.2, 'h1': .2}
+TEMPO = 1.08   # Chatterbox reads a little slow; this keeps the talk snappy   # extra beats for intros / soap zooms / doorbell
 LEAD = .55   # black + light-switch before the first word
 def squeeze(a, thr=.012, keep=.28):
     env = np.convolve((np.abs(a) > thr).astype(float), np.ones(int(.03*SR)), 'same') > 0; out = []; i = 0; n = len(a)

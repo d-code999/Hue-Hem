@@ -53,8 +53,8 @@ FACE = {'HEM': .22, 'TIA': .24, 'PIN': .5, 'MM': .17}   # face height as a fract
 # light: (ambient, spotlight gain, tint) ; spotlight follows the speaker
 T1 = lambda k: ('trap%d' % k, 540, 300, -1, None)
 P = {
- 'n1': dict(shot='TIA_MED', ex={'TIA': 'guilty'}, light='warm', ov=[('score', 540, 330, .4, 3.2), ('ph_sale', 800, 960, 'cpw', None)], sfx=[('pop', .4), ('shimmer', 'cpw')], music=1),
- 't1': dict(shot='TIA_MED', ex={'TIA': 'excited'}, light='warm', ov=[('ph_sale', 800, 960, -1, None)], music=1),
+ 'n1': dict(shot='TIA_MED', ex={'TIA': 'guilty'}, light='warm', ov=[('score', 540, 330, .4, 3.2), ('ph_sale', 845, 980, 'cpw', None)], sfx=[('pop', .4), ('shimmer', 'cpw')], music=1),
+ 't1': dict(shot='TIA_MED', ex={'TIA': 'excited'}, light='warm', ov=[('ph_sale', 845, 980, -1, None)], music=1),
  'm1': dict(shot='MMP', ex={'MM': 'smug'}, light='pink', ov=[('ph_sale', 770, 860, -1, None)], shake=10, sfx=[('glitch', 0), ('heartbeat', .2)]),
  'h1': dict(shot='HEM_MED', ex={'HEM': 'brow'}, light='spot', punch=.06, sfx=[('sting', 'end')]),
  'p1': dict(shot='PIN_CU', ex={'PIN': 'excited', 'HEM': 'smirk'}, light='warm', sfx=[('badum', 'end')], music=1),
