@@ -92,3 +92,10 @@ Compiled 16–17 Dec 2026 by the main production session. Quotes are verbatim wh
 
 - 17 Dec 2026: "Whenever using a dark red, pair it with the light olive green" (Sage Olive #3E5B49 from her board). Avoid red-plus-dark-green combinations that look like Christmas. Keep the light beige background. She likes "The Hem House" and asked for the cast sheet in other shades.
 - 17 Dec 2026: Picked colourway A (paper beige base, sage-olive, cherry) for the Hem House and the whole brand. Brand board v4 replaces v3.
+- 17 Dec 2026: Character personalities set (see brand/VOICE_BIBLE.md).
+  - Ms. Hem: the snooty, entitled "Devil Wears Prada" boss who still delivers the most useful information.
+  - Tia: dramatic, goofy, innocent, self-aware, honest, ethical.
+  - Mr. Markdown: nasty, dismissive, proud; sarcasm is his first language.
+  - Pinny: a comedian who jokes about everything.
+  - Each character narrates differently. Accents stay simple and clear.
+  - Every video needs a hook from the first second, like the reference ad. Storytelling must be engaging and spicy.
