@@ -33,6 +33,19 @@ S['1_thread'] = dict(bg='#173A2E',
 <img class="art" src="{P}art_bag_thread.png" style="left:700px;top:70px;width:520px;height:520px">
 <div class="tag" style="left:1150px;top:540px;font-size:26px">€53</div>
 <div class="cr" style="position:absolute;left:700px;top:630px;width:520px;font-size:13px">{CR_BAG}</div>''')
+S['yt_short'] = dict(bg='#173A2E',
+ cover=f'''<div class="lab" style="position:absolute;top:250px;width:100%;text-align:center">Tia's Case Files · <b>No. 1</b></div>
+<div style="position:absolute;top:315px;width:100%;text-align:center;font:500 86px/1.12 Cas;letter-spacing:-.01em">Why a €2,600 Dior Bag<br>Cost <span style="color:#FF4A55">€53</span> to Make</div>
+<img class="art" src="{P}art_bag_thread.png" style="left:130px;top:570px;width:820px;height:820px">
+<div class="tag" style="left:880px;top:1330px">€53</div>
+<div style="position:absolute;top:1445px;width:100%;text-align:center;font:400 64px/1.1 ISi;color:#F3EBDC">What a Milan Court Found<br><span style="color:#FF4A55">Behind the Label</span></div>
+<div style="position:absolute;top:1615px;width:100%;text-align:center;font:700 30px Man;letter-spacing:.06em;color:#C9BFAE">€2,600 ≈ ₹2.57 LAKH &nbsp;·&nbsp; €53 ≈ ₹5,230</div>
+<div class="cr" style="position:absolute;top:1675px;width:100%;text-align:center">{CR_BAG}</div>''',
+ thumb=f'''<div class="lab" style="position:absolute;left:70px;top:96px;font-size:22px">Tia's Case Files · <b>No. 1</b></div>
+<div style="position:absolute;left:66px;top:150px;width:600px;font:500 76px/1.1 Cas;letter-spacing:-.01em">The €2,600<br>Dior Bag That<br>Cost <span style="color:#FF4A55">€53</span><br>to Make</div>
+<img class="art" src="{P}art_bag_thread.png" style="left:700px;top:70px;width:520px;height:520px">
+<div class="tag" style="left:1150px;top:540px;font-size:26px">€53</div>
+<div class="cr" style="position:absolute;left:700px;top:630px;width:520px;font-size:13px">{CR_BAG}</div>''')
 # 2. REDACTED: oxblood, Cormorant, court in cobalt, one red redaction bar.
 S['2_redacted'] = dict(bg='#3A1216',
  cover=f'''<div class="lab" style="position:absolute;top:360px;width:100%;text-align:center;color:#E3C9B8">Case File <b style="color:#fff">No. 1</b> · Dior</div>
