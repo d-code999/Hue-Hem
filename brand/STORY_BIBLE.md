@@ -63,8 +63,9 @@ Each episode is 35-60 s, opens on a hook, runs one Desk Talk game (guess or veto
 |---|---|---|---|---|
 | 1 | Fri 18 | "The Intern" | Cost per wear (₹4,000 blazer = ₹20 a wear) | Tia arrives with 14 shopping apps; Pinny hides her card |
 | 2 | Sat 19 | "70% Off" | Anchoring: the "original" price is a story | Mr. Markdown appears in Tia's phone for the first time |
-| 3 | Sun 20 | "Ninth Black Top" | Colour seasons: why the colour near your face matters | Ms. Hem scans Tia (Hue & Hem app reveal) |
-| 4 | Mon 21 | "Paper-Thin" | Fabric weight beats price (Leeds/WRAP 2025 test) | Pinny's pins droop: Tia's haul arrives |
+| 3 | Sun 20 | "Midnight Visitor" | 7 sourced fashion-industry secrets (brand/episodes/ep03_midnight_visitor.md) | Mr. Markdown tiptoes into Tia's room at midnight, takes her phone, sends deals (owner's idea, 17 Dec) |
+| 4 | Mon 21 | "Ms. Hem Finds Out" (+ "Ninth Black Top": colour seasons, Hue & Hem app reveal) | Colour seasons: why the colour near your face matters | Ms. Hem sees the midnight notifications and scans Tia |
+| 4b | later | "Paper-Thin" | Fabric weight beats price (Leeds/WRAP 2025 test) | Pinny's pins droop: Tia's haul arrives |
 | 5 | Tue 22 | "Add to Cart" | The dopamine of buying vs owning | Tia hides a parcel from Ms. Hem |
 | 6 | Wed 23 | "Party in One Wear" | The once-worn party outfit | Granny Regretta's cameo: a famous fashion fail |
 | 7 | Thu 24 | "Christmas Eve at the House" | Styling what you already own | Tia's first outfit in the palette. Pinny cries gold. |

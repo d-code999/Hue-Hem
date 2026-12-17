@@ -1,7 +1,8 @@
 # Ep 3 "Midnight Visitor": caption
 
 ## Instagram
-It's midnight. She's asleep. He's not. 👀🏷️
+Nobody talks about this side of fashion. 🤫🏷️
+It's midnight. She's asleep. He's not.
 
 Mr. Markdown sneaks into Tia's room, grabs her phone… and whispers 7 things fashion brands never say out loud.
 

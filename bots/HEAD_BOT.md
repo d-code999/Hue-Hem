@@ -34,6 +34,11 @@ Load the skill `studio-head` (`skill/studio-head/SKILL.md`) and follow it.
    - any decision only she can make;
    - anything blocked (credits, access).
 
+## Hooks (owner's hook bank, 17 Dec 2026)
+Every piece takes its first spoken line, cover headline and caption first line from `brief/HOOK_BANK.md` (controversy,
+storytelling, relatability, authority, curiosity, bonus). Pick the family that fits the topic, fill it with a specific true detail,
+rotate families through the week, and log which family each post used so the weekly review can tell which one wins.
+
 ## Topic hunt (owner request, 17 Dec 2026): every evening run, before deciding the slate
 Divya asked for the topics that are **most controversial, most talked about and most viral** in fashion, styling, clothes and brands.
 1. Scan for them:

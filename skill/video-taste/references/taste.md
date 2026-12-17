@@ -124,3 +124,5 @@ seem to disagree, follow the quote.
   - Narrator and Pinny use the Chatterbox default voice from the posted T-shirt-myth reel, unshifted. They should be chirpy, full of life, mystery plus enthusiasm.
   - Story needs a bridge before the lesson (Hem quizzes Tia; she tries and fails).
   - Pinny = Indian observational comedian (uncles, tailors, mummy, Diwali money), never maths jokes.
+
+- 17 Dec 2026: the owner sent a hook bank for Instagram and YouTube ("will help you decide the topic, the hook statements, the cover and the captions"). Saved in `brief/HOOK_BANK.md`. Rule: the first line spoken, the cover headline and the caption first line come from one hook in that bank, filled with a specific true detail.
