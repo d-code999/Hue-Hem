@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" id="pinny_v2">
+ <defs>
+  <radialGradient id="pvVel" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#C02640"/><stop offset=".5" stop-color="#8A1024"/><stop offset="1" stop-color="#4E0716"/></radialGradient>
+  <radialGradient id="pvCal" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#3F7A60"/><stop offset="1" stop-color="#1D3D2E"/></radialGradient>
+  <radialGradient id="pvEye" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#FFFDF6"/><stop offset="1" stop-color="#E6DCC8"/></radialGradient>
+  <radialGradient id="pvIris" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#8B5A36"/><stop offset=".7" stop-color="#5A3320"/><stop offset="1" stop-color="#2E1A10"/></radialGradient>
+  <radialGradient id="pvBlush" r="50%"><stop offset="0" stop-color="#F1D27C" stop-opacity=".55"/><stop offset="1" stop-color="#F1D27C" stop-opacity="0"/></radialGradient>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="4" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.1 0 0 0 -0.45" result="d"/><feComposite in="d" in2="SourceGraphic" operator="in" result="g"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="g"/></feMerge></filter>
+  <filter id="velvet" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.09" numOctaves="4" seed="9" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 .55  0 0 0 0 .6  1.6 0 0 0 -0.72" result="hi"/><feComposite in="hi" in2="SourceGraphic" operator="in" result="h"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="h"/></feMerge></filter>
+ </defs>
+ <g filter="url(#grain)">
+ <!-- pins (behind body top) -->
+ <g id="pins" stroke-linecap="round">
+  <g stroke="#C9CCCF" stroke-width="3.5">
+   <path d="M170,250 L138,150"/><path d="M205,228 L192,120"/><path d="M290,226 L316,118"/><path d="M330,248 L370,160"/><path d="M250,222 L252,104"/>
+  </g>
+  <circle cx="138" cy="146" r="13" fill="#F1D27C"/><circle cx="192" cy="116" r="13" fill="#2F5A47"/><circle cx="252" cy="98" r="15" fill="#C8102E"/><circle cx="316" cy="114" r="13" fill="#F3EBDC"/><circle cx="371" cy="156" r="13" fill="#F1D27C"/>
+  <circle cx="248" cy="94" r="5" fill="#FF8FA0" opacity=".8"/>
+  <path d="M244,88 l4,-10 l4,10" fill="#F1D27C" opacity=".9"/>
+ </g>
+ <!-- feet + hands -->
+ <ellipse cx="200" cy="525" rx="34" ry="16" fill="#5E0A1A"/><ellipse cx="300" cy="525" rx="34" ry="16" fill="#5E0A1A"/>
+ 
+ 
+ <!-- body: velvet tomato with lobes -->
+ <g id="body">
+  <path d="M250,230 C350,226 430,282 428,370 C426,452 350,515 250,516 C150,515 74,452 72,370 C70,282 150,226 250,230 Z" fill="url(#pvVel)"/>
+  <g fill="none" stroke="#F1D27C" stroke-width="3" stroke-dasharray="9 8" stroke-linecap="round" opacity=".9">
+   <path d="M250,236 C190,300 180,430 210,512"/><path d="M250,236 C310,300 320,430 290,512"/>
+   <path d="M250,236 C140,280 110,400 150,490"/><path d="M250,236 C360,280 390,400 350,490"/>
+  </g>
+  <path d="M120,300 C140,270 180,255 210,252" stroke="#E0566C" stroke-width="10" fill="none" stroke-linecap="round" opacity=".35"/>
+ </g>
+ <!-- calyx crown + emery strawberry -->
+ <g id="crown">
+  <path d="M250,250 L208,214 L236,222 L226,182 L250,212 L274,182 L264,222 L292,214 Z" fill="url(#pvCal)" stroke="#16301F" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M250,212 C252,196 256,186 264,178" stroke="#2F5A47" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M286,214 C350,200 410,214 424,250" stroke="#F1D27C" stroke-width="2" fill="none"/>
+  <g transform="translate(90,-32)"><path d="M334,282 C322,282 316,294 322,306 C326,314 332,320 334,324 C336,320 342,314 346,306 C352,294 346,282 334,282 Z" fill="#B3142E" stroke="#5E0A1A" stroke-width="2"/>
+  <g fill="#F1D27C"><circle cx="329" cy="294" r="1.8"/><circle cx="339" cy="292" r="1.8"/><circle cx="334" cy="304" r="1.8"/><circle cx="328" cy="308" r="1.5"/><circle cx="341" cy="306" r="1.5"/></g></g>
+  <path d="M326,284 L334,278 L342,284" stroke="#2F5A47" stroke-width="4" fill="none" stroke-linecap="round"/>
+ </g>
+ <!-- face -->
+ <g id="face">
+  <ellipse cx="160" cy="388" rx="34" ry="20" fill="url(#pvBlush)"/><ellipse cx="340" cy="388" rx="34" ry="20" fill="url(#pvBlush)"/>
+  <g id="eye_L"><ellipse cx="200" cy="335" rx="40" ry="46" fill="url(#pvEye)" stroke="#3A0A0E" stroke-width="3"/><circle cx="206" cy="342" r="23" fill="url(#pvIris)"/><circle cx="206" cy="342" r="10" fill="#140B07"/><circle cx="214" cy="332" r="7" fill="#fff"/><circle cx="199" cy="352" r="3" fill="#fff" opacity=".7"/>
+   <path d="M156,330 C158,282 242,278 244,330 C224,312 178,312 156,330 Z" fill="#A3152D"/>
+   <path d="M156,330 C178,312 222,312 244,330" fill="none" stroke="#1E0A0C" stroke-width="6" stroke-linecap="round"/>
+   <path d="M158,328 L132,310 L150,326 Z" fill="#1E0A0C" stroke="#1E0A0C" stroke-width="3" stroke-linejoin="round"/></g>
+  <g id="eye_R"><ellipse cx="300" cy="335" rx="40" ry="46" fill="url(#pvEye)" stroke="#3A0A0E" stroke-width="3"/><circle cx="294" cy="342" r="23" fill="url(#pvIris)"/><circle cx="294" cy="342" r="10" fill="#140B07"/><circle cx="302" cy="332" r="7" fill="#fff"/><circle cx="287" cy="352" r="3" fill="#fff" opacity=".7"/>
+   <path d="M256,330 C258,282 342,278 344,330 C322,312 276,312 256,330 Z" fill="#A3152D"/>
+   <path d="M256,330 C278,312 322,312 344,330" fill="none" stroke="#1E0A0C" stroke-width="6" stroke-linecap="round"/>
+   <path d="M342,328 L368,310 L350,326 Z" fill="#1E0A0C" stroke="#1E0A0C" stroke-width="3" stroke-linejoin="round"/></g>
+  <path id="brow_L" d="M166,266 C184,248 214,246 232,256" fill="none" stroke="#F1D27C" stroke-width="5" stroke-dasharray="10 6" stroke-linecap="round"/>
+  <path id="brow_R" d="M268,250 C290,232 318,236 336,256" fill="none" stroke="#F1D27C" stroke-width="5" stroke-dasharray="10 6" stroke-linecap="round"/>
+  <g id="mouth"><path d="M214,404 C228,436 272,436 286,404 C266,414 234,414 214,404 Z" fill="#2A050B"/><path d="M234,424 C244,432 258,432 268,424 C258,418 244,418 234,424 Z" fill="#E0566C"/><rect x="243" y="406" width="14" height="11" rx="2" fill="#FBF5EA"/></g>
+ </g>
+ <g id="hands"><path id="hand_L" d="M80,392 C50,388 42,422 62,434 C80,444 96,430 98,416" fill="#9C1329" stroke="#4E0716" stroke-width="3"/>
+ <g id="hand_R"><path d="M420,340 C440,300 470,292 476,312 C482,330 462,350 440,362" fill="#9C1329" stroke="#4E0716" stroke-width="3"/><path d="M458,304 l8,-16 M470,312 l14,-10" stroke="#4E0716" stroke-width="3" stroke-linecap="round"/></g></g>
+ <!-- tape-measure belt -->
+ <g id="tape">
+  <path d="M84,418 C160,468 340,468 416,418 L420,450 C340,506 160,506 80,450 Z" fill="#F3EBDC" stroke="#C9B994" stroke-width="2"/>
+  <g stroke="#1C1A17" stroke-width="2">
+   <path d="M120,447 v8 M140,456 v12 M160,462 v8 M180,467 v12 M200,470 v8 M220,472 v12 M240,473 v8 M260,473 v12 M280,472 v8 M300,470 v12 M320,467 v8 M340,462 v12 M360,456 v8 M380,447 v12"/>
+  </g>
+  <text x="250" y="486" text-anchor="middle" font-family="Manrope" font-weight="800" font-size="15" fill="#8A1024">₹20 / WEAR</text>
+ </g>
+ </g>
+</svg>

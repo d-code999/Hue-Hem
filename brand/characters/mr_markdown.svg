@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700" id="mr_markdown">
+ <defs>
+  <linearGradient id="mmTag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5AAE"/><stop offset="1" stop-color="#E0157A"/></linearGradient>
+  <filter id="mmGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="4" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.1 0 0 0 -0.45" result="d"/><feComposite in="d" in2="SourceGraphic" operator="in" result="g"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="g"/></feMerge></filter>
+ </defs>
+ <g filter="url(#grain)">
+ <!-- string -->
+ <path d="M250,60 C230,30 270,20 262,0" stroke="#E6FF3B" stroke-width="3" fill="none"/>
+ <!-- body: suit of yellow with stickers -->
+ <g id="body">
+  <path d="M150,700 L160,500 C170,450 210,430 250,430 C290,430 330,450 340,500 L350,700 Z" fill="#E6FF3B"/>
+  <path d="M250,430 L224,520 L250,700 L276,520 Z" fill="#1C1A17"/>
+  <path d="M236,440 L250,470 L264,440 Z" fill="#FF2E93"/>
+  <g transform="translate(196,560) rotate(-14)"><circle r="34" fill="#FF2E93"/><text y="8" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="24" fill="#E6FF3B">70%</text></g>
+  <g transform="translate(306,610) rotate(10)"><rect x="-40" y="-18" width="80" height="36" rx="4" fill="#1C1A17"/><text y="9" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="24" fill="#FF2E93">SALE</text></g>
+  <!-- finger-gun arms -->
+  <path d="M165,490 C120,500 92,470 70,440" stroke="#E6FF3B" stroke-width="30" fill="none" stroke-linecap="round"/>
+  <path d="M60,440 l-34,-14 M60,440 l-8,20" stroke="#FF2E93" stroke-width="12" stroke-linecap="round"/>
+  <path d="M335,490 C380,500 408,470 430,440" stroke="#E6FF3B" stroke-width="30" fill="none" stroke-linecap="round"/>
+  <path d="M440,440 l34,-14 M440,440 l8,20" stroke="#FF2E93" stroke-width="12" stroke-linecap="round"/>
+ </g>
+ <!-- head: price tag -->
+ <g id="head" filter="url(#mmGlow)">
+  <path d="M250,52 L340,120 L340,410 C340,424 330,432 318,432 L182,432 C170,432 160,424 160,410 L160,120 Z" fill="url(#mmTag)"/>
+  <circle cx="250" cy="102" r="12" fill="#122319"/>
+  <!-- % eyes -->
+  <g id="eyes" fill="none" stroke="#1C1A17" stroke-width="9">
+   <circle cx="206" cy="200" r="22" fill="#fff"/><circle cx="294" cy="200" r="22" fill="#fff"/>
+   <path d="M234,250 L266,150" stroke="#E6FF3B" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <circle cx="212" cy="204" r="9" fill="#1C1A17"/><circle cx="288" cy="204" r="9" fill="#1C1A17"/>
+  <path id="brow_L" d="M180,166 L230,176" stroke="#1C1A17" stroke-width="9" stroke-linecap="round"/>
+  <path id="brow_R" d="M320,166 L270,176" stroke="#1C1A17" stroke-width="9" stroke-linecap="round"/>
+  <!-- barcode grin -->
+  <g id="mouth"><path d="M180,290 C200,370 300,370 320,290 Z" fill="#fff" stroke="#1C1A17" stroke-width="6"/>
+   <g stroke="#1C1A17"><path d="M198,300 v28" stroke-width="5"/><path d="M210,300 v40" stroke-width="2"/><path d="M220,300 v44" stroke-width="7"/><path d="M234,300 v48" stroke-width="3"/><path d="M244,300 v50" stroke-width="6"/><path d="M258,300 v50" stroke-width="2"/><path d="M268,300 v48" stroke-width="7"/><path d="M282,300 v44" stroke-width="3"/><path d="M292,300 v38" stroke-width="5"/><path d="M302,300 v26" stroke-width="2"/></g></g>
+  <text x="250" y="408" text-anchor="middle" font-family="Manrope" font-weight="800" font-size="20" fill="#E6FF3B" letter-spacing="2">ENDS TONIGHT</text>
+ </g>
+ </g>
+</svg>

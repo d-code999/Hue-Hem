@@ -1,3 +1,5 @@
+> **Update 17 Dec 2026:** Ms. Hem and Pinny now live in a story world, *The Hem House* (Season 1, 18–31 Dec). Cast, episodes and art style: `brand/STORY_BIBLE.md`. Cast sheet: `brand/hem_house_cast_v1.jpg`. The Ms. Hem and Pinny looks there replace the ones below where they differ.
+
 # New recurring characters (17 Dec 2026)
 
 Both use the **Desk Talk** grammar (`brand/REFERENCE_DESK_TALK.md`): the host on screen, an off-screen voice asking the viewer's questions, a guessing loop, then a veto game.
