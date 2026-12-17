@@ -132,3 +132,7 @@ Compiled 16–17 Dec 2026 by the main production session. Quotes are verbatim wh
 - "LVMH needs to have a full form" → Moët Hennessy Louis Vuitton card.
 - "they paid 53 euros to the supplier… That should be the core message" → hook, 2% maths card, "they barely get paid" card, ending.
 - "include the price tag in Indian currency" → ₹ alongside € (rate noted). Standing rule: show ₹ prices for Indian audience.
+
+## 17 Dec 2026: new thumbnail and cover style
+- Sent a reference post (uncomfortable.minds, "Why Self-Awareness Doesn't Make You Kinder"): "develop this kind of particular style for thumbnail design and for cover design… don't copy exactly… this should be your basic and building something on it."
+- Built 3 sample directions for Dior in pipelines/hemhouse/covers/style/ (solid deep colour, classic serif headline, a real photo made into a painterly blue duotone, one red accent): 1 Red Thread (green), 2 Redacted (oxblood), 3 Price Split (navy). Waiting for her pick.
