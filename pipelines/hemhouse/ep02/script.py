@@ -43,5 +43,5 @@ L = [
  ('h14','HEM',"Finally. A correct answer. And if a site still tricks you, call nineteen fifteen. That's the National Consumer Helpline.",.6,.4,.2),
  ('m7','MM',"You'll be back, sweetie. You always come back.",.8,.35,.3),
  ('p4','PIN',"Save this before your next sale. Your bank balance will thank you.",.85,.3,.3),
- ('n2','NAR',"Next time on The Hem House... why Tia's ninth black top is a big problem.",.75,.35,.4),
+ ('n2','NAR',"Next time on The Hem House... it's midnight. Tia is asleep. And someone... is in her room.",.75,.35,.4),
 ]

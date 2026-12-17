@@ -1,0 +1,47 @@
+<html><head><meta charset="utf-8"><style>@font-face{font-family:Brico;src:url(/home/user/Hue-Hem/brand/fonts/BricolageGrotesque.ttf)}body{margin:0;background:transparent}.L{width:1080px;height:1920px;position:relative;overflow:hidden}</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="7" result="n"/><feColorMatrix in="n" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.1 0 0 0 -0.5" result="d"/><feComposite in="d" in2="SourceGraphic" operator="in" result="g"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="g"/></feMerge></filter>
+<pattern id="stripe" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#EFE6D6"/><rect width="4" height="60" fill="#E4D8C2"/></pattern>
+<pattern id="wood" width="240" height="70" patternUnits="userSpaceOnUse"><rect width="240" height="70" fill="#8C6A4C"/><rect y="66" width="240" height="4" fill="#6E5139"/><rect x="120" width="4" height="70" fill="#6E5139"/></pattern>
+</defs></svg>
+<!-- back layer: wall, window, door, headboard, pillow -->
+<div class="L" data-out="room_back"><svg width="1080" height="1920" filter="url(#grain)">
+<rect width="1080" height="1180" fill="url(#stripe)"/>
+<rect y="1180" width="1080" height="740" fill="url(#wood)"/>
+<rect y="1150" width="1080" height="34" fill="#3E5B49"/>
+<!-- window with moon -->
+<rect x="420" y="190" width="360" height="430" rx="10" fill="#1F2A3A"/><circle cx="660" cy="300" r="54" fill="#F3EBDC"/><circle cx="640" cy="290" r="54" fill="#1F2A3A" opacity=".0"/>
+<g fill="#F3EBDC" opacity=".8"><circle cx="480" cy="250" r="3"/><circle cx="540" cy="380" r="2.5"/><circle cx="730" cy="450" r="3"/><circle cx="470" cy="520" r="2"/></g>
+<rect x="596" y="190" width="8" height="430" fill="#C9B79A"/><rect x="420" y="400" width="360" height="8" fill="#C9B79A"/>
+<rect x="410" y="180" width="380" height="450" rx="12" fill="none" stroke="#C9B79A" stroke-width="16"/>
+<path d="M380,160 C400,420 360,560 400,680 L440,680 C430,500 460,330 440,160 Z" fill="#8A1024"/><path d="M820,160 C800,420 840,560 800,680 L760,680 C770,500 740,330 760,160 Z" fill="#8A1024"/>
+<rect x="360" y="148" width="480" height="18" rx="9" fill="#3A0A0E"/>
+<!-- door, ajar -->
+<rect x="40" y="330" width="320" height="830" fill="#2A3F33"/>
+<path d="M60,350 L250,380 L250,1140 L60,1160 Z" fill="#3A0A0E"/>
+<rect x="30" y="320" width="340" height="16" fill="#C9B79A"/><rect x="30" y="320" width="16" height="840" fill="#C9B79A"/><rect x="354" y="320" width="16" height="840" fill="#C9B79A"/>
+<circle cx="225" cy="770" r="12" fill="#F1D27C"/>
+<!-- poster frame -->
+<rect x="880" y="300" width="150" height="200" fill="#F3EBDC" stroke="#3A0A0E" stroke-width="10"/><text x="955" y="410" font-family="Brico" font-size="44" text-anchor="middle" fill="#8A1024" font-weight="800">SALE</text>
+<!-- headboard + pillow -->
+<rect x="560" y="820" width="540" height="360" rx="40" fill="#3E5B49"/><rect x="590" y="850" width="490" height="300" rx="28" fill="none" stroke="#F1D27C" stroke-width="5" stroke-dasharray="14 10"/>
+<ellipse cx="900" cy="1080" rx="170" ry="70" fill="#F3EBDC"/>
+<rect x="540" y="1120" width="560" height="120" rx="20" fill="#EDE6FB"/>
+</svg></div>
+<!-- front layer: blanket over Tia -->
+<div class="L" data-out="blanket"><svg width="1080" height="1920" filter="url(#grain)">
+<path d="M520,1130 C620,1090 760,1100 820,1150 C900,1130 1040,1150 1100,1160 L1100,1420 L520,1420 Z" fill="#8A1024"/>
+<path d="M520,1130 C620,1090 760,1100 820,1150 C900,1130 1040,1150 1100,1160" fill="none" stroke="#F1D27C" stroke-width="6" stroke-dasharray="16 10"/>
+<rect x="520" y="1400" width="580" height="60" fill="#3A0A0E"/>
+<rect x="540" y="1440" width="30" height="120" fill="#3A0A0E"/>
+</svg></div>
+<!-- bedside table + lamp -->
+<div class="L" data-out="table"><svg width="1080" height="1920" filter="url(#grain)">
+<rect x="360" y="1150" width="190" height="24" rx="6" fill="#C9B79A"/><rect x="372" y="1174" width="166" height="230" fill="#B99B74"/><rect x="390" y="1200" width="130" height="80" rx="6" fill="#A68660"/><circle cx="455" cy="1240" r="7" fill="#F1D27C"/>
+<rect x="380" y="1404" width="16" height="70" fill="#8C6A4C"/><rect x="514" y="1404" width="16" height="70" fill="#8C6A4C"/>
+<rect x="490" y="1040" width="12" height="110" fill="#3A0A0E"/><path d="M450,980 L545,980 L525,1045 L470,1045 Z" fill="#F1D27C"/><ellipse cx="496" cy="1150" rx="34" ry="8" fill="#3A0A0E"/>
+</svg></div>
+<!-- phone (lying on the table / in hand) -->
+<div class="L" data-out="phone_dark" style="width:110px;height:200px"><svg width="110" height="200"><rect x="5" y="5" width="100" height="190" rx="18" fill="#1C1A17"/><rect x="13" y="17" width="84" height="166" rx="10" fill="#2A2A30"/></svg></div>
+<div class="L" data-out="phone_lit" style="width:110px;height:200px"><svg width="110" height="200"><rect x="5" y="5" width="100" height="190" rx="18" fill="#1C1A17"/><rect x="13" y="17" width="84" height="166" rx="10" fill="#FFE3F1"/><rect x="20" y="40" width="70" height="26" rx="6" fill="#FF2E93"/><rect x="20" y="76" width="70" height="26" rx="6" fill="#FF2E93" opacity=".7"/><rect x="20" y="112" width="70" height="26" rx="6" fill="#FF2E93" opacity=".5"/></svg></div>
+</body></html>

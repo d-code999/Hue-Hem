@@ -220,12 +220,19 @@ def audio():
             for q in (0, .32, .64): put('dhum', T[lid]['end']+q, .75 if q < .6 else .95)
             put('riser', T[lid]['end']-1.2, .25)
     put('sting', T['n2']['start']-.1, .5); put('dhum', T['n2']['start']-.15, .6)
-    mus = sfx.music(TOTAL)*.17; on = np.zeros(n)
+    if os.path.exists(B+'/music.wav'):   # licensed track (CC BY), looped, levelled
+        mt, _ = sf.read(B+'/music.wav', dtype='float32'); mt = mt[:len(mt)-int(4*SR)]; xf = int(2*SR); mus = mt.copy()
+        while len(mus) < n:   # loop with a 2 s crossfade (the track's own ending is dropped)
+            r = np.linspace(0, 1, xf); mus = np.concatenate([mus[:-xf], mus[-xf:]*(1-r)+mt[:xf]*r, mt[xf:]])
+        mus = mus[:n]
+        mus = mus/(np.sqrt(np.mean(mus**2))+1e-9)*.035
+    else: mus = sfx.music(TOTAL)*.17
+    on = np.zeros(n)
     for lid, p in P.items():
         if lid in T and p.get('music'):
             k = LN.index(T[lid]); a = T[lid]['start']-.2; b = LN[k+1]['start'] if k+1 < len(LN) else a+2
             on[int(a*SR):int(b*SR)] = 1
-    on = np.convolve(on, np.ones(int(.4*SR))/int(.4*SR), 'same')
+    on = np.convolve(on, np.ones(int(.4*SR))/int(.4*SR), 'same'); on = .4+.6*on if os.path.exists(B+'/music.wav') else on
     envv = np.convolve(np.abs(voice), np.ones(int(.2*SR))/int(.2*SR), 'same'); duck = 1-.6*np.clip(envv/.04, 0, 1)
     out = voice*1.0+fx+mus*on*duck
     out /= max(1e-6, np.abs(out).max())/.92
