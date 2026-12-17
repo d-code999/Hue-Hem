@@ -49,3 +49,8 @@ Signature lines: "Darling, no." · "Guess again." · "Wear it 30 times or don't 
 ## Reel captions (burned in)
 Bricolage Grotesque ExtraBold in Ivory (key word in Golden Coin or Cherry Bright) with a soft forest shadow, 1-4 words per beat, centred in the upper third. Each line changes on the spoken beat, as in the reference style (see `brand/REFERENCE_DESK_TALK.md`).
 
+
+## Owner rule (17 Dec 2026): dark red pairs with sage, never deep forest
+
+Whenever a dark red is used (Cherry Madder #8A1024 or Oxblood #3A0A0E), pair it with **Sage Olive #3E5B49**, the lighter green from the owner's Emerald + Cherry board (stripe 3). Deep red next to deep forest or emerald (#122319, #152C1C, #2F5A47) reads as Christmas, so don't put them side by side as the main pairing. The light beige base stays (Ivory #F3EBDC / Paper #EFE6D6).
+Cast-sheet options: `hem_house_cast_A_ivory_sage.jpg`, `B_sage_ivory`, `C_ivory_oxblood` (preview strip: `hem_house_cast_variants.jpg`).

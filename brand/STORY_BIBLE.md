@@ -100,3 +100,8 @@ Owner shared a reference illustration (hand-pencil editorial caricature by illus
 - **Status:** Ms. Hem v2 and Pinny v2 are in the new style. Tia and Mr. Markdown are drafts, restyled after the owner approves the direction.
 
 Files: `characters/ms_hem.svg` (v2, editorial), `characters/ms_hem_v1_cartoon.svg` (retired), `characters/pinny_v2.svg`, `characters/tia.svg`, `characters/mr_markdown.svg`. The cast sheet is `hem_house_cast_v1.jpg` (source `board_cast.html`).
+
+## Owner rule (17 Dec 2026): dark red pairs with sage, never deep forest
+
+Whenever a dark red is used (Cherry Madder #8A1024 or Oxblood #3A0A0E), pair it with **Sage Olive #3E5B49**, the lighter green from the owner's Emerald + Cherry board (stripe 3). Deep red next to deep forest or emerald (#122319, #152C1C, #2F5A47) reads as Christmas, so don't put them side by side as the main pairing. The light beige base stays (Ivory #F3EBDC / Paper #EFE6D6).
+Cast-sheet options: `hem_house_cast_A_ivory_sage.jpg`, `B_sage_ivory`, `C_ivory_oxblood` (preview strip: `hem_house_cast_variants.jpg`).

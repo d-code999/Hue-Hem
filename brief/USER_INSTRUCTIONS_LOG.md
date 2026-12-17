@@ -89,3 +89,5 @@ Compiled 16–17 Dec 2026 by the main production session. Quotes are verbatim wh
 - **YouTube bot**: scheduled task trig_01EKDKnc4nMGUPrWTxhaSUdh, 23:41 IST. bots/YT_BOT.md → reads skill/youtube-showrunner first; bots/yt_calendar.md; skips episodes marked "made in the main session".
 - Neither has the vidIQ connector attached yet; the owner must add it manually.
 - This main session (session_01FxeaHrivs4veef4sbZvvV5) makes the hero videos (Ep2, CASE FILEs).
+
+- 17 Dec 2026: "Whenever using a dark red, pair it with the light olive green" (Sage Olive #3E5B49 from her board). Avoid red-plus-dark-green combinations that look like Christmas. Keep the light beige background. She likes "The Hem House" and asked for the cast sheet in other shades.
