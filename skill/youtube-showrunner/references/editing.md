@@ -17,3 +17,9 @@
 - Big centred word-by-word captions (2-3 words on screen), the key word coloured.
 - Characters: our signature puppet cast (round heads, dot eyes, big expressions) in detailed, realistic 3D Indian sets (Three.js scene pipeline + Playwright render).
 - Format priority: 45-60 s vertical Shorts first (views + subs), plus a 6-8 min long version that reuses the same assets.
+
+### Rejected on 17 Dec (CASE FILE #01): do not repeat
+- Flat SVG puppets (round white heads, dot eyes) read as CHEAP. Do not use them for the main visuals.
+- 8+ minutes with many text cards and a character talking = boring. Keep long-form under ~3 min until retention proves otherwise; make the Short first.
+- Story/edit order failed: lock one story spine (hook, stakes, turn, payoff) and show the owner a 20 s test of the opening before a full render.
+- What WAS liked: thumbnails built from real photos of the people involved.
