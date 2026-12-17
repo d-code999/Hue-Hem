@@ -1,7 +1,7 @@
 # Art direction: style bible, toolbox and QA gate
 
 The head picks one **look** per piece from the table below and names it in the brief, so the bots never guess.
-Divya's taste rules (`skill/video-taste/references/taste.md`) always apply: clean not busy, real over fake, colour not greyscale, readable text, expressions and timing first.
+Hue & Hem visuals follow `brand/BRAND_SYSTEM.md` (the Natural Dye palette, Bricolage/Instrument/Manrope). Divya's taste rules (`skill/video-taste/references/taste.md`) always apply: clean not busy, real over fake, colour not greyscale, readable text, expressions and timing first.
 
 ## Looks we use
 | Look | When | Grammar | Build with |
@@ -11,6 +11,7 @@ Divya's taste rules (`skill/video-taste/references/taste.md`) always apply: clea
 | **Puppet / character drama** | बेटे की परवरिश episodes, Pinny reels | Expressions do the acting; hold the pause before the punchline; warm grade | `pipelines/parenting/puppet`, `pipelines/pinny_reel` |
 | **Kinetic-type Short** | Fast trend Shorts and Reels | Big bold captions synced to the word; a cut or zoom every 1-2 s; one-word punches | `remotion-captions`; `skill/third_party/hf-camera-3d-captions`; ffmpeg ASS captions |
 | **Editorial carousel** | Instagram carousels | Parchment/cream template, real photos with credits, one idea per slide | `covers/cover2.html`; Canva or Figma connectors; skill `ig-carousel` |
+| **Desk Talk** (two-voice host + off-screen friend; guessing loop + veto game) | Ms. Hem Reels (Instagram), Dr. Mann Shorts (YouTube) | See `brand/REFERENCE_DESK_TALK.md`: a caption every 1-2 s, an expression change each beat, objects pop onto the desk, a hand-drawn circle + arrow picks | Puppet rig + Remotion/GSAP; Kokoro voices; `brand/CHARACTERS.md` |
 | **POV / commentary** (Trending POV, Case File) | Bigg Boss-style trend takes | The owner's voice; real-clip-style screenshots used under fair-use limits; a case-file graphic system | `episodes/trend01_biggboss_uditi/` as the template |
 
 Optional paid or authorised extras (ask first):

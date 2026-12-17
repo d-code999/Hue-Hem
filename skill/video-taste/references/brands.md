@@ -6,11 +6,11 @@
   verdict is "don't buy", it suggests up to 3 better alternatives.
 - **Goal:** 10k followers. Content teaches the psychology, economics and environmental cost of fashion: think before
   you buy, style over trends, and the most sustainable purchase is the one you don't make.
-- **Brand palette:** yellow parchment paper #fbf6ea / #f3efe8 with deep maroon or red text #9e1830, #7a1526, #6a1424.
-  Mustard accent #f2c230, ink #141113. Text should feel embedded in the paper. Garments and products keep their
-  real colours.
-- **Type:** Poppins ExtraBold for captions and cards (English), Mukta ExtraBold for Hindi, Oswald for condensed display, Inter for body.
-  Avoid generic serif (she finds it overdone).
+- **Brand system v2 (17 Dec 2026, replaces the parchment + Poppins look): `brand/BRAND_SYSTEM.md` + `brand/hue_hem_brand_board.jpg`.**
+  The palette is "The Natural Dye Edit": Bone #EFE9DF, Soot Ink #1C1A17, Madder #8B2232 (hero red, Pinny), Indigo #26385C (STYLE), Haldi #D39B2A (MYTH), Verdigris #3F8F86 (PSYCH), Raw Linen #DDD3C2.
+  Type: Bricolage Grotesque ExtraBold (display), Instrument Serif Italic (1-3 word asides only), Manrope (body), Mukta (Hindi). Fonts are in `brand/fonts/`.
+  Feed posts are 3:4 (1080×1440), with a folio "NO. 0xx · THE HEM EDIT · SERIES" on every post.
+- **New characters:** Ms. Hem (magazine stylist, Hue & Hem) and Dr. Mann (psychologist, YouTube). See `brand/CHARACTERS.md`. Format grammar: `brand/REFERENCE_DESK_TALK.md`.
 - **Voice:** witty and sharp, it calls the viewer out with love, educates without shaming, and is never a typical fashion-influencer voice.
 - **Recurring formats:**
   - *Pinny* (3D mascot; Three.js `scene.html` pipeline). Daily trend reels: Wardrobe Wrapped, Dear Santa.
