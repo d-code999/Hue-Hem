@@ -8,6 +8,10 @@ Owner's direction (17 Dec 2026). Every character should be recognisable from **o
 - Accents are a *flavour*, never a puzzle.
 - Every line is burned in as an English caption. Hindi words keep the Hindi, with the meaning shown when it isn't obvious.
 
+**Desi rule (owner, 17 Dec):** every joke and reference must land for an Indian viewer in one hearing. Draw on Mummy, relatives, Sharma ji ka beta, WhatsApp family groups, Diwali office parties, exams, EMI, paisa vasool, sales and wedding season. No US pop-culture references.
+
+**Faces (owner, 17 Dec):** expressions must read on a phone at a glance: big mouths, big brow moves, fillers ("Hmm.", "Umm…"), dramatic pauses, grins. Every line gets its own expression, and a listener reacts in the cutaways.
+
 **Spice rule:** every scene has one person who wants something and one person who blocks it. No scene is two characters agreeing.
 
 ---
@@ -112,7 +116,12 @@ Owner's direction (17 Dec 2026). Every character should be recognisable from **o
 | Pinny | Fourth-wall asides and "Breaking news" bulletins; he's the closest thing to a narrator | Tape-measure ticker and bold sans captions |
 | Mr. Markdown | Pop-up ads and notifications; he interrupts the episode | Neon pink box with a countdown, glitch |
 
-## Voices (free text-to-speech first, Kokoro; human voices later if the series takes off)
+## Voices (in use for Ep 1: edge-tts Indian neural voices)
+Ms. Hem uses en-IN Neerja, Tia hi-IN Swara, Pinny hi-IN Madhur (pitched up), and Mr. Markdown en-IN Prabhat.
+Hindi-voice lines are written in Devanagari, English words included, so they're pronounced right. Captions stay in Roman Hinglish.
+Note: edge-tts uses Microsoft's free read-aloud service. It's fine for now, but once the page is monetised, switch to recorded human voices or a licensed TTS.
+
+### Fallback voices (Kokoro, Apache, offline)
 | Character | Kokoro voice to test | Pace |
 |---|---|---|
 | Ms. Hem | `bf_emma` / `bf_isabella` | slow, pauses before verdicts |

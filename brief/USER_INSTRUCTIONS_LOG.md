@@ -99,3 +99,4 @@ Compiled 16–17 Dec 2026 by the main production session. Quotes are verbatim wh
   - Pinny: a comedian who jokes about everything.
   - Each character narrates differently. Accents stay simple and clear.
   - Every video needs a hook from the first second, like the reference ad. Storytelling must be engaging and spicy.
+- 17 Dec 2026: Pinny's dialogues must be relatable to an Indian audience, with no US references, and the same goes for all characters' references. Expressions must be clearly visible on faces, with fillers, dramatic pauses and grins. Ep 1 rendered for review with Indian-accent voices.

@@ -5,7 +5,7 @@
 - introduce all four characters' voices;
 - Pinny steals Tia's card (the season's first secret);
 - Mr. Markdown's first whisper is the cliffhanger.
-**Status:** draft for the owner's approval. Not produced, not posted.
+**Status:** v2 rendered 17 Dec (`pipelines/hemhouse/ep01/out/HemHouse_Ep01_The_Intern.mp4`, 79 s). Waiting for the owner's review. Not posted.
 
 ## The hook (0–2 s)
 - **Banner (frame 1, before anyone speaks):** **"She has 14 shopping apps. The snobbiest stylist in India just hired her."**
@@ -93,3 +93,55 @@ Ms. Hem's Verdict Brow on the left, Tia's Gasp on the right, cherry "₹20?!" in
 4. Animate: 2D cut-out puppets with Remotion; mouth flaps synced to the audio; props pop in on the beat.
 5. Captions: Bricolage for the main captions, Instrument Serif for Ms. Hem, the tape ticker for Pinny, neon for Mr. Markdown.
 6. QA by the head bot, then the owner's approval. **Nothing is posted without the owner's yes.**
+
+## v2: final rendered lines (owner notes, 17 Dec)
+- Pinny was rewritten to be desi-relatable: Mummy's 40 WhatsApp groups, Sharma ji ka beta, exam-eve motivation, paisa vasool, and "Mummy ki tarah sambhaal ke rakh raha hoon".
+- No US references.
+- Tia speaks Hinglish.
+
+| Who | Line (caption) |
+|---|---|
+| TIA | Hi! Main Tia, aapki nayi intern! Aur mere phone mein 14 shopping apps hain! |
+| MS. HEM | Hmm. |
+| MS. HEM | Fourteen. |
+| MS. HEM | Thirteen too many. |
+| PINNY | 14 apps? Itne toh Mummy ke phone mein bhi nahi... aur unke 40 WhatsApp groups hain! |
+| MS. HEM | This blazer. ₹4,000. What does it cost me? |
+| TIA | Umm... ₹4,000? |
+| MS. HEM | Less. Guess again. |
+| TIA | ₹400? |
+| MS. HEM | Less. |
+| TIA | Ma'am please, bata do na! |
+| MS. HEM | Twenty. |
+| MS. HEM | I've worn it 200 times. |
+| TIA | KYAAA?! |
+| PINNY | Arey! Fashion mein MATHS? Sharma ji ka beta bhi shock mein hai! |
+| TIA | Mujhe yeh chahiye! Office Diwali party ke liye! |
+| MS. HEM | You don't. |
+| TIA | Kyun?! |
+| MS. HEM | Worn once. ₹799 a wear. |
+| MS. HEM | Darling, that's not a top. It's a very expensive selfie. |
+| TIA | Fine, yeh wali! Sab pehen rahe hain! |
+| MS. HEM | Exactly. That trend dies before your delivery arrives. |
+| PINNY | Monday ko trend, Wednesday ko end... bilkul exam se pehle wala motivation! |
+| TIA | Honest question? Meri college wali hoodie... 300 baar pehni hai. |
+| MS. HEM | ₹3 a wear. |
+| MS. HEM | Don't let it go to your head. |
+| PINNY | Hoodie ne toh poora paisa vasool kar diya! |
+| TIA | Arey! Mera card kahaan gaya? |
+| PINNY | Card? Kaunsa card? |
+| PINNY | Main toh bas... Mummy ki tarah, sambhaal ke rakh raha hoon. |
+| MR. MARKDOWN | Pssst... 70% off. Ends tonight, sweetie. |
+| MS. HEM | Not. |
+| MS. HEM | Him. |
+
+Voices: edge-tts neural Indian voices.
+
+| Character | Voice | Rate | Pitch |
+|---|---|---|---|
+| Ms. Hem | en-IN Neerja | +5% | -10 Hz |
+| Tia | hi-IN Swara | +28% | +8 Hz |
+| Pinny | hi-IN Madhur | +16% | +22 Hz |
+| Mr. Markdown | en-IN Prabhat | 0% | +2 Hz |
+
+Build: `cd pipelines/hemhouse/ep01 && CA_BUNDLE=/root/.ccr/ca-bundle.crt python3 voice.py && python3 ../lib/poses.py $PWD/build/poses && node ../lib/render_els.js ...` (see `pipelines/hemhouse/README.md`).
