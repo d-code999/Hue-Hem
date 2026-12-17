@@ -1,5 +1,14 @@
 # The two channels
 
+> **v4 (17 Dec 2026, owner picked colourway A): this block overrides the palette below.**
+> - **Base:** Paper #EFE6D6 (50%). Ivory Silk #F3EBDC for cards and for text on dark tiles.
+> - **The only green:** Sage Olive #3E5B49 (20%), used for ink, panels and statement tiles. Deep text tone: #2A3F33.
+> - **Reds:** Cherry Madder #8A1024 is the hero; Oxblood #3A0A0E is PSYCH. Use Cherry Bright #E23B4E only on dark tiles.
+> - **Gold:** Golden Coin #F1D27C works as thread only, on sage or cherry, never on paper. Marigold #C8551C is a spark (max 10%).
+> - **Christmas rule:** dark red always pairs with Sage Olive, never with Forest #122319 or Emerald #2F5A47. Those two are retired as main colours (emerald is allowed as a small detail, such as Pinny's calyx or a swatch). No tartan, no snow.
+> - **Board:** `brand/hue_hem_brand_board_v4.jpg` (source `board_v4.html`); v3 is retired. **Cast sheet:** `brand/hem_house_cast_v1.jpg` (colourway A).
+
+
 ## Hue & Hem (Instagram; huenhem.com)
 - **What:** an AI colour-analysis and styling app. Its key feature, *Scan and Decide*, takes a screenshot of a garment and
   gives a verdict on colour palette, body proportions, silhouette, fabric breathability for the weather, and cost; if the

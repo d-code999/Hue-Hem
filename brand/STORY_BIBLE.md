@@ -97,7 +97,7 @@ Owner shared a reference illustration (hand-pencil editorial caricature by illus
 - **Texture:** colour-pencil grain on everything (SVG `#grain` filter) and crushed velvet on blazers (`#velvet` filter). Warm paper (#EFE6D6) inside cards, Forest Night around them.
 - **No smoking props.** Ms. Hem holds a fabric swatch, a tape or her glasses.
 - **Pinny** gets the same language: velvet lids that sit low and sly over his eyes, a liner flick, and gold stitch brows.
-- **Status:** Ms. Hem v2 and Pinny v2 are in the new style. Tia and Mr. Markdown are drafts, restyled after the owner approves the direction.
+- **Status (17 Dec):** all four characters are in the editorial style. Colourway A (paper + sage + cherry) is final. Old cartoon versions are kept as `*_v1_cartoon.svg`.
 
 Files: `characters/ms_hem.svg` (v2, editorial), `characters/ms_hem_v1_cartoon.svg` (retired), `characters/pinny_v2.svg`, `characters/tia.svg`, `characters/mr_markdown.svg`. The cast sheet is `hem_house_cast_v1.jpg` (source `board_cast.html`).
 

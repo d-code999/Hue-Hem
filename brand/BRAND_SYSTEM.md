@@ -1,5 +1,14 @@
 # Hue & Hem brand system v3: "Emerald, Cherry & Gold" (chosen by Divya, 17 Dec 2026)
 
+> **v4 (17 Dec 2026, owner picked colourway A): this block overrides the palette below.**
+> - **Base:** Paper #EFE6D6 (50%). Ivory Silk #F3EBDC for cards and for text on dark tiles.
+> - **The only green:** Sage Olive #3E5B49 (20%), used for ink, panels and statement tiles. Deep text tone: #2A3F33.
+> - **Reds:** Cherry Madder #8A1024 is the hero; Oxblood #3A0A0E is PSYCH. Use Cherry Bright #E23B4E only on dark tiles.
+> - **Gold:** Golden Coin #F1D27C works as thread only, on sage or cherry, never on paper. Marigold #C8551C is a spark (max 10%).
+> - **Christmas rule:** dark red always pairs with Sage Olive, never with Forest #122319 or Emerald #2F5A47. Those two are retired as main colours (emerald is allowed as a small detail, such as Pinny's calyx or a swatch). No tartan, no snow.
+> - **Board:** `brand/hue_hem_brand_board_v4.jpg` (source `board_v4.html`); v3 is retired. **Cast sheet:** `brand/hem_house_cast_v1.jpg` (colourway A).
+
+
 Visual board: `brand/hue_hem_brand_board_v3.jpg` (source `brand/board_v3.html`), built from Divya's reference boards (`brand/ref_*.jpg`).
 **v3 replaces v2 ("The Natural Dye Edit")** and the older parchment look. The v2 board is kept only for history.
 **Brief:** bold, aesthetic, premium; it should scream sustainability without saying it.
