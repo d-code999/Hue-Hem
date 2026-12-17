@@ -105,3 +105,17 @@ Compiled 16–17 Dec 2026 by the main production session. Quotes are verbatim wh
   - Story problems: it started abruptly mid-dialogue with no story build-up ("looks very absurd").
   - Needed: story delivery, an introduction for each character "how we do it in a movie or episode or a daily soap", dramatic sounds, and lights that add depth.
   - She asked to redo the episode as v3: Chatterbox acted voices checked by Whisper, Rhubarb lip-sync, a narrator cold open, daily-soap zoom intros with name cards, lighting.
+- 17 Dec 2026 (Ep 1 v3 feedback): "I really liked the episode, the whole drama." What still needs work:
+  - Delivery still sounds robotic, "more than actual characters trying to have a conversation".
+  - The narrator reads out instead of flowing. Narration must be "super smooth, super relatable".
+  - Remove Pinny's maths joke; Pinny should "think like an Indian comedian".
+  - New script structure:
+    1. The narrator introduces the stylist, Pinny and the intern "in a very mystery yet enthusiastic voice".
+    2. Tia arrives ("so sorry I got late").
+    3. A bridge: "You're late. Who hired you in the first place? Let me first understand if you're the right hire… a few questions."
+    4. A quiz on cost per wear and styling. Tia gets none right but tries hard.
+    5. Pinny keeps up a running commentary.
+    6. Then the blazer lesson.
+  - Voice and tone:
+    - Pinny's voice = the one in the reel already posted on Instagram, and that reel's narration was good. Everything should be "very chirpy, very full of life".
+    - "Don't use Indian accent… switch to some other accent", for something more natural and easier to understand.

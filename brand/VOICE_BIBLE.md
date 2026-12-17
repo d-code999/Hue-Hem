@@ -120,7 +120,11 @@ Owner's direction (17 Dec 2026). Every character should be recognisable from **o
 
 Plain, simple English only. No Hinglish lines and no jargon. Indian references stay (mummy, Sharma ji's son, Diwali, WhatsApp groups), but they are said in English.
 
-## Voices (v3: Chatterbox acted voices; timbre cloned from an edge-tts reference clip, Whisper-checked)
+## Accent rule (17 Dec 2026)
+
+No Indian accent. Ms. Hem: British (en-GB Sonia timbre). Tia: neutral American (en-US Ava timbre). Mr. Markdown: British (en-GB Ryan). Narrator and Pinny: Chatterbox's default voice, as in the posted T-shirt-myth reel, unshifted (Pinny +3% pitch on punchlines). Chirpy and full of life. v4 settings: pipelines/hemhouse/ep01v4/script.py.
+
+## Voices (v3, superseded: Chatterbox acted voices; timbre cloned from an edge-tts reference clip, Whisper-checked)
 
 NAR from en-IN Prabhat, HEM from en-GB Hollie (lower), TIA from en-IN NeerjaExpressive (brighter), MM from en-GB Oliver (lower, slower), PIN uses Chatterbox's default calm male voice (approved), pitched up slightly. Settings are in pipelines/hemhouse/ep01v3/script.py.
 

@@ -119,3 +119,8 @@ seem to disagree, follow the quote.
   - Lip-sync comes from Rhubarb visemes.
   - Every episode opens with a narrator story set-up, and each new character gets a daily-soap zoom intro with a name card.
   - Use lighting (spotlight, warm pools, shadows) for depth.
+- 2026-12-17 Ep 1 v3 → v4: She loved the drama, but voices were still robotic and the narrator "reading out".
+  - Rules: no Indian accent for the Hem House (British Ms. Hem and Mr. Markdown, neutral American Tia).
+  - Narrator and Pinny use the Chatterbox default voice from the posted T-shirt-myth reel, unshifted. They should be chirpy, full of life, mystery plus enthusiasm.
+  - Story needs a bridge before the lesson (Hem quizzes Tia; she tries and fails).
+  - Pinny = Indian observational comedian (uncles, tailors, mummy, Diwali money), never maths jokes.
