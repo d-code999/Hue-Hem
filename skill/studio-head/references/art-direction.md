@@ -1,7 +1,7 @@
 # Art direction: style bible, toolbox and QA gate
 
 The head picks one **look** per piece from the table below and names it in the brief, so the bots never guess.
-Hue & Hem visuals follow `brand/BRAND_SYSTEM.md` (the Natural Dye palette, Bricolage/Instrument/Manrope). Divya's taste rules (`skill/video-taste/references/taste.md`) always apply: clean not busy, real over fake, colour not greyscale, readable text, expressions and timing first.
+Hue & Hem visuals follow `brand/BRAND_SYSTEM.md` (v3 "Emerald, Cherry & Gold", with Bricolage/Instrument/Manrope). Divya's taste rules (`skill/video-taste/references/taste.md`) always apply: clean not busy, real over fake, colour not greyscale, readable text, expressions and timing first.
 
 ## Looks we use
 | Look | When | Grammar | Build with |

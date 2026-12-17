@@ -46,11 +46,11 @@ FRIEND I want it.                 HOST You can have it. (reveal: our product)
 | Element | Theirs | Ours |
 |---|---|---|
 | Host | Illustrated woman in a teal blazer | **Ms. Hem** (Instagram) and **Dr. Mann** (YouTube). Our own designs, in our palette. |
-| Desk | Mint desk, sunset window | Raw Linen desk, bone wall, a window with a soft Haldi light (Ms. Hem); Verdigris and Indigo study (Dr. Mann) |
+| Desk | Mint desk, sunset window | Emerald velvet desk in a forest-green room with a warm gold lamp (Ms. Hem); an emerald and oxblood study with a chalkboard (Dr. Mann) |
 | Game | Price guess, 3 cups | Price or cost-per-wear guess; **3 garments or 3 parenting sentences** on the desk |
-| Pick marker | Yellow circle + arrow | Madder hand-drawn circle + arrow |
-| Labels | Yellow sticky notes | Raw Linen tags tied with string (garment hang-tags), and chalk sticky notes for Dr. Mann |
-| Info chips | White icon cards | Bone cards with an ink line icon + one word, in the series dye |
+| Pick marker | Yellow circle + arrow | Golden Coin hand-drawn circle + arrow |
+| Labels | Yellow sticky notes | Ivory hang-tags with gold edges, tied with string, and chalk sticky notes for Dr. Mann |
+| Info chips | White icon cards | Ivory cards with a forest line icon + one word, edged in the series colour |
 | CTA | "TAP BELOW" | "Send this to ___" mid-video + "Free colour scan ↓" (Hue & Hem), or "Part 2 on the channel" (Dr. Mann) |
 
 **Build:** 2D cut-out puppet rig (`pipelines/parenting/puppet/`) with an expression set, captions in our type, and objects animated in with Remotion or GSAP. Voice from free TTS (Kokoro), acted per line with pauses.

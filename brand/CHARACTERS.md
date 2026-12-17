@@ -1,7 +1,7 @@
 # New recurring characters (17 Dec 2026)
 
 Both use the **Desk Talk** grammar (`brand/REFERENCE_DESK_TALK.md`): the host on screen, an off-screen voice asking the viewer's questions, a guessing loop, then a veto game.
-Both are **original designs**: 2D illustrated, soft-shaded, with big expressive eyes and readable faces. They are built as cut-out puppets (`pipelines/parenting/puppet/`) with the expression set below.
+Both are **original designs**, dressed in the v3 palette (`brand/BRAND_SYSTEM.md`): 2D illustrated, soft-shaded, with big expressive eyes and readable faces. They are built as cut-out puppets (`pipelines/parenting/puppet/`) with the expression set below.
 
 ---
 
@@ -9,9 +9,9 @@ Both are **original designs**: 2D illustrated, soft-shaded, with big expressive 
 - **Who:** Editor-at-large of "The Hem Edit". She has styled covers for 20 years and now saves you from your own cart. Late 30s, Indian, very sharp, secretly kind.
 - **Look (in brand palette):**
   - sleek black bob with one silver streak;
-  - Madder-red oversized blazer over a Bone tee;
+  - Cherry Madder oversized velvet blazer over an Ivory silk tee;
   - thin gold hoops, and reading glasses on a chain that she lowers to judge;
-  - Raw Linen desk with garment hang-tags, a measuring tape and a fabric swatch book.
+  - emerald velvet desk with gold-edged garment hang-tags, a measuring tape and a fabric swatch book, in a forest-green room with warm lamp light.
 - **Off-screen voice: "Bestie"**, the viewer's proxy: impulsive, funny, always about to buy something. Lines of 1-5 words: "I want this one." "Why?!" "Just tell me!"
 - **Voice:** English with an Indian ear, crisp and dry, with a slight smile in the voice. Free TTS: Kokoro `bf_emma` or `bf_isabella` for Ms. Hem (test both) and a brighter `af_*` voice for Bestie. Act every line: pauses before the verdicts.
 - **Expressions:** neutral · smirk · eyes closed with a smug smile · eye-roll · glasses lowered with one brow raised · "darling, no" head tilt · rare genuine delight.
@@ -32,7 +32,7 @@ Both are **original designs**: 2D illustrated, soft-shaded, with big expressive 
 [2.6] HEM  "Much less. Guess again."                      → caption: Guess again.
 [3.8] BESTIE "₹400?"
 [4.6] HEM  "Less. Worn twice a week for two years…"       → chip: 200 wears
-[7.0] HEM  "…₹20 a wear."                                 → big Madder number: ₹20
+[7.0] HEM  "…₹20 a wear."                                 → big Golden Coin number: ₹20
 [8.2] BESTIE "What?"
 [8.8] HEM  "And that ₹799 party top you wore once? ₹799 a wear." (glasses down)
 --- veto game: 3 tops on the desk, hang-tags ---
@@ -44,7 +44,7 @@ Both are **original designs**: 2D illustrated, soft-shaded, with big expressive 
 [21.0] BESTIE "This one?"                (thin tee)
 [21.8] HEM  "Paper-thin. In a 2025 Leeds and WRAP test, heavier fabrics lasted longest." → tag: TOO THIN
 [26.0] BESTIE "Then what do I buy?!"
-[26.8] HEM  (rare smile) "Your colours. Heavier fabric. Goes with six things you own." → Madder circle + arrow on the 4th piece
+[26.8] HEM  (rare smile) "Your colours. Heavier fabric. Goes with six things you own." → gold circle + arrow on the 4th piece
 [30.5] HEM  "Send this to the friend with nine black tops." → banner
 [33.0] HEM  "Find your colours free. Link in bio."           → chip: huenhem.com
 [35.5] BESTIE "…okay, I want this one."   HEM "You can have it." (loops)
@@ -61,7 +61,7 @@ Both are **original designs**: 2D illustrated, soft-shaded, with big expressive 
   - **Girls:** taught to over-accommodate. A girl whose feelings were often brushed aside can grow into an adult who says yes to everything and no to herself.
 - **Look:**
   - silver-streaked bun, round tortoiseshell glasses;
-  - Verdigris kurta with an Indigo shawl;
+  - Emerald kurta with an Oxblood shawl;
   - a study with books, a plant and a small chalkboard;
   - her notes are chalk-style sticky notes.
 - **Off-screen voice: "Papa" or "Mummy"**, a loving, busy, everyday parent who says the common lines out loud. Never a villain: they say them because their own parents did.
@@ -89,18 +89,18 @@ Both are **original designs**: 2D illustrated, soft-shaded, with big expressive 
 [15.8] PAPA  "ठीक है… 'मैंने कहा ना, बस!'"                     → chalk note 3
 [17.6] MANN  (soft head-shake) "बात बंद, तो भरोसा बंद।"
 [20.5] BOTH  "तो फिर क्या कहें?!"
-[21.5] MANN  (hopeful smile) "बेटे से: 'रोना ठीक है। बताओ क्या हुआ?'"  → Verdigris circle on a new note
+[21.5] MANN  (hopeful smile) "बेटे से: 'रोना ठीक है। बताओ क्या हुआ?'"  → gold circle on a new note
 [25.5] MANN  "बेटी से: 'तुम्हारी ना भी उतनी ही ज़रूरी है।'"
 [29.0] MANN  "बच्चे बातें नहीं, आदतें सीखते हैं।"
 [32.0] MANN  "ये उस parent को भेजिए जो रोज़ ये कहता है।"         → banner
 [35.0] MANN  "पूरी बात: 'रोज़ की 5 गलतियाँ', चैनल पर।"             → end card (Short → long-form)
 ```
 **Before publishing:** source the claims about emotional suppression in boys and about emotional neglect and people-pleasing in the description (peer-reviewed or reputable bodies). Soften any claim that can't be sourced.
-**Thumbnail (long-form):** Dr. Mann's face (gentle, raised brow) + a chalk note "लड़के रोते नहीं" crossed out in Madder.
+**Thumbnail (long-form):** Dr. Mann's face (gentle, raised brow) + a chalk note "लड़के रोते नहीं" crossed out in Cherry Bright.
 
 ---
 
 ## Production order
-1. Divya approves the palette and the character looks (this file + `brand/hue_hem_brand_board.jpg`).
+1. Divya approves the palette and the character looks (this file + `brand/hue_hem_brand_board_v3.jpg`).
 2. The head assigns a bot to draw each character turnaround and expression sheet as an SVG cut-out puppet in brand colours, using free tools only, then rig it in `pipelines/parenting/puppet/`.
 3. First pieces: Ms. Hem Script 001 (Instagram Reel) and Dr. Mann Script 001 (YouTube Short), then judge them on shares.

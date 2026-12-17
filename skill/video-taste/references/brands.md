@@ -6,10 +6,10 @@
   verdict is "don't buy", it suggests up to 3 better alternatives.
 - **Goal:** 10k followers. Content teaches the psychology, economics and environmental cost of fashion: think before
   you buy, style over trends, and the most sustainable purchase is the one you don't make.
-- **Brand system v2 (17 Dec 2026, replaces the parchment + Poppins look): `brand/BRAND_SYSTEM.md` + `brand/hue_hem_brand_board.jpg`.**
-  The palette is "The Natural Dye Edit": Bone #EFE9DF, Soot Ink #1C1A17, Madder #8B2232 (hero red, Pinny), Indigo #26385C (STYLE), Haldi #D39B2A (MYTH), Verdigris #3F8F86 (PSYCH), Raw Linen #DDD3C2.
-  Type: Bricolage Grotesque ExtraBold (display), Instrument Serif Italic (1-3 word asides only), Manrope (body), Mukta (Hindi). Fonts are in `brand/fonts/`.
-  Feed posts are 3:4 (1080×1440), with a folio "NO. 0xx · THE HEM EDIT · SERIES" on every post.
+- **Brand system v3 (chosen 17 Dec 2026; replaces v2 and the parchment + Poppins look): `brand/BRAND_SYSTEM.md` + `brand/hue_hem_brand_board_v3.jpg`.**
+  Palette "Emerald, Cherry & Gold": Forest Night #122319 (base), Emerald #2F5A47 (STYLE), Cherry Madder #8A1024 (hero red, Pinny, Ms. Hem), Cherry Bright #E23B4E (red text on dark), Oxblood #3A0A0E (PSYCH), Golden Coin #F1D27C (headlines/accents), Marigold #C8551C (MYTH, max 10%), Ivory Silk #F3EBDC (text; every 3rd post is a light Ivory post).
+  Type: Bricolage Grotesque ExtraBold (display), Instrument Serif Italic in gold (1-3 word asides only), Manrope (body), Mukta (Hindi). Fonts are in `brand/fonts/`.
+  Feed posts are 3:4 (1080×1440), with a gold folio "NO. 0xx · THE HEM EDIT · SERIES" on every post.
 - **New characters:** Ms. Hem (magazine stylist, Hue & Hem) and Dr. Mann (psychologist, YouTube). See `brand/CHARACTERS.md`. Format grammar: `brand/REFERENCE_DESK_TALK.md`.
 - **Voice:** witty and sharp, it calls the viewer out with love, educates without shaming, and is never a typical fashion-influencer voice.
 - **Recurring formats:**
