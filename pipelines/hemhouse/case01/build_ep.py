@@ -41,13 +41,16 @@ P = {
  'c2':  dict(shot='WIDE', ex='excited', strap=True, tv='logo'),
  'c3':  dict(shot='WIDE', ex='proud', card='f_1946', tv='logo'),
  'c4':  dict(shot='WIDE', ex='think', card='f_lady', tv='bag'),
+ 'c1b': dict(shot='CU', ex='plead', card='f_core', push=.05),
  'c5':  dict(shot='EVID', photo='bag', card='f_why', ex='side'),
- 'c6':  dict(shot='CU', ex='gasp', card='f_margin', punch=.06),
+ 'c6':  dict(shot='WIDE', ex='think', card='f_lvmh', card2='f_ads', tv='logo'),
+ 'c6b': dict(shot='EVID', photo='store2', card='f_margin', ex='gasp'),
  'c7':  dict(shot='WIDE', ex='guilty', dark=True, tv='court'),
  'c8':  dict(shot='EVID', photo='court', card='f_court', ex='plead', dark=True),
+ 'c8b': dict(shot='CU', ex='plead', card='f_paid', dark=True, push=.06),
  'c9':  dict(shot='WIDE', ex='think', card='f_fair', dark=True, tv='court'),
  'c10': dict(shot='EVID', photo='croc', card='f_skin', ex='pout', dark=True),
- 'c11': dict(shot='CU', ex='plead', dark=True, push=.08),
+ 'c11': dict(shot='CU', ex='plead', card='f_core', dark=True, push=.08),
  'c12': dict(shot='WIDE', ex='proud', save=True),
 }
 BEATS = []
@@ -108,7 +111,9 @@ def frame(i):
             z = 1.0+.04*ease(lt/max(.5, d)); fx, fy = 540, 900
         cw, ch = W/z, H/z; x0 = min(max(fx-cw/2, 0), W-cw); y0 = min(max(fy-ch*.45, 0), H-ch)
         fr = fr.crop((int(x0), int(y0), int(x0+cw), int(y0+ch))).resize((W, H), Image.BICUBIC)
-        if p.get('card'): put(fr, p['card'], 540, 230, lt-.3)
+        if p.get('card2') and os.path.exists(f'{EL}/cap_{lid}.split') and lt >= (T[lid]['end']-T[lid]['start'])*float(open(f'{EL}/cap_{lid}.split').read()):
+            put(fr, p['card2'], 540, 108+img(f"{EL}/{p['card2']}.png").height/2, lt-(T[lid]['end']-T[lid]['start'])*float(open(f'{EL}/cap_{lid}.split').read()))
+        elif p.get('card'): put(fr, p['card'], 540, 108+img(f"{EL}/{p['card']}.png").height/2, lt-.3)
         if p.get('strap'): put(fr, 'strap', 60+380, 1120, lt-.2)
         if p.get('save') and t > T['c12']['start']+.4: put(fr, 'savecard', 540, 330, lt-.4)
     # bug + ticker (all shots)

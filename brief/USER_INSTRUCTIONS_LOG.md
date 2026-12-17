@@ -125,3 +125,10 @@ Compiled 16–17 Dec 2026 by the main production session. Quotes are verbatim wh
 - 17 Dec 2026: sent 6 screenshots of hooks (controversy, storytelling, relatability, authority, curiosity, bonus) "that work for Instagram and YouTube both" to decide topics, hook statements, covers and captions. Saved as brief/HOOK_BANK.md; wired into HEAD_BOT.md and the video-taste skill.
 - 17 Dec 2026: "Whenever you are referring to any brand like Burberry, I would want to use their logo or a real reference picture… available on internet, stock image." Rule: every brand named on screen shows its real logo or a real photo (Wikimedia Commons / free stock with a licence that allows reuse; credit on screen and in the caption; label photos that are illustrative, e.g. "not Dior"). Never draw a fake logo.
 - 17 Dec 2026: new format "Tia's Case Files" (case studies), separate from the drama episodes: Tia alone at her desk in her small office, laptop open, talking to camera; wide shot; news-channel look (case number bug, lower third, ticker, fact cards, evidence photos); she is curious, then sad about the dark truths (labour, animal cruelty). Case #1 = Dior, 9 PM 17 Dec.
+
+## 17 Dec 2026: Case Files #1 Dior, v2 feedback
+- "35% of the margin in profits needs to be benchmarked with an average margin of profits any other luxury brands make" → bar card: Hermès 41, LVMH F&LG 35, Inditex 20, Kering 11, H&M 8 (2025).
+- "do you know that while you buy the Dior bag, you're also paying for their ads" → ads line + ~37% marketing & selling card.
+- "LVMH needs to have a full form" → Moët Hennessy Louis Vuitton card.
+- "they paid 53 euros to the supplier… That should be the core message" → hook, 2% maths card, "they barely get paid" card, ending.
+- "include the price tag in Indian currency" → ₹ alongside € (rate noted). Standing rule: show ₹ prices for Indian audience.
