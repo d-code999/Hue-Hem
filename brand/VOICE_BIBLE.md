@@ -116,7 +116,15 @@ Owner's direction (17 Dec 2026). Every character should be recognisable from **o
 | Pinny | Fourth-wall asides and "Breaking news" bulletins; he's the closest thing to a narrator | Tape-measure ticker and bold sans captions |
 | Mr. Markdown | Pop-up ads and notifications; he interrupts the episode | Neon pink box with a countdown, glitch |
 
-## Voices (in use for Ep 1: edge-tts Indian neural voices)
+## Language rule (17 Dec 2026)
+
+Plain, simple English only. No Hinglish lines and no jargon. Indian references stay (mummy, Sharma ji's son, Diwali, WhatsApp groups), but they are said in English.
+
+## Voices (v3: Chatterbox acted voices; timbre cloned from an edge-tts reference clip, Whisper-checked)
+
+NAR from en-IN Prabhat, HEM from en-GB Hollie (lower), TIA from en-IN NeerjaExpressive (brighter), MM from en-GB Oliver (lower, slower), PIN uses Chatterbox's default calm male voice (approved), pitched up slightly. Settings are in pipelines/hemhouse/ep01v3/script.py.
+
+### Retired: edge-tts Indian neural voices (v2, too flat)
 Ms. Hem uses en-IN Neerja, Tia hi-IN Swara, Pinny hi-IN Madhur (pitched up), and Mr. Markdown en-IN Prabhat.
 Hindi-voice lines are written in Devanagari, English words included, so they're pronounced right. Captions stay in Roman Hinglish.
 Note: edge-tts uses Microsoft's free read-aloud service. It's fine for now, but once the page is monetised, switch to recorded human voices or a licensed TTS.

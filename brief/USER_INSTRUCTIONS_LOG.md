@@ -100,3 +100,8 @@ Compiled 16–17 Dec 2026 by the main production session. Quotes are verbatim wh
   - Each character narrates differently. Accents stay simple and clear.
   - Every video needs a hook from the first second, like the reference ad. Storytelling must be engaging and spicy.
 - 17 Dec 2026: Pinny's dialogues must be relatable to an Indian audience, with no US references, and the same goes for all characters' references. Expressions must be clearly visible on faces, with fillers, dramatic pauses and grins. Ep 1 rendered for review with Indian-accent voices.
+- 17 Dec 2026 (Ep 1 v2 rejected): "Everything needs to be in English, plain English, without any jargons."
+  - Delivery problems: too many long pauses; sentences that don't convey the meaning; "like everybody is trying to read something from a paper"; no emotion; speech not in sync with the mouths.
+  - Story problems: it started abruptly mid-dialogue with no story build-up ("looks very absurd").
+  - Needed: story delivery, an introduction for each character "how we do it in a movie or episode or a daily soap", dramatic sounds, and lights that add depth.
+  - She asked to redo the episode as v3: Chatterbox acted voices checked by Whisper, Rhubarb lip-sync, a narrator cold open, daily-soap zoom intros with name cards, lighting.

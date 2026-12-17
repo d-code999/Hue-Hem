@@ -53,3 +53,40 @@ def music(dur, bpm=104):
         br = noise(.12, .04)*.07; j2 = int((t0+beat/2)*SR); br = br[:len(o)-j2]; o[j2:j2+len(br)] += br
         i += 1
     return o
+# ---- drama kit (v3) ----
+def reverb(x, d=.35, taps=6):
+    o = np.concatenate([x, np.zeros(int(1.2*SR))])
+    for k in range(1, taps+1):
+        j = int(k*.061*SR*(1+.13*k)); o[j:j+len(x)] += x*(.55**k)*(d/.35)
+    return o
+def dhum():   # Indian daily-soap zoom hit: deep boom + crash, big tail
+    n = int(.9*SR); t = np.arange(n)/SR; b = np.sin(2*np.pi*(55+70*np.exp(-t*18))*t)*np.exp(-t*3.2)
+    return reverb(b*1.0+noise(.9, .12, False)*.35+np.sin(2*np.pi*110*t)*np.exp(-t*6)*.4)*.8
+def click():  n = int(.05*SR); return noise(.05, .006, False)*.8+np.concatenate([np.zeros(int(.012*SR)), noise(.038, .004, False)*.6])[:n]
+def doorbell():
+    n = int(1.6*SR); t = np.arange(n)/SR
+    def bell(f): return sum(np.sin(2*np.pi*f*k*t)*np.exp(-t*(2.5+k)) / k for k in (1, 2.76, 5.4))
+    a = bell(659.3); b = bell(523.3); o = np.zeros(int(2.2*SR)); o[:n] += a*.4; j = int(.55*SR); o[j:j+n] += b*.4; return o
+def heartbeat(beats=4, bpm=88):
+    o = np.zeros(int(beats*60/bpm*SR+SR))
+    for k in range(beats):
+        for off, g in ((0, 1), (.22, .7)):
+            j = int((k*60/bpm+off)*SR); s = tom(70, 40, .18)*g; o[j:j+len(s)] += s
+    return o
+def riser(dur=1.6):
+    n = int(dur*SR); t = np.arange(n)/SR; x = rng.uniform(-1, 1, n); y = np.zeros(n); a = 0
+    for i in range(n):
+        k = .01+.4*(i/n)**2; a += k*(x[i]-a); y[i] = a
+    tone = np.sin(2*np.pi*np.cumsum(200+800*(t/dur)**2)/SR)*.15
+    return (y*1.5+tone)*(t/dur)**1.5
+def drone(dur=6):
+    n = int(dur*SR); t = np.arange(n)/SR; x = sum(np.sin(2*np.pi*f*t+np.sin(t*.7*k)) for k, f in enumerate((55, 55.4, 82.4, 110.3)))
+    return x/4*np.minimum(1, t/1.5)*np.minimum(1, (dur-t)/1)*.6
+def shimmer():
+    o = np.zeros(int(1.6*SR))
+    for k, f in enumerate((1046.5, 1318.5, 1568, 2093)):
+        n = int(1.2*SR); t = np.arange(n)/SR; s = np.sin(2*np.pi*f*t)*np.exp(-t*3)*.18; j = int(k*.07*SR); o[j:j+n] += s
+    return o
+def boing():
+    n = int(.45*SR); t = np.arange(n)/SR; f = 220+120*np.sin(2*np.pi*9*t)*np.exp(-t*5)+260*np.exp(-t*8)
+    return np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-t*5)*.6

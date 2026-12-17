@@ -1,0 +1,43 @@
+# The Hem House Ep 1 "The Intern" v3: plain English, story-first, acted.
+# (id, speaker, text, exaggeration 0.3 calm..0.9 big, cfg 0.3 fast/loose..0.6 slow/deliberate, gap before in s; negative = cut in)
+REF = {  # reference timbres for cloning (edge-tts) - Pinny uses Chatterbox's own default male voice (owner-approved)
+ 'NAR': ('en-IN-PrabhatNeural', '-8%', '-6Hz', "Every city has a story. This one begins in a small workshop, on a quiet street, where every piece of clothing has to earn its place."),
+ 'HEM': ('en-GB-HollieNeural', '-6%', '-8Hz', "Darling, I have dressed film stars, brides and ministers. I know exactly what you need, and it is never what you are holding."),
+ 'TIA': ('en-IN-NeerjaExpressiveNeural', '+6%', '+4Hz', "Oh my God, you will not believe what happened today! I went to buy one thing, just one, and I came back with six bags!"),
+ 'MM':  ('en-GB-OliverNeural', '-10%', '-4Hz', "Hello there. Everything you see is on sale. Today only. Of course, it is always today only. That is the beauty of it."),
+}
+POST = {'NAR': (1.0, 1.0), 'HEM': (0.97, 1.0), 'TIA': (1.04, 1.06), 'PIN': (1.07, 1.05), 'MM': (0.94, 0.97)}  # (pitch, tempo)
+L = [
+ ('n1','NAR',"She dressed the biggest stars in India.",.45,.5,0),
+ ('n2','NAR',"Then one night, she walked away from it all.",.55,.5,.35),
+ ('n3','NAR',"Now she runs a tiny workshop called the Hem House. With one very chatty assistant.",.5,.45,.5),
+ ('p1','PIN',"Hello! I'm Pinny. I hold pins... and secrets.",.7,.35,.15),
+ ('n4','NAR',"And this morning, a new intern was about to walk in.",.5,.45,.3),
+ ('t1','TIA',"Hi! So sorry I'm late! I'm Tia, your new intern!",.85,.3,.9),
+ ('h1','HEM',"You're late.",.4,.55,.2),
+ ('t2','TIA',"My phone just wouldn't stop buzzing. I have fourteen shopping apps.",.7,.3,.1),
+ ('h2','HEM',"Fourteen?",.5,.55,.55),
+ ('h3','HEM',"That's thirteen too many.",.5,.5,.35),
+ ('p2','PIN',"Fourteen apps! My mummy has fewer apps than that. And she's in forty WhatsApp groups!",.8,.3,.15),
+ ('h4','HEM',"This blazer cost four thousand rupees. So how much did it really cost me?",.45,.5,.5),
+ ('t3','TIA',"Umm... four thousand rupees?",.6,.35,.1),
+ ('h5','HEM',"No. Much less.",.4,.5,.05),
+ ('t4','TIA',"Four hundred?",.65,.35,.05),
+ ('h6','HEM',"Even less.",.45,.5,.05),
+ ('t5','TIA',"Oh, please, just tell me!",.85,.3,.05),
+ ('h7','HEM',"Twenty rupees.",.5,.5,.4),
+ ('t6','TIA',"What?!",.95,.3,.05),
+ ('h8','HEM',"I've worn it two hundred times. That's twenty rupees a wear.",.5,.45,.1),
+ ('p3','PIN',"Wait, maths? In fashion? Even Sharma ji's son is shocked!",.8,.3,.2),
+ ('t7','TIA',"Okay! Then I should buy this sparkly top for the office Diwali party!",.8,.3,.35),
+ ('h9','HEM',"You'll wear it once. So it's not a top. It's a very expensive selfie.",.5,.45,.15),
+ ('t8','TIA',"Okay... honest question. I've worn my old college hoodie, like, three hundred times.",.55,.35,.5),
+ ('h10','HEM',"Then that hoodie is the smartest thing you own.",.45,.5,.6),
+ ('h11','HEM',"Don't let it go to your head.",.4,.5,.3),
+ ('t9','TIA',"Fine. I'll just buy one tiny thing... wait. Where's my credit card?",.8,.3,.35),
+ ('p4','PIN',"Card? What card? I'm just keeping it safe. Like your mummy kept your Diwali money.",.7,.35,.2),
+ ('n5','NAR',"But someone else was listening.",.55,.5,.8),
+ ('m1','MM',"Seventy percent off. Ends tonight, sweetie.",.6,.5,.5),
+ ('h12','HEM',"Oh no. Not him.",.6,.5,.6),
+ ('n6','NAR',"Next time, on The Hem House.",.5,.5,.5),
+]

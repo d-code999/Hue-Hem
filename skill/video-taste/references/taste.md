@@ -110,3 +110,12 @@ seem to disagree, follow the quote.
   Never reveal the answer on the cover. Template: /home/user/hueandhem/covers/cover2.html (`node make.js spec.json out.jpg cover2.html`).
 - 2026-12-16 Cover hooks: she prefers an experiment frame ("We put a ₹40,000 T-shirt to the test") over a teaser
   ("Ranked #?? of 47"). Lead with the test or the stakes, hide the verdict. Spec: covers/myth01_v3.json.
+
+- 2026-12-17 Hem House Ep 1 v2 REJECTED. Her words: "Everything needs to be in English, plain English, without any jargons… too many pauses… like everybody is trying to read something from a paper… no emotion… no synchronization… it just starts right away… no story build-up… introduction to each and every character, how we do it in a movie or episode or a daily soap… dramatic sounds… lights which will put some depth."
+  Rules promoted:
+  - The Hem House is in plain English only, with no Hinglish lines.
+  - Voices must be acted (Chatterbox with exaggeration, never flat edge-tts reads).
+  - Gaps between lines stay at 0.05–0.5 s; longer holds only for a deliberate beat.
+  - Lip-sync comes from Rhubarb visemes.
+  - Every episode opens with a narrator story set-up, and each new character gets a daily-soap zoom intro with a name card.
+  - Use lighting (spotlight, warm pools, shadows) for depth.
