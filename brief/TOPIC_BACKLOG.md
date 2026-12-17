@@ -14,3 +14,6 @@ The head bot slots these into the calendars. Every piece must carry real, source
 | 7 | Case study: Dior | Case study (New Look 1947 → today) | Pairs with #8/#9 as a history mini-series. |
 | 8 | Documentary: "the lady who introduced fashion" | Mini-documentary | Ask Divya who she means: Coco Chanel? Rose Bertin ("Minister of Fashion" to Marie Antoinette)? (Charles Frederick Worth, a man, is usually called the first fashion designer.) |
 | 9 | History of the bikini | History short | Louis Réard and Jacques Heim, 1946; cite sources; keep imagery tasteful and platform-safe. |
+
+## Head bot picks
+(The head bot adds the 5 most controversial, viral or talked-about fashion topics here on each evening run, with dated evidence and sources. See bots/HEAD_BOT.md "Topic hunt".)

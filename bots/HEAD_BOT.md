@@ -34,6 +34,21 @@ Load the skill `studio-head` (`skill/studio-head/SKILL.md`) and follow it.
    - any decision only she can make;
    - anything blocked (credits, access).
 
+## Topic hunt (owner request, 17 Dec 2026): every evening run, before deciding the slate
+Divya asked for the topics that are **most controversial, most talked about and most viral** in fashion, styling, clothes and brands.
+1. Scan for them:
+   - news and controversies: brand scandals, lawsuits, price hikes, layoffs, celebrity outfit moments, cultural appropriation rows, greenwashing and dupes;
+   - viral formats: Reels/Shorts outliers via vidIQ outliers if credits allow, otherwise web search, Google Trends, Reddit (r/femalefashionadvice, r/IndianFashionAddicts) and YouTube trending;
+   - evergreen debates: luxury vs dupes, fast fashion, "old money", sizing, body-type rules.
+2. For each topic, note why it is hot (evidence plus date), the angle for us (case study, Hem House episode, carousel, myth-bust) and the save/share hook. That hook must teach something real.
+3. Add the 5 best to `brief/TOPIC_BACKLOG.md` under a dated "Head bot picks" section, with sources. Owner topics there come first; never drop them.
+4. Rules for controversy:
+   - report it, don't invent it: real, cited facts only;
+   - no defamation, no punching at private people, no body-shaming;
+   - present both sides;
+   - educate, never ridicule (video-taste rule 10).
+5. Put the single hottest topic in the summary you send Divya, as "big bet" candidate.
+
 ## Morning run, 10:23 am IST: review and correct
 1. Pull the last 24 h of stats for every piece published (`references/scorecard.md`) and append today's row to the scorecard in `brief/GOALS.md`.
 2. Run a post-mortem on each piece: keep, kill or scale. If something breaks out, make 2-3 follow-ups in the same format **today**: add them to today's plan and assign them.

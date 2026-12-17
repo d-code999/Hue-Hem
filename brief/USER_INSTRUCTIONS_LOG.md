@@ -120,3 +120,4 @@ Compiled 16–17 Dec 2026 by the main production session. Quotes are verbatim wh
     - Pinny's voice = the one in the reel already posted on Instagram, and that reel's narration was good. Everything should be "very chirpy, very full of life".
     - "Don't use Indian accent… switch to some other accent", for something more natural and easier to understand.
 - 17 Dec 2026: Ep 1 v4 approved enough to ask for a postable cover (done: ep01v4/out/cover_ep01_post.jpg). "Every [episode] should have a good amount of information for user to save and share" → Ep 2 built as 5 sourced sale traps + a save card. New topic list saved in brief/TOPIC_BACKLOG.md.
+- 17 Dec 2026: Head bot must also hunt the most controversial, most talked-about, most viral fashion/styling/brand topics every evening (bots/HEAD_BOT.md "Topic hunt"; results in brief/TOPIC_BACKLOG.md).
