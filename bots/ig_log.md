@@ -17,3 +17,4 @@ All four went up in 4.5 h on the same evening (12:30-17:00 UTC), Ep2 before Ep1.
 | 15 Dec 04:38 | Wardrobe Wrapped | 287 | 229 | 1 | 0 | 58% | KEEP |
 | 14 Dec 19:14 | Free palette offer | 348 | 275 | 1 | 3 | 55% | KEEP (best views of the week) |
 Captions as posted carry the pack labels "Niche: / Mid: / Broad:" and most hashtags lost their #. Packs now ship as one copy-paste block.
+| 2026-12-18 | flex slot | IG Reel "Colour Truth #1: Dark girls can't wear yellow? Then why is every bride yellow at her haldi" (C3, 34 s) | ready, not posted; 6:37 pm IST | /home/user/hueandhem/HueHem_ColourTruth01_HaldiYellow.mp4 · pack episodes/queue/2026-12-18_ColourTruth01_HaldiYellow.md |
