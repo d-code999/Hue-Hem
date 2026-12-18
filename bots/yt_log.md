@@ -13,3 +13,18 @@
 | mgqpaPqSos4 | Ep1 long, second upload (not in the log before) | 16 Dec 13:16 | 2 | 0 |
 | KAwvzpGwWkw | Ep1 teaser Short | 16 Dec 16:07 | 20 | 0 |
 Subscribers 0. Nothing uploaded on 17 Dec. Duplicate Ep1 upload (mgqpaPqSos4) splits views: Divya to set it private or delete it.
+
+## 18 Dec midday: second channel found (screenshots from Divya, YouTube app)
+Channel **"Hue & Hem Academy of Fashion" @SneakingIn09**: 3 Shorts, none of them in this log before. Windsor/vidIQ read @bntk09, so the morning scorecard missed these.
+| Short | Posted (approx, IST) | Views | Likes | Comments | Read |
+|---|---|---|---|---|---|
+| 70% Off? 5 Sale Tricks Apps Use On You 😳 \| Hem House Ep 2 | 17 Dec ~6 pm | 27 | 3 | 1 | Weak. Opens on a recap ("Last time, Tia scored 0/3") of an episode that went up 2 h later. Subtitles sit in the bottom UI zone, behind the channel name and "Promote". The grid thumbnail is a mid-video frame ("Drip pricing, trap 4 of 5"). |
+| Day 1 Intern Scores 0/3 on Her Boss's Fashion Quiz 😬 \| The Hem House Ep 1 | 17 Dec ~8 pm | 127 | 3 | 0 | Best (4.7x the others). Character conflict + a score in the title. Keep the format. |
+| Dior Bag: ₹2.5 Lakh in Store, ₹5,000 to Make? 😶 | 17 Dec ~11 pm | 27 | 1 | 0 | Weak. The first frame/thumbnail is the "~37% on marketing" card, cropped at the top, not the €53 hook. |
+Every curve goes flat after the first ~1-2 h: the Shorts feed tested each one on a small seed audience and stopped. That points to swipe-away in the first second, not to the topics.
+Fixes for every Short from now on:
+1. Frame 1 = the hook (number or conflict) with big text in the centre third; no recap, no series card.
+2. Burned-in captions stay between y=500 and y=1350 on 1080x1920. Nothing in the bottom 25% or the right 15% (YouTube UI).
+3. Post the series in episode order, and pick the thumbnail frame in the upload screen (the hook frame).
+4. Re-cut the Dior Short to open on "€2,600 → €53" side by side (see the head QA in the 18 Dec plan).
+OPEN: which channel is the 500k target, @bntk09 or @SneakingIn09? Connect the right one to Windsor/vidIQ.
