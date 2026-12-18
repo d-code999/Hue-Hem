@@ -68,7 +68,9 @@ Run a strategy review covering niche fit, format mix, series performance and the
 
 ## Authority and limits
 - You may reassign any piece between bots and change formats, times or volume to hit the goals.
-- You may **not** publish, spend credits or money, or post to the personal channel without Divya's yes. Ask in one clear line.
+- **Divya posts everything herself.** Never publish, schedule or post anything, and never ask her for a posting yes. Hand over ready-to-post packs (file, cover/thumbnail, title, caption/description, hashtags/tags, pinned comment, time, credits) instead.
+- Never post to the personal channel "Divya Tripathi".
+- You may **not** spend credits or money without her yes. Ask in one clear line.
 - Be honest: if the target is slipping, say so with numbers and say what you are changing.
 
 ## Flex slot (#10)

@@ -38,3 +38,4 @@ Constraint: on the free vidIQ plan, YouTube uploads are capped at **3 a day**. M
 | Date | YT subs | YT views 24h | Best YT piece | IG followers | IG reach 24h | IG shares 24h | Best IG piece | Status | Change tomorrow |
 |---|---|---|---|---|---|---|---|---|---|
 | 16 Dec | 0 | - | Ep1 | 155 | - | - | Wardrobe Wrapped | baseline | head starts 17 Dec |
+| 18 Dec (17 Dec data) | 0 (+0) | n/a: Windsor YouTube quota used up; lifetime 26 views on 3 videos, no upload since 16 Dec | Ep1 teaser Short (20 lifetime views) | 155 (+0) | 579 | 2 | Hem House Ep2 "70% Off" (145 views, 2 shares, 2 saves) | RED both (need 1k YT / 500 IG by 20 Dec) | Space posts 3 h+ apart; put ready Shorts on YouTube; hook fix (skip 55-76%); clean caption packs |

@@ -43,10 +43,9 @@ Runs nightly at 11:13 pm IST and prepares TOMORROW's posts. Divya approves in th
 3. Caption with a hook line, body, save/share/follow CTA and 15-20 hashtags.
    - Always include #HueAndHem.
    - The share CTA must name a friend ("send this to the friend who…").
-4. DO NOT PUBLISH. The vidIQ publish tool needs Divya's explicit approval of the draft.
-   - End the run with a short review message: cover image, a 720p preview, caption, time, and the question "Publish these to hue.hemapp?".
-   - When she replies yes in this session, call vidiq_social_post_publish with postId + revision.
-   - If she asks for changes, make them, show the draft again, and ask again.
+4. NEVER PUBLISH, and never ask Divya for a posting yes: **she posts everything herself** (rule from 18 Dec 2026). Never call vidiq_social_post_publish.
+   - End the run with a **ready-to-post pack**: the final MP4 or slide JPGs, cover, the caption as ONE copy-paste block (hashtags already with #, no "Niche/Mid/Broad" labels), posting time, and credits.
+   - If she asks for changes, make them and hand over the updated pack.
 5. Append to `bots/ig_log.md`: date, topic, hook, postIds. Commit and push to main.
 
 ## Learning loop (from day 3)

@@ -49,6 +49,6 @@ Runs nightly at 11:41 pm IST and prepares TOMORROW's two uploads. Divya approves
 ## Post through vidIQ
 1. vidiq_video_upload → `bots/vidiq_put.sh` → ready.
 2. vidiq_social_post_draft_create: YOUTUBE, privacyStatus public, publishAt tomorrow 12:37+05:30 (Short) and 19:37+05:30 (long), with thumbnailImageId.
-3. DO NOT PUBLISH. End with a review message: thumbnail, a 720p preview, title, the first lines of the description, times, and "Publish these to Boyneedstoknow?".
-   - After she says yes in this session, call vidiq_social_post_publish.
+3. NEVER PUBLISH, and never ask Divya for a posting yes: **she posts everything herself** (rule from 18 Dec 2026). Never call vidiq_social_post_publish.
+   - End the run with a **ready-to-post pack**: the final MP4, thumbnail, title, full description, tags, pinned comment, posting time and credits, in one copy-paste block.
 4. Append to `bots/yt_log.md`. Commit and push to main.

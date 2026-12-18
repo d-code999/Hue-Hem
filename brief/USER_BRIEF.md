@@ -33,7 +33,7 @@ Her full instruction history, quoted, is in `brief/USER_INSTRUCTIONS_LOG.md` (wr
 - Any bot may take a task from the other when the head assigns it.
 
 ## Standing rules carried over (do not drop)
-- **Never publish without Divya's explicit "yes"** to the draft. Bots draft through vidIQ; she approves.
+- **Divya posts everything herself (rule from 18 Dec 2026, replaces the old "publish on her yes" rule).** No bot or head ever publishes, schedules or posts, and nobody asks her for a "yes, post it". Every finished piece is handed over as a **ready-to-post pack**: final file (MP4 or slide JPGs), cover/thumbnail, title, caption or description, hashtags/tags, pinned comment, posting time, and credits/sources.
 - **Never post to her personal channel "Divya Tripathi"** (@divyatripathi-y2h).
 - **Never spend paid credits or money without asking.**
 - Facts must be real and cited; drop anything that can't be sourced. Real photos are credited.
