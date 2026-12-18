@@ -1,6 +1,6 @@
 # Instagram bot runbook (hue.hemapp)
 
-> **Read first:** `brief/USER_BRIEF.md`, `brief/GOALS.md`, then the head's plan for tomorrow, `bots/daily_plan/<tomorrow YYYY-MM-DD>.md`.
+> **Read first:** `brief/USER_BRIEF.md`, `brief/GOALS.md`, `brief/PERFORMANCE_PLAYBOOK.md` (build every piece to it and paste its Gate answers into the ready-to-post pack), `brief/TOPIC_PLAN.md`, then the head's plan for tomorrow, `bots/daily_plan/<tomorrow YYYY-MM-DD>.md`.
 > The head's plan **overrides the calendar**: build exactly the pieces assigned to you, with the look, hooks and packaging it specifies.
 > If no plan exists for tomorrow, use the calendar and say so in your review message.
 > When you finish, note in the log what you made, any deviation from the brief and why, so the head can review it at 10:23 am.

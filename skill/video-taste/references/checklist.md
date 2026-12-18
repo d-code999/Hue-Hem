@@ -1,5 +1,7 @@
 # Before you deliver: answer every line honestly
 
+**First, run the Gate in `brief/PERFORMANCE_PLAYBOOK.md` (section 9): hook, retention, share, safe zones, topic proof. It is mandatory for every Reel, Short and carousel (owner, 18 Dec 2026).**
+
 **Hook**
 - [ ] Frame 1 has movement and text. Voice or a hit comes within 0.5 s. Would *she* stop scrolling?
 - [ ] The hook challenges or is painfully relatable. It doesn't give the payoff away.

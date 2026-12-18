@@ -14,6 +14,7 @@ Load the skill `studio-head` (`skill/studio-head/SKILL.md`) and follow it.
    - `brief/USER_INSTRUCTIONS_LOG.md` (if present)
    - `brief/ACCESS_AND_SKILLS.md`, `brief/PUBLISHING.md`, `brief/YOUTUBE_DIRECTION.md`, `tools/CATALOG.md`
    - `bots/yt_log.md`, `bots/ig_log.md`, `bots/yt_learnings.md`
+   - `brief/PERFORMANCE_PLAYBOOK.md`, `brief/TOPIC_PLAN.md`, `brief/COMPETITOR_STUDY.md` (owner, 18 Dec: plan every topic from TOPIC_PLAN with its proof; QA every pack against the playbook Gate; shares/reach is the headline number; extend the competitor study by 10 accounts every Sunday until it reaches 100)
    - the last 3 files in `bots/daily_plan/`
 
 ## Evening run, 9:43 pm IST: plan tomorrow
