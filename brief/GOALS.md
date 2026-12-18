@@ -39,3 +39,5 @@ Constraint: on the free vidIQ plan, YouTube uploads are capped at **3 a day**. M
 |---|---|---|---|---|---|---|---|---|---|
 | 16 Dec | 0 | - | Ep1 | 155 | - | - | Wardrobe Wrapped | baseline | head starts 17 Dec |
 | 18 Dec (17 Dec data) | 0 (+0) | n/a: Windsor YouTube quota used up; lifetime 26 views on 3 videos, no upload since 16 Dec | Ep1 teaser Short (20 lifetime views) | 155 (+0) | 579 | 2 | Hem House Ep2 "70% Off" (145 views, 2 shares, 2 saves) | RED both (need 1k YT / 500 IG by 20 Dec) | Space posts 3 h+ apart; put ready Shorts on YouTube; hook fix (skip 55-76%); clean caption packs |
+
+Re-check 18 Dec 06:15 UTC (head, manual re-run): no change since the 05:20 row. IG 155 followers, no new posts, the 7-day Reels unchanged (Ep1 215 views, Ep3 158, Ep2 still the only one with shares, 2 + 2 saves). Windsor's YouTube quota is used up again (resets at midnight Pacific), so @bntk09 can't be read. @SneakingIn09 isn't connected to Windsor. Keep/kill/scale verdicts stand as logged in `bots/ig_log.md`.
