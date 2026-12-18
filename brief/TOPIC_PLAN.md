@@ -32,7 +32,7 @@ Characters: Ms. Hem (authority), Tia (the viewer's stand-in who believed the myt
 | Sat | Fashion DNA (long YT version of the week's best story) | Shape Myths | Fashion DNA timeline |
 | Sun | Community: poll results / "We asked India" + weekly review | — | — |
 
-## Flagship project: "We asked India" (the first-ever stat)
+## Flagship project: "We asked India" (the first-ever stat). POSTPONED by Divya (18 Dec) until we have an engaged audience (about 1,000 followers who comment)
 No survey exists on how many Indians know their colour season or undertone (research, 18 Dec 2026). We will create it.
 1. **Story poll chain** (IG, 2 weeks):
    - "Do you know your colour season?" (Yes / No / What's that?)

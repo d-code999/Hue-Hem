@@ -75,6 +75,11 @@ Topic selection lives in `brief/TOPIC_PLAN.md`.
    - (Our 17 Dec Ep 2 Short had its subtitles hidden behind YouTube's channel-name bar.)
 8. **Sound:** a beat-synced cut or a riser before the reveal. Sound effects only on visible actions (Divya's rule). Music ducks under the voice.
 
+## 4b. Expressions and conversation (Divya's reference, 18 Dec; full notes in `brand/REFERENCE_STREET_SURVEY.md`)
+- Big, readable faces. The expression changes on every line, and the listener reacts while the other speaks.
+- Short lines (3-8 words), conversation not narration, and a beat of silence before the twist.
+- Word-by-word captions with one red keyword, never over a face.
+
 ## 5. Endings: rewatch, follow, subscribe
 - **End abruptly on the payoff.** No outro, end card, or "like and subscribe, see you next time".
 - **Loop:** write the last line so it runs into the first frame ("…and that's why Dior paid…" → "€53 for a €2,600 bag."). Rewatches count.

@@ -18,7 +18,9 @@ Last 30 days on Instagram: Reels averaged about 260 views and 0-2 shares each. T
   - **Instagram:** 500 by 20 Dec, 2,000 by 24 Dec, 5,000 by 27 Dec, 10,000 by 30 Dec.
 - If a checkpoint goes red, the head **changes the strategy within 24 h**: format, topic or volume. It never repeats what is failing.
 
-## Daily slate: 10 pieces minimum
+## Daily slate: from 19 Dec, 4 Shorts + 4 Reels + 1 carousel a day (Divya, 18 Dec). See `bots/calendar/README.md`; the 10-slot table below is superseded.
+
+## Daily slate (old): 10 pieces minimum
 | # | Platform | Piece | Time (IST) | Owner |
 |---|---|---|---|---|
 | 1 | YouTube | Short #1 | 12:37 pm | YT bot |
