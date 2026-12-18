@@ -60,7 +60,7 @@ Calendar ids 19-1, 20-2, 21-3, 22-2, 23-4, 24-3, 25-1, 26-4, 27-3, 28-4 and 29-2
 - Previews: `expression_sheet.jpg`, `scene_mall_survey_open.jpg`, `scene_mall_survey_twist.jpg`.
 - Style: a big head (about 40% of height), large white eyes with thick outlines, eyelids for smug or sceptical looks, and thick eyebrows drawn above the hair so they always show. Simple mouths with big shape changes, plus a blush, sweat drop or anger mark as accents. Identity kept from v1:
   - **Tia:** curls, gold clip, hoops, lavender hoodie.
-  - **Ms. Hem:** black bob with a grey streak, cherry blazer, gold drop earrings, beauty mark.
-  - **Mr. Markdown:** pink price-tag head, lime suit.
+  - **Ms. Hem (the stylist), revised 18 Dec per Divya:** a snatched face (high cheekbones, narrow V jaw), big brunette 1980s curls, red lipstick, winged eyeliner and lashes, a mole beside her lips, cherry blazer with 80s shoulders, gold drop earrings.
+  - **Mr. Markdown, revised 18 Dec per Divya:** back to the original tall, narrow price-tag face, with a creepy wide toothy grin in most expressions (clenched teeth when angry or frozen, an open toothy O when shocked), curled moustache, 'ENDS TONIGHT', lime suit.
 - **Animation:** swap the expression SVG on each line, tween the eyebrows and pupils between poses, blink every 3-5 s, and add a small head tilt on emotional lines.
 - **Next:** add mouth visemes for lip-sync (Rhubarb A-H) and arms/hands, once Divya approves the look.
