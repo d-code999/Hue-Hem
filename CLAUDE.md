@@ -1,6 +1,6 @@
 # Hue-Hem content studio: rules for every Claude session in this repo
 
-1. Read `brief/USER_BRIEF.md` and `brief/GOALS.md` before doing anything. They hold the owner's goals and standing rules.
+1. Read `brief/USER_BRIEF.md`, `brief/GOALS.md` and `brief/APP_AND_MISSION.md` before doing anything; check `brief/COVERED_TOPICS.md` before choosing any topic (no repeats). They hold the owner's goals and standing rules.
 2. Find your role:
    - head (`bots/HEAD_BOT.md`, skill `skill/studio-head`)
    - YouTube bot (`bots/YT_BOT.md`)
