@@ -1,8 +1,8 @@
-# QC, draft v4, 22 Dec. Score 9/10
+# QC, draft v4, 22 Dec. Score 8.5/10
 v4: 17 explained in five steps, new sister line, challenge ending. 66.0 s.
 - pacing_qa: 0 fail, 2 warnings ("twice" is quick; short pause before "That's every three weeks"). 197 wpm, 25/25 lines heard as written, -14.1 LUFS, voice offset 0 ms. No frozen or black frames.
 - Checked: stills at each new beat and strips of the four fast moves.
-- Trade-off: 13 s longer than v3, over the 60 s Short target.
+- FAILS playbook Gate 7: 66 s against 35 to 55 s for a Case File. Needs Divya's decision.
 - Not checked: playback on a phone.
 
 ## Draft v3, 22 Dec. Score 9/10
