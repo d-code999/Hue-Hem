@@ -1,0 +1,1090 @@
+{
+ "duration": 53.515,
+ "format": "short",
+ "lang": "en-us",
+ "target_seconds": null,
+ "aligned": true,
+ "lines": [
+  {
+   "id": "hook",
+   "job": "turn",
+   "text": "Zara paid thirty crore rupees a year for this. It's not an ad.",
+   "start": 0.1,
+   "end": 3.825,
+   "pause_after": 0.42,
+   "direction": "fast and scandalised, she's just found the receipt",
+   "heard": "Zara paid 30 crore rupees a year for this. It's not an ad",
+   "match": 0.911,
+   "words": [
+    {
+     "w": "Zara",
+     "start": 0.1,
+     "end": 0.42
+    },
+    {
+     "w": "paid",
+     "start": 0.42,
+     "end": 0.66
+    },
+    {
+     "w": "thirty",
+     "start": 0.66,
+     "end": 1.04
+    },
+    {
+     "w": "crore",
+     "start": 1.04,
+     "end": 1.4
+    },
+    {
+     "w": "rupees",
+     "start": 1.4,
+     "end": 1.7
+    },
+    {
+     "w": "a",
+     "start": 1.7,
+     "end": 1.88
+    },
+    {
+     "w": "year",
+     "start": 1.88,
+     "end": 2.04
+    },
+    {
+     "w": "for",
+     "start": 2.04,
+     "end": 2.2
+    },
+    {
+     "w": "this.",
+     "start": 2.2,
+     "end": 2.44
+    },
+    {
+     "w": "It's",
+     "start": 2.94,
+     "end": 3.16
+    },
+    {
+     "w": "not",
+     "start": 3.16,
+     "end": 3.3
+    },
+    {
+     "w": "an",
+     "start": 3.3,
+     "end": 3.44
+    },
+    {
+     "w": "ad.",
+     "start": 3.44,
+     "end": 3.66
+    }
+   ]
+  },
+  {
+   "id": "orisit",
+   "job": "reveal",
+   "text": "Or is it?",
+   "start": 4.245,
+   "end": 5.0,
+   "pause_after": 0.38,
+   "direction": "quiet, side-eye",
+   "heard": "Or is it?",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Or",
+     "start": 4.245,
+     "end": 4.465
+    },
+    {
+     "w": "is",
+     "start": 4.465,
+     "end": 4.685
+    },
+    {
+     "w": "it?",
+     "start": 4.685,
+     "end": 4.865
+    }
+   ]
+  },
+  {
+   "id": "barely",
+   "job": "build",
+   "text": "Zara barely buys ads.",
+   "start": 5.38,
+   "end": 6.875,
+   "pause_after": 0.16,
+   "direction": "matter of fact",
+   "heard": "Zara barely buys ads.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Zara",
+     "start": 5.38,
+     "end": 5.68
+    },
+    {
+     "w": "barely",
+     "start": 5.68,
+     "end": 5.94
+    },
+    {
+     "w": "buys",
+     "start": 5.94,
+     "end": 6.28
+    },
+    {
+     "w": "ads.",
+     "start": 6.28,
+     "end": 6.66
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "job": "build",
+   "text": "And it still got you through the door.",
+   "start": 7.035,
+   "end": 8.51,
+   "pause_after": 0.32,
+   "direction": "teasing, pointing",
+   "heard": "and it still got you through the door.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "And",
+     "start": 7.035,
+     "end": 7.135
+    },
+    {
+     "w": "it",
+     "start": 7.135,
+     "end": 7.195
+    },
+    {
+     "w": "still",
+     "start": 7.195,
+     "end": 7.435
+    },
+    {
+     "w": "got",
+     "start": 7.435,
+     "end": 7.655
+    },
+    {
+     "w": "you",
+     "start": 7.655,
+     "end": 7.815
+    },
+    {
+     "w": "through",
+     "start": 7.815,
+     "end": 7.975
+    },
+    {
+     "w": "the",
+     "start": 7.975,
+     "end": 8.095
+    },
+    {
+     "w": "door.",
+     "start": 8.095,
+     "end": 8.315
+    }
+   ]
+  },
+  {
+   "id": "flag",
+   "job": "setup",
+   "text": "This was its Mumbai flagship.",
+   "start": 8.83,
+   "end": 10.34,
+   "pause_after": 0.16,
+   "direction": "showing a friend the place",
+   "heard": "This was its Mumbai flagship.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "This",
+     "start": 8.83,
+     "end": 8.95
+    },
+    {
+     "w": "was",
+     "start": 8.95,
+     "end": 9.11
+    },
+    {
+     "w": "its",
+     "start": 9.11,
+     "end": 9.21
+    },
+    {
+     "w": "Mumbai",
+     "start": 9.21,
+     "end": 9.53
+    },
+    {
+     "w": "flagship.",
+     "start": 9.53,
+     "end": 10.05
+    }
+   ]
+  },
+  {
+   "id": "rent",
+   "job": "build",
+   "text": "Reported rent, about eight lakh rupees a day.",
+   "start": 10.5,
+   "end": 13.21,
+   "pause_after": 0.38,
+   "direction": "the gasp lands on day",
+   "heard": "reported rent, about 8 lakh rupees a day.",
+   "match": 0.912,
+   "words": [
+    {
+     "w": "Reported",
+     "start": 10.5,
+     "end": 10.88
+    },
+    {
+     "w": "rent,",
+     "start": 10.88,
+     "end": 11.22
+    },
+    {
+     "w": "about",
+     "start": 11.64,
+     "end": 11.8
+    },
+    {
+     "w": "eight",
+     "start": 11.8,
+     "end": 12.06
+    },
+    {
+     "w": "lakh",
+     "start": 12.06,
+     "end": 12.26
+    },
+    {
+     "w": "rupees",
+     "start": 12.26,
+     "end": 12.66
+    },
+    {
+     "w": "a",
+     "start": 12.66,
+     "end": 12.86
+    },
+    {
+     "w": "day.",
+     "start": 12.86,
+     "end": 13.06
+    }
+   ]
+  },
+  {
+   "id": "report",
+   "job": "setup",
+   "text": "Its owner's report calls stores the main drivers of the brand's image.",
+   "start": 13.59,
+   "end": 17.53,
+   "pause_after": 0.6,
+   "direction": "reading it out, slowing to a thought",
+   "heard": "Its owner's report calls stores the main drivers of the brand's image.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Its",
+     "start": 13.59,
+     "end": 13.71
+    },
+    {
+     "w": "owner's",
+     "start": 13.71,
+     "end": 14.17
+    },
+    {
+     "w": "report",
+     "start": 14.17,
+     "end": 14.47
+    },
+    {
+     "w": "calls",
+     "start": 14.47,
+     "end": 15.03
+    },
+    {
+     "w": "stores",
+     "start": 15.03,
+     "end": 15.45
+    },
+    {
+     "w": "the",
+     "start": 15.45,
+     "end": 15.73
+    },
+    {
+     "w": "main",
+     "start": 15.73,
+     "end": 15.93
+    },
+    {
+     "w": "drivers",
+     "start": 15.93,
+     "end": 16.37
+    },
+    {
+     "w": "of",
+     "start": 16.37,
+     "end": 16.63
+    },
+    {
+     "w": "the",
+     "start": 16.63,
+     "end": 16.71
+    },
+    {
+     "w": "brand's",
+     "start": 16.71,
+     "end": 17.15
+    },
+    {
+     "w": "image.",
+     "start": 17.15,
+     "end": 17.35
+    }
+   ]
+  },
+  {
+   "id": "bill",
+   "job": "reveal",
+   "text": "So I think the building is the billboard.",
+   "start": 18.13,
+   "end": 20.27,
+   "pause_after": 0.62,
+   "direction": "slow realisation",
+   "heard": "So I think the building is the billboard.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "So",
+     "start": 18.13,
+     "end": 18.29
+    },
+    {
+     "w": "I",
+     "start": 18.29,
+     "end": 18.47
+    },
+    {
+     "w": "think",
+     "start": 18.47,
+     "end": 18.65
+    },
+    {
+     "w": "the",
+     "start": 18.65,
+     "end": 18.81
+    },
+    {
+     "w": "building",
+     "start": 18.81,
+     "end": 19.13
+    },
+    {
+     "w": "is",
+     "start": 19.13,
+     "end": 19.53
+    },
+    {
+     "w": "the",
+     "start": 19.53,
+     "end": 19.67
+    },
+    {
+     "w": "billboard.",
+     "start": 19.67,
+     "end": 20.07
+    }
+   ]
+  },
+  {
+   "id": "inside",
+   "job": "turn",
+   "text": "But the sneakier ad is inside.",
+   "start": 20.89,
+   "end": 22.615,
+   "pause_after": 0.18,
+   "direction": "conspiratorial",
+   "heard": "but the sneakier ad is inside.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "But",
+     "start": 20.89,
+     "end": 20.95
+    },
+    {
+     "w": "the",
+     "start": 20.95,
+     "end": 21.09
+    },
+    {
+     "w": "sneakier",
+     "start": 21.09,
+     "end": 21.51
+    },
+    {
+     "w": "ad",
+     "start": 21.51,
+     "end": 21.75
+    },
+    {
+     "w": "is",
+     "start": 21.75,
+     "end": 21.93
+    },
+    {
+     "w": "inside.",
+     "start": 21.93,
+     "end": 22.23
+    }
+   ]
+  },
+  {
+   "id": "twice",
+   "job": "build",
+   "text": "New styles came in twice a week.",
+   "start": 22.795,
+   "end": 24.38,
+   "pause_after": 0.16,
+   "direction": "quick",
+   "heard": "New styles came in twice a week.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "New",
+     "start": 22.795,
+     "end": 22.915
+    },
+    {
+     "w": "styles",
+     "start": 22.915,
+     "end": 23.215
+    },
+    {
+     "w": "came",
+     "start": 23.215,
+     "end": 23.535
+    },
+    {
+     "w": "in",
+     "start": 23.535,
+     "end": 23.675
+    },
+    {
+     "w": "twice",
+     "start": 23.675,
+     "end": 23.855
+    },
+    {
+     "w": "a",
+     "start": 23.855,
+     "end": 24.075
+    },
+    {
+     "w": "week.",
+     "start": 24.075,
+     "end": 24.235
+    }
+   ]
+  },
+  {
+   "id": "gone",
+   "job": "build",
+   "text": "That top you liked might be gone by Friday.",
+   "start": 24.54,
+   "end": 26.98,
+   "pause_after": 0.36,
+   "direction": "mild panic",
+   "heard": "That top you liked might be gone by Friday.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "That",
+     "start": 24.54,
+     "end": 24.66
+    },
+    {
+     "w": "top",
+     "start": 24.66,
+     "end": 24.94
+    },
+    {
+     "w": "you",
+     "start": 24.94,
+     "end": 25.12
+    },
+    {
+     "w": "liked",
+     "start": 25.12,
+     "end": 25.38
+    },
+    {
+     "w": "might",
+     "start": 25.38,
+     "end": 25.8
+    },
+    {
+     "w": "be",
+     "start": 25.8,
+     "end": 25.94
+    },
+    {
+     "w": "gone",
+     "start": 25.94,
+     "end": 26.14
+    },
+    {
+     "w": "by",
+     "start": 26.14,
+     "end": 26.36
+    },
+    {
+     "w": "Friday.",
+     "start": 26.36,
+     "end": 26.68
+    }
+   ]
+  },
+  {
+   "id": "visits",
+   "job": "setup",
+   "text": "Back in 2009, Zara shoppers visited seventeen times a year.",
+   "start": 27.34,
+   "end": 31.475,
+   "pause_after": 0.16,
+   "direction": "impressed",
+   "heard": "Back in 2009, Zara Shoppers visited 17 times a year.",
+   "match": 0.876,
+   "words": [
+    {
+     "w": "Back",
+     "start": 27.34,
+     "end": 27.5
+    },
+    {
+     "w": "in",
+     "start": 27.5,
+     "end": 27.74
+    },
+    {
+     "w": "two",
+     "start": 27.74,
+     "end": 28.009,
+     "est": true
+    },
+    {
+     "w": "thousand",
+     "start": 28.009,
+     "end": 28.616,
+     "est": true
+    },
+    {
+     "w": "nine,",
+     "start": 28.616,
+     "end": 29.02,
+     "est": true
+    },
+    {
+     "w": "Zara",
+     "start": 29.02,
+     "end": 29.36
+    },
+    {
+     "w": "shoppers",
+     "start": 29.36,
+     "end": 29.82
+    },
+    {
+     "w": "visited",
+     "start": 29.82,
+     "end": 30.18
+    },
+    {
+     "w": "seventeen",
+     "start": 30.18,
+     "end": 30.54
+    },
+    {
+     "w": "times",
+     "start": 30.54,
+     "end": 30.94
+    },
+    {
+     "w": "a",
+     "start": 30.94,
+     "end": 31.16
+    },
+    {
+     "w": "year.",
+     "start": 31.16,
+     "end": 31.36
+    }
+   ]
+  },
+  {
+   "id": "avg",
+   "job": "build",
+   "text": "The average shop got three or four.",
+   "start": 31.635,
+   "end": 33.42,
+   "pause_after": 0.34,
+   "direction": "flat comparison",
+   "heard": "The average shop got three or four.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "The",
+     "start": 31.635,
+     "end": 31.715
+    },
+    {
+     "w": "average",
+     "start": 31.715,
+     "end": 32.015
+    },
+    {
+     "w": "shop",
+     "start": 32.015,
+     "end": 32.375
+    },
+    {
+     "w": "got",
+     "start": 32.375,
+     "end": 32.635
+    },
+    {
+     "w": "three",
+     "start": 32.635,
+     "end": 32.895
+    },
+    {
+     "w": "or",
+     "start": 32.895,
+     "end": 32.995
+    },
+    {
+     "w": "four.",
+     "start": 32.995,
+     "end": 33.235
+    }
+   ]
+  },
+  {
+   "id": "look",
+   "job": "setup",
+   "text": "I was just looking.",
+   "start": 33.76,
+   "end": 34.635,
+   "pause_after": 0.66,
+   "direction": "too quick, fake innocent",
+   "heard": "I was just looking.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "I",
+     "start": 33.76,
+     "end": 33.86
+    },
+    {
+     "w": "was",
+     "start": 33.86,
+     "end": 33.96
+    },
+    {
+     "w": "just",
+     "start": 33.96,
+     "end": 34.12
+    },
+    {
+     "w": "looking.",
+     "start": 34.12,
+     "end": 34.38
+    }
+   ]
+  },
+  {
+   "id": "seventeen",
+   "job": "land",
+   "text": "Seventeen times.",
+   "start": 35.295,
+   "end": 36.57,
+   "pause_after": 0.55,
+   "direction": "deadpan, caught",
+   "heard": "17 times.",
+   "match": 0.476,
+   "words": [
+    {
+     "w": "Seventeen",
+     "start": 35.295,
+     "end": 35.715
+    },
+    {
+     "w": "times.",
+     "start": 35.715,
+     "end": 36.195
+    }
+   ]
+  },
+  {
+   "id": "fair",
+   "job": "setup",
+   "text": "To be fair, Zara does shoot campaigns.",
+   "start": 37.12,
+   "end": 39.255,
+   "pause_after": 0.14,
+   "direction": "straight",
+   "heard": "To be fair, Zara does shoot campaigns.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "To",
+     "start": 37.12,
+     "end": 37.2
+    },
+    {
+     "w": "be",
+     "start": 37.2,
+     "end": 37.3
+    },
+    {
+     "w": "fair,",
+     "start": 37.3,
+     "end": 37.58
+    },
+    {
+     "w": "Zara",
+     "start": 37.88,
+     "end": 38.18
+    },
+    {
+     "w": "does",
+     "start": 38.18,
+     "end": 38.32
+    },
+    {
+     "w": "shoot",
+     "start": 38.32,
+     "end": 38.54
+    },
+    {
+     "w": "campaigns.",
+     "start": 38.54,
+     "end": 38.9
+    }
+   ]
+  },
+  {
+   "id": "closed",
+   "job": "setup",
+   "text": "And this store closed in 2025.",
+   "start": 39.395,
+   "end": 41.44,
+   "pause_after": 0.42,
+   "direction": "straight, calm",
+   "heard": "And this store closed in 2025.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "And",
+     "start": 39.395,
+     "end": 39.475
+    },
+    {
+     "w": "this",
+     "start": 39.475,
+     "end": 39.595
+    },
+    {
+     "w": "store",
+     "start": 39.595,
+     "end": 39.835
+    },
+    {
+     "w": "closed",
+     "start": 39.835,
+     "end": 40.275
+    },
+    {
+     "w": "in",
+     "start": 40.275,
+     "end": 40.415
+    },
+    {
+     "w": "twenty",
+     "start": 40.415,
+     "end": 40.774,
+     "est": true
+    },
+    {
+     "w": "twenty-five.",
+     "start": 40.774,
+     "end": 41.44,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "ask",
+   "job": "turn",
+   "text": "So before you pay, ask.",
+   "start": 41.86,
+   "end": 43.13,
+   "pause_after": 0.4,
+   "direction": "warm, direct",
+   "heard": "So before you pay, ask.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "So",
+     "start": 41.86,
+     "end": 41.98
+    },
+    {
+     "w": "before",
+     "start": 41.98,
+     "end": 42.16
+    },
+    {
+     "w": "you",
+     "start": 42.16,
+     "end": 42.34
+    },
+    {
+     "w": "pay,",
+     "start": 42.34,
+     "end": 42.56
+    },
+    {
+     "w": "ask.",
+     "start": 42.72,
+     "end": 42.96
+    }
+   ]
+  },
+  {
+   "id": "card",
+   "job": "reveal",
+   "text": "Would I still want this if it were here next month?",
+   "start": 43.53,
+   "end": 46.345,
+   "pause_after": 0.55,
+   "direction": "asking herself, really",
+   "heard": "Would I still want this if it were here next month?",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Would",
+     "start": 43.53,
+     "end": 43.69
+    },
+    {
+     "w": "I",
+     "start": 43.69,
+     "end": 43.81
+    },
+    {
+     "w": "still",
+     "start": 43.81,
+     "end": 44.07
+    },
+    {
+     "w": "want",
+     "start": 44.07,
+     "end": 44.39
+    },
+    {
+     "w": "this",
+     "start": 44.39,
+     "end": 44.71
+    },
+    {
+     "w": "if",
+     "start": 44.71,
+     "end": 45.19
+    },
+    {
+     "w": "it",
+     "start": 45.19,
+     "end": 45.27
+    },
+    {
+     "w": "were",
+     "start": 45.27,
+     "end": 45.35
+    },
+    {
+     "w": "here",
+     "start": 45.35,
+     "end": 45.51
+    },
+    {
+     "w": "next",
+     "start": 45.51,
+     "end": 45.77
+    },
+    {
+     "w": "month?",
+     "start": 45.77,
+     "end": 46.11
+    }
+   ]
+  },
+  {
+   "id": "send",
+   "job": "build",
+   "text": "I'm sending that to my sister. She's just looking right now.",
+   "start": 46.895,
+   "end": 49.93,
+   "pause_after": 0.34,
+   "direction": "mock worry",
+   "heard": "I'm sending that to my sister. She's just looking right now.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "I'm",
+     "start": 46.895,
+     "end": 47.035
+    },
+    {
+     "w": "sending",
+     "start": 47.035,
+     "end": 47.315
+    },
+    {
+     "w": "that",
+     "start": 47.315,
+     "end": 47.575
+    },
+    {
+     "w": "to",
+     "start": 47.575,
+     "end": 47.735
+    },
+    {
+     "w": "my",
+     "start": 47.735,
+     "end": 47.855
+    },
+    {
+     "w": "sister.",
+     "start": 47.855,
+     "end": 48.235
+    },
+    {
+     "w": "She's",
+     "start": 48.675,
+     "end": 48.895
+    },
+    {
+     "w": "just",
+     "start": 48.895,
+     "end": 49.015
+    },
+    {
+     "w": "looking",
+     "start": 49.015,
+     "end": 49.235
+    },
+    {
+     "w": "right",
+     "start": 49.235,
+     "end": 49.535
+    },
+    {
+     "w": "now.",
+     "start": 49.535,
+     "end": 49.775
+    }
+   ]
+  },
+  {
+   "id": "hardly",
+   "job": "setup",
+   "text": "Zara hardly shows you ads.",
+   "start": 50.27,
+   "end": 51.885,
+   "pause_after": 0.3,
+   "direction": "to camera, quiet",
+   "heard": "Zara hardly shows you ads.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Zara",
+     "start": 50.27,
+     "end": 50.55
+    },
+    {
+     "w": "hardly",
+     "start": 50.55,
+     "end": 50.91
+    },
+    {
+     "w": "shows",
+     "start": 50.91,
+     "end": 51.21
+    },
+    {
+     "w": "you",
+     "start": 51.21,
+     "end": 51.41
+    },
+    {
+     "w": "ads.",
+     "start": 51.41,
+     "end": 51.67
+    }
+   ]
+  },
+  {
+   "id": "walk",
+   "job": "land",
+   "text": "You walk into one.",
+   "start": 52.185,
+   "end": 53.265,
+   "pause_after": 0.25,
+   "direction": "dry, settles",
+   "heard": "You walk into one.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "You",
+     "start": 52.185,
+     "end": 52.385
+    },
+    {
+     "w": "walk",
+     "start": 52.385,
+     "end": 52.585
+    },
+    {
+     "w": "into",
+     "start": 52.585,
+     "end": 52.825
+    },
+    {
+     "w": "one.",
+     "start": 52.825,
+     "end": 53.085
+    }
+   ]
+  }
+ ]
+}

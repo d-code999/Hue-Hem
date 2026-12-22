@@ -31,8 +31,8 @@
 |---|---|---|
 | A concept and hook | 3 concepts, 3 hooks, 22 Dec | concept 1, hook A; Divya, 22 Dec |
 | B script and sources | script.md v1, 22 Dec | approved; Divya, 22 Dec |
-| C look and voice | style/ 3 frames, 3 voices, 22 Dec | waiting for Divya |
-| D draft | | |
+| C look and voice | style/ 3 frames, 3 voices, 22 Dec | approved, Bella voice; Divya, 22 Dec |
+| D draft | out/ draft, 53.5 s, 22 Dec | waiting for Divya |
 
 ## Decision log
 | When | Decision | Why |
@@ -41,3 +41,6 @@
 | 22 Dec | Don't use "0.3%" | secondary estimate only; Inditex publishes no such line that we found |
 | 22 Dec | "The shop is the ad" is our reading | not an Inditex quote; word it as our view |
 | 22 Dec | Door photo is another Zara store, labelled so | both photos found of the Mumbai store are all rights reserved |
+| 22 Dec | Mumbai is a labelled illustration, not a map | the open map servers gave no usable data |
+| 22 Dec | Voice kept at 218 wpm | approved script, fast-talking character; disclosed at stop D |
+| 22 Dec | Engine: film/film.js drawn frame by frame in Chromium | Tia's arms and lip sync needed full control |

@@ -9,7 +9,7 @@
 | About Rs 8 lakh a day | our sum: 30 crore / 365 = Rs 8.2 lakh | - | follows from the rent | beat 3 |
 | Store stopped trading 23 Feb 2025 | closure notice via afaqs | 25 Feb 2025 | sure | beat 5 |
 | Closed because sales didn't cover the rent | unnamed media reports via afaqs; Zara's notice gave no reason | 25 Feb 2025 | disputed; "media reports say" or leave out | beat 5 |
-| Zara does shoot campaigns (Meisel, "50 Years 50 Icons", 2025) | https://theimpression.com/zara-50-years-50-icons-2025-ad-campaign-review/ | 2025 | sure (search summary; open the page at stage 5) | beat 5 |
+| Zara does shoot campaigns (Meisel, "50 Years 50 Icons", 2025) | https://theimpression.com/zara-50-years-50-icons-2025-ad-campaign-review/ | 2025 | sure (page opened 22 Dec) | beat 5 |
 
 Dropped: "next to Prada" (not verified), the store-window origin story (not verified).
 

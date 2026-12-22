@@ -3,7 +3,7 @@
 |---|---|---|---|---|---|---|
 | 1 | hook | that's a mad price | door, tag, sceptical Tia (frame 1) | hold, then push in on "Or is it?" | tag drops on "thirty" | tag thud |
 | 2 | stakes | it worked on me | two bars, H&M 4%, Zara a sliver | hard cut | sliver on "barely"; Tia points on "you" | none |
-| 3 | rent | the scale | map of Mumbai to Flora Fountain, day counter | travel, stop | counter lands on "eight lakh" | ticks |
+| 3 | rent | the scale | five-floor store illustration, address, day counter | floors light upward | counter lands on "eight lakh" | ticks |
 | 4 | report | the turn | report line, then billboard (frame 2) | pull out | highlight on "main drivers"; frame lights on "billboard" | marker, one hit |
 | 5 | inside | uneasy | rail swaps, top vanishes from Tia's hand | side track | vanish on "gone" | hanger slide |
 | 6 | visits | recognition | calendar, 17 stamps vs 3.5 | push in | stamps through "seventeen" | stamps |
@@ -13,4 +13,4 @@
 | 10 | send | who to send it to | Tia typing, "Send this to ___" | close | bubble on "sister" | whoosh |
 | 11 | land | reframes shot 1 | same door, lit (frame 3) | push through the door, cut to shot 1 | glow on "walk" | abrupt stop |
 
-Mumbai is shown by map and text: no freely licensed photo of the Mumbai store was found.
+Mumbai is shown as a labelled illustration: no freely licensed photo of the store, and the open map servers gave no data.

@@ -1,0 +1,272 @@
+{
+ "lang": "en-us",
+ "engine": "kokoro",
+ "voice": "af_bella",
+ "speed": 1.0,
+ "format": "short",
+ "lead": 0.1,
+ "tail": 0.25,
+ "lines": [
+  {
+   "id": "hook",
+   "job": "turn",
+   "text": "Zara paid thirty crore rupees a year for this. It's not an ad.",
+   "speed": 1.008,
+   "pitch": 0,
+   "pause": 0.42,
+   "emphasis": [
+    "thirty"
+   ],
+   "direction": "fast and scandalised, she's just found the receipt"
+  },
+  {
+   "id": "orisit",
+   "job": "reveal",
+   "text": "Or is it?",
+   "speed": 0.855,
+   "pitch": -0.4,
+   "pause": 0.38,
+   "emphasis": [],
+   "direction": "quiet, side-eye"
+  },
+  {
+   "id": "barely",
+   "job": "build",
+   "text": "Zara barely buys ads.",
+   "speed": 0.997,
+   "pitch": 0,
+   "pause": 0.16,
+   "emphasis": [
+    "barely"
+   ],
+   "direction": "matter of fact"
+  },
+  {
+   "id": "door",
+   "job": "build",
+   "text": "And it still got you through the door.",
+   "speed": 0.972,
+   "pitch": 0.3,
+   "pause": 0.32,
+   "emphasis": [
+    "you"
+   ],
+   "direction": "teasing, pointing"
+  },
+  {
+   "id": "flag",
+   "job": "setup",
+   "text": "This was its Mumbai flagship.",
+   "speed": 1.007,
+   "pitch": 0,
+   "pause": 0.16,
+   "emphasis": [
+    "Mumbai"
+   ],
+   "direction": "showing a friend the place"
+  },
+  {
+   "id": "rent",
+   "job": "build",
+   "text": "Reported rent, about eight lakh rupees a day.",
+   "speed": 0.988,
+   "pitch": 0,
+   "pause": 0.38,
+   "emphasis": [
+    "day"
+   ],
+   "direction": "the gasp lands on day"
+  },
+  {
+   "id": "report",
+   "job": "setup",
+   "text": "Its owner's report calls stores the main drivers of the brand's image.",
+   "speed": 1.064,
+   "pitch": 0,
+   "pause": 0.6,
+   "emphasis": [
+    "stores"
+   ],
+   "direction": "reading it out, slowing to a thought"
+  },
+  {
+   "id": "bill",
+   "job": "reveal",
+   "text": "So I think the building is the billboard.",
+   "speed": 0.855,
+   "pitch": -0.5,
+   "pause": 0.62,
+   "emphasis": [
+    "billboard"
+   ],
+   "direction": "slow realisation"
+  },
+  {
+   "id": "inside",
+   "job": "turn",
+   "text": "But the sneakier ad is inside.",
+   "speed": 0.95,
+   "pitch": 0,
+   "pause": 0.18,
+   "emphasis": [
+    "inside"
+   ],
+   "direction": "conspiratorial"
+  },
+  {
+   "id": "twice",
+   "job": "build",
+   "text": "New styles came in twice a week.",
+   "speed": 1.045,
+   "pitch": 0,
+   "pause": 0.16,
+   "emphasis": [
+    "twice"
+   ],
+   "direction": "quick"
+  },
+  {
+   "id": "gone",
+   "job": "build",
+   "text": "That top you liked might be gone by Friday.",
+   "speed": 1.026,
+   "pitch": 0.3,
+   "pause": 0.36,
+   "emphasis": [
+    "gone"
+   ],
+   "direction": "mild panic"
+  },
+  {
+   "id": "visits",
+   "job": "setup",
+   "text": "Back in 2009, Zara shoppers visited seventeen times a year.",
+   "speed": 1.064,
+   "pitch": 0,
+   "pause": 0.16,
+   "emphasis": [
+    "seventeen"
+   ],
+   "direction": "impressed",
+   "spoken": "Back in two thousand nine, Zara shoppers visited seventeen times a year."
+  },
+  {
+   "id": "avg",
+   "job": "build",
+   "text": "The average shop got three or four.",
+   "speed": 1.012,
+   "pitch": 0,
+   "pause": 0.34,
+   "emphasis": [
+    "average"
+   ],
+   "direction": "flat comparison"
+  },
+  {
+   "id": "look",
+   "job": "setup",
+   "text": "I was just looking.",
+   "speed": 1.083,
+   "pitch": 0.6,
+   "pause": 0.66,
+   "emphasis": [],
+   "direction": "too quick, fake innocent"
+  },
+  {
+   "id": "seventeen",
+   "job": "land",
+   "text": "Seventeen times.",
+   "speed": 0.836,
+   "pitch": -0.6,
+   "pause": 0.55,
+   "emphasis": [],
+   "direction": "deadpan, caught",
+   "gain": -0.8
+  },
+  {
+   "id": "fair",
+   "job": "setup",
+   "text": "To be fair, Zara does shoot campaigns.",
+   "speed": 1.083,
+   "pitch": 0,
+   "pause": 0.14,
+   "emphasis": [
+    "does"
+   ],
+   "direction": "straight"
+  },
+  {
+   "id": "closed",
+   "job": "setup",
+   "text": "And this store closed in 2025.",
+   "speed": 1.045,
+   "pitch": 0,
+   "pause": 0.42,
+   "emphasis": [
+    "closed"
+   ],
+   "direction": "straight, calm",
+   "spoken": "And this store closed in twenty twenty-five."
+  },
+  {
+   "id": "ask",
+   "job": "turn",
+   "text": "So before you pay, ask.",
+   "speed": 0.938,
+   "pitch": 0,
+   "pause": 0.4,
+   "emphasis": [
+    "ask"
+   ],
+   "direction": "warm, direct"
+  },
+  {
+   "id": "card",
+   "job": "reveal",
+   "text": "Would I still want this if it were here next month?",
+   "speed": 0.845,
+   "pitch": -0.3,
+   "pause": 0.55,
+   "emphasis": [
+    "want"
+   ],
+   "direction": "asking herself, really"
+  },
+  {
+   "id": "send",
+   "job": "build",
+   "text": "I'm sending that to my sister. She's just looking right now.",
+   "speed": 1.106,
+   "pitch": 0.3,
+   "pause": 0.34,
+   "emphasis": [
+    "sister"
+   ],
+   "direction": "mock worry"
+  },
+  {
+   "id": "hardly",
+   "job": "setup",
+   "text": "Zara hardly shows you ads.",
+   "speed": 0.969,
+   "pitch": 0,
+   "pause": 0.3,
+   "emphasis": [
+    "hardly"
+   ],
+   "direction": "to camera, quiet"
+  },
+  {
+   "id": "walk",
+   "job": "land",
+   "text": "You walk into one.",
+   "speed": 0.81,
+   "pitch": -0.4,
+   "pause": 0.1,
+   "emphasis": [
+    "into"
+   ],
+   "direction": "dry, settles"
+  }
+ ]
+}

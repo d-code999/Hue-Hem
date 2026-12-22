@@ -1,0 +1,115 @@
+{
+ "music": {
+  "file": "sounds/bed.wav",
+  "under_voice_db": 17,
+  "duck_db": 7,
+  "fade_in": 0.2,
+  "fade_out": 0.2,
+  "cues": [
+   {
+    "at": 0,
+    "do": "out",
+    "fade": 0.01
+   },
+   {
+    "at": "barely.start-0.1",
+    "do": "in",
+    "fade": 0.4
+   },
+   {
+    "at": "report.end",
+    "do": "out",
+    "fade": 0.2
+   },
+   {
+    "at": "bill:billboard+0.5",
+    "do": "in",
+    "fade": 0.5
+   },
+   {
+    "at": "look.end",
+    "do": "out",
+    "fade": 0.08
+   },
+   {
+    "at": "fair.start-0.1",
+    "do": "in",
+    "fade": 0.4
+   },
+   {
+    "at": "ask.end",
+    "do": "out",
+    "fade": 0.2
+   },
+   {
+    "at": "send.start-0.2",
+    "do": "in",
+    "fade": 0.4
+   },
+   {
+    "at": "walk.start-0.25",
+    "do": "out",
+    "fade": 0.15
+   }
+  ]
+ },
+ "sfx": [
+  {
+   "file": "sounds/tag.wav",
+   "at": 0.0,
+   "under_voice_db": 8
+  },
+  {
+   "file": "sounds/ticks.wav",
+   "at": "rent:about-0.1",
+   "under_voice_db": 12
+  },
+  {
+   "file": "sounds/marker.wav",
+   "at": "report:main-0.05",
+   "under_voice_db": 12
+  },
+  {
+   "file": "sounds/lamp.wav",
+   "at": "bill:billboard-0.02",
+   "under_voice_db": 7
+  },
+  {
+   "file": "sounds/hanger.wav",
+   "at": "twice:twice-0.05",
+   "under_voice_db": 10
+  },
+  {
+   "file": "sounds/hanger.wav",
+   "at": "twice:week-0.02",
+   "under_voice_db": 10
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": "gone:gone",
+   "under_voice_db": 9
+  },
+  {
+   "file": "sounds/stamps.wav",
+   "at": "visits:visited-0.1",
+   "under_voice_db": 11
+  },
+  {
+   "file": "sounds/shutter.wav",
+   "at": "closed:closed-0.5",
+   "under_voice_db": 9
+  },
+  {
+   "file": "sounds/chime.wav",
+   "at": "card:month",
+   "under_voice_db": 13
+  },
+  {
+   "file": "sounds/whoosh.wav",
+   "at": "send:sister-0.2",
+   "under_voice_db": 13
+  }
+ ],
+ "target_lufs": -14,
+ "true_peak": -1.5
+}
