@@ -1,0 +1,217 @@
+{
+ "lang": "en-us",
+ "engine": "kokoro",
+ "voice": "af_bella",
+ "speed": 1.0,
+ "format": "short",
+ "lead": 0.1,
+ "tail": 0.3,
+ "lines": [
+  {
+   "id": "hook",
+   "job": "turn",
+   "text": "She looked at my shoes. Then she looked away.",
+   "spoken": "She looked at my shoes. Then she looked away.",
+   "speed": 0.941,
+   "pitch": 0.1,
+   "pause": 0.45,
+   "emphasis": [
+    "shoes"
+   ],
+   "direction": "hurt, telling a friend, disbelief"
+  },
+  {
+   "id": "why",
+   "job": "reveal",
+   "text": "So why do I want that bag even more?",
+   "spoken": "So why do I want that bag even more?",
+   "speed": 0.864,
+   "pitch": -0.1,
+   "pause": 0.55,
+   "emphasis": [
+    "more"
+   ],
+   "direction": "annoyed with herself"
+  },
+  {
+   "id": "fine",
+   "job": "setup",
+   "text": "I'm fine. I'm totally fine.",
+   "spoken": "I'm fine. I'm totally fine.",
+   "speed": 0.96,
+   "pitch": 0.3,
+   "pause": 2.45,
+   "emphasis": [
+    "totally"
+   ],
+   "direction": "too bright, holding it in; the scream sits in the pause after"
+  },
+  {
+   "id": "sorry",
+   "job": "land",
+   "text": "Sorry.",
+   "spoken": "Sorry.",
+   "speed": 0.826,
+   "pitch": -0.5,
+   "pause": 0.55,
+   "emphasis": [],
+   "direction": "tiny, embarrassed, to passers-by"
+  },
+  {
+   "id": "know",
+   "job": "turn",
+   "text": "You know that look. Suddenly, you're wearing the wrong shoes.",
+   "spoken": "You know that look. Suddenly, you're wearing the wrong shoes.",
+   "speed": 0.883,
+   "pitch": -0.3,
+   "pause": 0.55,
+   "emphasis": [
+    "wrong"
+   ],
+   "direction": "low and close, remembering"
+  },
+  {
+   "id": "leave",
+   "job": "build",
+   "text": "You should leave. But now you want to buy something. Just to show her.",
+   "spoken": "You should leave. But now you want to buy something. Just to show her.",
+   "speed": 0.941,
+   "pitch": 0,
+   "pause": 0.55,
+   "emphasis": [
+    "show"
+   ],
+   "direction": "heat rising"
+  },
+  {
+   "id": "prof",
+   "job": "setup",
+   "text": "A professor got that look. Old jeans, buying Herm\u00e8s cologne.",
+   "spoken": "A professor got that look. Old jeans, buying air-mez cologne.",
+   "speed": 0.941,
+   "pitch": 0.1,
+   "pause": 0.4,
+   "emphasis": [
+    "professor"
+   ],
+   "direction": "gossip, leaning in"
+  },
+  {
+   "id": "bought",
+   "job": "reveal",
+   "text": "They looked down on him. So he bought it.",
+   "spoken": "They looked down on him. So he bought it.",
+   "speed": 0.893,
+   "pitch": -0.2,
+   "pause": 0.65,
+   "emphasis": [
+    "bought"
+   ],
+   "direction": "deadpan surprise"
+  },
+  {
+   "id": "tested",
+   "job": "build",
+   "text": "Then he studied it. Rude staff made people who dreamed of a luxury brand want it more.",
+   "spoken": "Then he studied it. Rude staff made people who dreamed of a luxury brand want it more.",
+   "speed": 0.912,
+   "pitch": 0,
+   "pause": 0.45,
+   "emphasis": [
+    "more"
+   ],
+   "direction": "explaining, incredulous"
+  },
+  {
+   "id": "school",
+   "job": "turn",
+   "text": "It's the cool table at school. They ignore you, so you want a seat.",
+   "spoken": "It's the cool table at school. They ignore you, so you want a seat.",
+   "speed": 0.893,
+   "pitch": -0.2,
+   "pause": 0.5,
+   "emphasis": [
+    "ignore"
+   ],
+   "direction": "the penny drops, a bit sad"
+  },
+  {
+   "id": "weeks",
+   "job": "reveal",
+   "text": "But two weeks later? The wanting faded.",
+   "spoken": "But two weeks later? The wanting faded.",
+   "speed": 0.864,
+   "pitch": -0.1,
+   "pause": 0.55,
+   "emphasis": [
+    "faded"
+   ],
+   "direction": "intrigued, lighter"
+  },
+  {
+   "id": "bag",
+   "job": "land",
+   "text": "You never wanted the bag. You wanted her to be wrong.",
+   "spoken": "You never wanted the bag. You wanted her to be wrong.",
+   "speed": 0.845,
+   "pitch": -0.4,
+   "pause": 0.7,
+   "emphasis": [
+    "her"
+   ],
+   "direction": "quiet truth"
+  },
+  {
+   "id": "wait",
+   "job": "build",
+   "text": "So wait two weeks. Still love it? Then buy it.",
+   "spoken": "So wait two weeks. Still love it? Then buy it.",
+   "speed": 0.922,
+   "pitch": 0.1,
+   "pause": 0.4,
+   "emphasis": [
+    "two"
+   ],
+   "direction": "warm, practical"
+  },
+  {
+   "id": "send",
+   "job": "build",
+   "text": "I'm sending this to my cousin. She shops when she's angry.",
+   "spoken": "I'm sending this to my cousin. She shops when she's angry.",
+   "speed": 0.95,
+   "pitch": 0.2,
+   "pause": 0.5,
+   "emphasis": [
+    "angry"
+   ],
+   "direction": "fond, wry"
+  },
+  {
+   "id": "let",
+   "job": "turn",
+   "text": "Next time they look at your shoes,",
+   "spoken": "Next time they look at your shoes,",
+   "speed": 0.893,
+   "pitch": 0,
+   "pause": 0.3,
+   "emphasis": [
+    "shoes"
+   ],
+   "direction": "chin up"
+  },
+  {
+   "id": "slow",
+   "job": "land",
+   "text": "walk slower.",
+   "spoken": "walk slower.",
+   "speed": 0.768,
+   "pitch": -0.3,
+   "pause": 0.1,
+   "emphasis": [
+    "slower"
+   ],
+   "direction": "a dare, a smile, all the time in the world"
+  }
+ ]
+}

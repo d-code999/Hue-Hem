@@ -60,7 +60,7 @@ Voice comes before animation because the voice sets the clock.
 Pick one main engine. Reuse the existing pipeline of a running series and never modify an earlier film's project.
 
 ## Craft skills to call
-`feel-the-story` (every script), `scriptwriting`, `brainkit-story` (script) · `storyboard` (vertical shot board) · `video-director` (Remotion) · `cinematic-audio-director` (all voice and sound) · `ig-reel`, `youtube-long-form`, `thumbnail-design` (packaging). Load each only at its stage.
+`feel-the-story` (every script), `scriptwriting`, `brainkit-story` (script) · `character-acting` (any film with a character: lines, outbursts, gestures; with `character-body-animation` and `motion-design`) · `storyboard` (vertical shot board) · `video-director` (Remotion) · `cinematic-audio-director` (all voice and sound) · `ig-reel`, `youtube-long-form`, `thumbnail-design` (packaging). Load each only at its stage.
 
 ## Costs
 Research, voice, animation, sound and render run at zero cost. Paid options exist (AI video, ElevenLabs, vidIQ credits, stock subscriptions) but stay off. If one would clearly improve a shot, name the shot, the price and the free alternative, then wait for a yes.

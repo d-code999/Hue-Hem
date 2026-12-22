@@ -75,3 +75,16 @@ Status: ✅ installed and working here · 📦 already had · 🖥️ needs the 
 | 55 | yt-dlp | yt-dlp/yt-dlp | ✅ venv: only for the owner's own or licensed videos |
 | 56-57 | MusicGen, ACE-Step | | 🎮 GPU; MusicGen weights are non-commercial, so don't use them for Hue & Hem |
 | 60 | OBS MCP | royshil/obs-mcp | 🖥️ |
+
+## Skills search, 22 Dec 2026 (Divya: "find such free skills, grab them, embed them")
+Scanned with SkillSpector 2.14 (static checks, no code run) and read by hand.
+| Skill | Verdict |
+|---|---|
+| puranthapa/character-body-animation-skill | ✅ installed. MIT, text only, scan 0/100 |
+| LottieFiles/motion-design-skill | ✅ installed. MIT, text only. Scan 30/100: two "memory" warnings are false alarms (tables that say "state change") |
+| jtydhr88/screenwriting-skills | ideas only, in `character-acting`. MIT covers the author's own text, not the many book quotes; written in Chinese |
+| mromidev/claude-animated-shorts | ideas only, in `character-acting`. MIT, but the scan flagged its build scripts (96/100, partly files it couldn't parse), so nothing was installed or run |
+| buildwithhanif/claude-animation-skill | not installed: MIT, overlaps what we have |
+| riponcm/CharAI | not reviewed: access was refused in this session |
+| claude-standup-skills | skipped: imitates real comedians |
+| Chatterbox Turbo, Orpheus, Maya1, Dia (voices with laughs and gasps) | not added: too heavy for this machine or already covered |

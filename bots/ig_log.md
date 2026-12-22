@@ -42,3 +42,8 @@ Followers 152. Only one new post since 17 Dec.
 - Made with cinematic-storytelling-director (stops A, B, C approved by Divya in chat) + cinematic-audio-director. 48.4 s, -14.1 LUFS, pacing_qa 0 fail/0 warn.
 - New: Tia's same-depth rosy cousin; one real Library of Congress daylight photo (no known restrictions). Pack: episodes/queue/2026-12-22_ColourTruth03_SameBrown_DRAFT.md
 - Under-chin test (used in CT1) swapped for MAC's cheek test to avoid a repeat.
+
+## 22 Dec 2026: Tia's Case Files #3 "The snub", DRAFT
+- 54.4 s, -14.1 LUFS, pacing_qa 0 fail/3 warn. First film with a real scream (CC0), a second character and a full-body walk. Pack: episodes/queue/2026-12-23_CaseFile03_Snub_DRAFT.md
+- New skills: character-acting (ours), character-body-animation and motion-design (MIT). Details in tools-catalog.md.
+- Lesson: mix.py aligns effects by peak; use "align": "start" for screams, sighs and risers.

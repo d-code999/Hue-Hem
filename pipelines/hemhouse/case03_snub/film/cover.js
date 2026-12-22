@@ -1,0 +1,4 @@
+const {chromium}=require('playwright'),fs=require('fs');const H='/home/user/Hue-Hem/pipelines/hemhouse/case03_snub/film';(async()=>{const br=await chromium.launch(),p=await br.newPage({viewport:{width:1080,height:1920}});
+await p.goto('file://'+H+'/film.html');await p.evaluate(([t,v,s])=>init(t,v,s),[JSON.parse(fs.readFileSync(H+'/../audio/timing.json')),JSON.parse(fs.readFileSync(H+'/visemes.json')).mouthCues,JSON.parse(fs.readFileSync(H+'/scream.json'))]);
+await p.evaluate(()=>render(1.0));await p.waitForTimeout(800);await p.evaluate(()=>{render(1.0);const d=[...document.querySelectorAll('#fg .d')][0];d.innerHTML='She was rude.<br>I wanted it <span style="color:#F1D27C">more.</span>';d.style.fontSize='128px';d.style.top='262px'});await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(300);
+await p.screenshot({path:H+'/../out/cover.jpg',type:'jpeg',quality:93});await br.close()})()

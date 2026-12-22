@@ -1,0 +1,1 @@
+By puranthapa, https://github.com/puranthapa/character-body-animation-skill. MIT (stated in the author's plugin.json and README; the repo carries no separate licence file). Copied unmodified, 22 Dec 2026.

@@ -1,0 +1,23 @@
+"""Synthesised sounds and music bed (nothing to license). scream, gasp and sigh are CC0 recordings: see assets_ledger.md."""
+import sys,os,numpy as np
+H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H+'/../../lib')
+import sfx as s; from sfx import SR,mix,noise,tom,env
+import soundfile as sf
+def tick(): return mix([(0,tom(1900,1500,.03),.5),(0,noise(.03,.006),.4)],.05)
+def pages(): return mix([(k*.065,tick(),.6+.03*k) for k in range(13)],1.0)
+def printer(): return mix([(k*.045,noise(.035,.012),.4+.2*(k%3)) for k in range(12)],.65)
+def stamp(): return mix([(0,tom(170,60,.18),1),(0,noise(.07,.016,False),.5)],.3)
+def door(): return mix([(0,tom(130,42,.4),1),(0,noise(.12,.03,False),.7),(.03,noise(.3,.09,False),.25)],.6)
+def kettle():
+    n=int(1.0*SR);x=np.arange(n)/SR;f=500+1500*x**2;y=np.sin(2*np.pi*np.cumsum(f)/SR+.8*np.sin(2*np.pi*9*x));nz=noise(1.0,2.)[:n];nz=np.pad(nz,(0,n-len(nz)));return (y*.5+nz*.35)*x**1.6*np.minimum(1,(1.0-x)/.02)
+def wings(): return mix([(k*.055,noise(.05,.02,False),.9*np.exp(-k*.11)) for k in range(18)],1.1)
+def steps():return mix([(0,tom(150,70,.09),.8),(0,noise(.05,.012,False),.5)],.16)
+def deflate():
+    n=int(.75*SR);x=np.arange(n)/SR;f=420*np.exp(-1.7*x);return np.sin(2*np.pi*np.cumsum(f)/SR+.6*np.sin(2*np.pi*6*x))*np.minimum(1,x/.02)*np.exp(-3*x)
+def lamp(): return mix([(0,noise(.03,.006),.5),(.02,tom(140,60,.35),.9)],.45)
+for n,f in dict(tag=s.hit,pages=pages,printer=printer,stamp=stamp,door=door,kettle=kettle,wings=wings,step=steps,deflate=deflate,lamp=lamp,chime=s.shimmer,whoosh=s.whoosh,pop=s.pop).items():
+    y=f(); sf.write(f'{H}/sounds/{n}.wav',(y/np.abs(y).max()*.8).astype('float32'),SR)
+y,r=sf.read(H+'/sounds/scream.wav');n=int(1.2*r);z=np.pad(y,(0,n))
+for d,g in((.27,.20),(.52,.09),(.78,.04)): k=int(d*r);z[k:k+len(y)]+=y*g
+sf.write(H+'/sounds/scream_street.wav',(z/np.abs(z).max()*.8).astype('float32'),r)
+y=s.music(56); sf.write(H+'/sounds/bed.wav',(y/np.abs(y).max()*.7).astype('float32'),SR)

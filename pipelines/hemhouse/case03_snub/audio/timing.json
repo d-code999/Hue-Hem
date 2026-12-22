@@ -1,0 +1,947 @@
+{
+ "duration": 54.3648,
+ "format": "short",
+ "lang": "en-us",
+ "target_seconds": null,
+ "aligned": true,
+ "lines": [
+  {
+   "id": "hook",
+   "job": "turn",
+   "text": "She looked at my shoes. Then she looked away.",
+   "start": 0.1,
+   "end": 2.595,
+   "pause_after": 0.45,
+   "direction": "hurt, telling a friend, disbelief",
+   "heard": "She looked at my shoes, then she looked away.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "She",
+     "start": 0.1,
+     "end": 0.24
+    },
+    {
+     "w": "looked",
+     "start": 0.24,
+     "end": 0.44
+    },
+    {
+     "w": "at",
+     "start": 0.44,
+     "end": 0.58
+    },
+    {
+     "w": "my",
+     "start": 0.58,
+     "end": 0.7
+    },
+    {
+     "w": "shoes.",
+     "start": 0.7,
+     "end": 1.04
+    },
+    {
+     "w": "Then",
+     "start": 1.52,
+     "end": 1.7
+    },
+    {
+     "w": "she",
+     "start": 1.7,
+     "end": 1.84
+    },
+    {
+     "w": "looked",
+     "start": 1.84,
+     "end": 2.02
+    },
+    {
+     "w": "away.",
+     "start": 2.02,
+     "end": 2.28
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "job": "reveal",
+   "text": "So why do I want that bag even more?",
+   "start": 3.045,
+   "end": 5.13,
+   "pause_after": 0.55,
+   "direction": "annoyed with herself",
+   "heard": "So why do I want that bag even more?",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "So",
+     "start": 3.045,
+     "end": 3.225
+    },
+    {
+     "w": "why",
+     "start": 3.225,
+     "end": 3.405
+    },
+    {
+     "w": "do",
+     "start": 3.405,
+     "end": 3.545
+    },
+    {
+     "w": "I",
+     "start": 3.545,
+     "end": 3.685
+    },
+    {
+     "w": "want",
+     "start": 3.685,
+     "end": 3.885
+    },
+    {
+     "w": "that",
+     "start": 3.885,
+     "end": 4.085
+    },
+    {
+     "w": "bag",
+     "start": 4.085,
+     "end": 4.385
+    },
+    {
+     "w": "even",
+     "start": 4.385,
+     "end": 4.605
+    },
+    {
+     "w": "more?",
+     "start": 4.605,
+     "end": 4.925
+    }
+   ]
+  },
+  {
+   "id": "fine",
+   "job": "setup",
+   "text": "I'm fine. I'm totally fine.",
+   "start": 5.68,
+   "end": 7.5198,
+   "pause_after": 2.45,
+   "direction": "too bright, holding it in; the scream sits in the pause after",
+   "heard": "I'm fine. I'm totally fine.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "I'm",
+     "start": 5.68,
+     "end": 5.86
+    },
+    {
+     "w": "fine.",
+     "start": 5.86,
+     "end": 6.16
+    },
+    {
+     "w": "I'm",
+     "start": 6.6,
+     "end": 6.76
+    },
+    {
+     "w": "totally",
+     "start": 6.76,
+     "end": 6.98
+    },
+    {
+     "w": "fine.",
+     "start": 6.98,
+     "end": 7.32
+    }
+   ]
+  },
+  {
+   "id": "sorry",
+   "job": "land",
+   "text": "Sorry.",
+   "start": 9.9698,
+   "end": 10.5848,
+   "pause_after": 0.55,
+   "direction": "tiny, embarrassed, to passers-by",
+   "heard": "Sorry",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Sorry.",
+     "start": 9.97,
+     "end": 10.33
+    }
+   ]
+  },
+  {
+   "id": "know",
+   "job": "turn",
+   "text": "You know that look. Suddenly, you're wearing the wrong shoes.",
+   "start": 11.1348,
+   "end": 14.5398,
+   "pause_after": 0.55,
+   "direction": "low and close, remembering",
+   "heard": "You know that look. Suddenly, you're wearing the wrong shoes.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "You",
+     "start": 11.135,
+     "end": 11.295
+    },
+    {
+     "w": "know",
+     "start": 11.295,
+     "end": 11.455
+    },
+    {
+     "w": "that",
+     "start": 11.455,
+     "end": 11.695
+    },
+    {
+     "w": "look.",
+     "start": 11.695,
+     "end": 11.915
+    },
+    {
+     "w": "Suddenly,",
+     "start": 12.415,
+     "end": 12.835
+    },
+    {
+     "w": "you're",
+     "start": 13.075,
+     "end": 13.215
+    },
+    {
+     "w": "wearing",
+     "start": 13.215,
+     "end": 13.435
+    },
+    {
+     "w": "the",
+     "start": 13.435,
+     "end": 13.615
+    },
+    {
+     "w": "wrong",
+     "start": 13.615,
+     "end": 13.815
+    },
+    {
+     "w": "shoes.",
+     "start": 13.815,
+     "end": 14.275
+    }
+   ]
+  },
+  {
+   "id": "leave",
+   "job": "build",
+   "text": "You should leave. But now you want to buy something. Just to show her.",
+   "start": 15.0898,
+   "end": 19.0148,
+   "pause_after": 0.55,
+   "direction": "heat rising",
+   "heard": "You should leave, but now you want to buy something, just to show her.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "You",
+     "start": 15.09,
+     "end": 15.23
+    },
+    {
+     "w": "should",
+     "start": 15.23,
+     "end": 15.39
+    },
+    {
+     "w": "leave.",
+     "start": 15.39,
+     "end": 15.75
+    },
+    {
+     "w": "But",
+     "start": 16.19,
+     "end": 16.35
+    },
+    {
+     "w": "now",
+     "start": 16.35,
+     "end": 16.55
+    },
+    {
+     "w": "you",
+     "start": 16.55,
+     "end": 16.73
+    },
+    {
+     "w": "want",
+     "start": 16.73,
+     "end": 16.93
+    },
+    {
+     "w": "to",
+     "start": 16.93,
+     "end": 17.01
+    },
+    {
+     "w": "buy",
+     "start": 17.01,
+     "end": 17.19
+    },
+    {
+     "w": "something.",
+     "start": 17.19,
+     "end": 17.65
+    },
+    {
+     "w": "Just",
+     "start": 18.03,
+     "end": 18.25
+    },
+    {
+     "w": "to",
+     "start": 18.25,
+     "end": 18.45
+    },
+    {
+     "w": "show",
+     "start": 18.45,
+     "end": 18.69
+    },
+    {
+     "w": "her.",
+     "start": 18.69,
+     "end": 18.89
+    }
+   ]
+  },
+  {
+   "id": "prof",
+   "job": "setup",
+   "text": "A professor got that look. Old jeans, buying Hermès cologne.",
+   "start": 19.5648,
+   "end": 23.5148,
+   "pause_after": 0.4,
+   "direction": "gossip, leaning in",
+   "heard": "A professor got that look. Old jeans buying Hermes Cologne.",
+   "match": 0.979,
+   "words": [
+    {
+     "w": "A",
+     "start": 19.565,
+     "end": 19.645
+    },
+    {
+     "w": "professor",
+     "start": 19.645,
+     "end": 19.965
+    },
+    {
+     "w": "got",
+     "start": 19.965,
+     "end": 20.265
+    },
+    {
+     "w": "that",
+     "start": 20.265,
+     "end": 20.465
+    },
+    {
+     "w": "look.",
+     "start": 20.465,
+     "end": 20.725
+    },
+    {
+     "w": "Old",
+     "start": 21.265,
+     "end": 21.445
+    },
+    {
+     "w": "jeans,",
+     "start": 21.445,
+     "end": 21.865
+    },
+    {
+     "w": "buying",
+     "start": 21.865,
+     "end": 22.385
+    },
+    {
+     "w": "air-mez",
+     "start": 22.385,
+     "end": 22.945
+    },
+    {
+     "w": "cologne.",
+     "start": 22.945,
+     "end": 23.285
+    }
+   ]
+  },
+  {
+   "id": "bought",
+   "job": "reveal",
+   "text": "They looked down on him. So he bought it.",
+   "start": 23.9148,
+   "end": 26.1798,
+   "pause_after": 0.65,
+   "direction": "deadpan surprise",
+   "heard": "They looked down on him, so he bought it.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "They",
+     "start": 23.915,
+     "end": 24.055
+    },
+    {
+     "w": "looked",
+     "start": 24.055,
+     "end": 24.235
+    },
+    {
+     "w": "down",
+     "start": 24.235,
+     "end": 24.475
+    },
+    {
+     "w": "on",
+     "start": 24.475,
+     "end": 24.715
+    },
+    {
+     "w": "him.",
+     "start": 24.715,
+     "end": 24.935
+    },
+    {
+     "w": "So",
+     "start": 25.215,
+     "end": 25.475
+    },
+    {
+     "w": "he",
+     "start": 25.475,
+     "end": 25.595
+    },
+    {
+     "w": "bought",
+     "start": 25.595,
+     "end": 25.815
+    },
+    {
+     "w": "it.",
+     "start": 25.815,
+     "end": 26.035
+    }
+   ]
+  },
+  {
+   "id": "tested",
+   "job": "build",
+   "text": "Then he studied it. Rude staff made people who dreamed of a luxury brand want it more.",
+   "start": 26.8298,
+   "end": 32.1798,
+   "pause_after": 0.45,
+   "direction": "explaining, incredulous",
+   "heard": "Then he studied it. Rude staff made people who dreamed of a luxury brand want it more.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Then",
+     "start": 26.83,
+     "end": 26.99
+    },
+    {
+     "w": "he",
+     "start": 26.99,
+     "end": 27.13
+    },
+    {
+     "w": "studied",
+     "start": 27.13,
+     "end": 27.47
+    },
+    {
+     "w": "it.",
+     "start": 27.47,
+     "end": 27.73
+    },
+    {
+     "w": "Rude",
+     "start": 28.27,
+     "end": 28.65
+    },
+    {
+     "w": "staff",
+     "start": 28.65,
+     "end": 28.93
+    },
+    {
+     "w": "made",
+     "start": 28.93,
+     "end": 29.25
+    },
+    {
+     "w": "people",
+     "start": 29.25,
+     "end": 29.57
+    },
+    {
+     "w": "who",
+     "start": 29.57,
+     "end": 29.75
+    },
+    {
+     "w": "dreamed",
+     "start": 29.75,
+     "end": 30.15
+    },
+    {
+     "w": "of",
+     "start": 30.15,
+     "end": 30.35
+    },
+    {
+     "w": "a",
+     "start": 30.35,
+     "end": 30.45
+    },
+    {
+     "w": "luxury",
+     "start": 30.45,
+     "end": 30.75
+    },
+    {
+     "w": "brand",
+     "start": 30.75,
+     "end": 31.35
+    },
+    {
+     "w": "want",
+     "start": 31.35,
+     "end": 31.65
+    },
+    {
+     "w": "it",
+     "start": 31.65,
+     "end": 31.81
+    },
+    {
+     "w": "more.",
+     "start": 31.81,
+     "end": 32.01
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "job": "turn",
+   "text": "It's the cool table at school. They ignore you, so you want a seat.",
+   "start": 32.6298,
+   "end": 36.6048,
+   "pause_after": 0.5,
+   "direction": "the penny drops, a bit sad",
+   "heard": "It's the cool table at school. They ignore you so you want a seat.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "It's",
+     "start": 32.63,
+     "end": 32.85
+    },
+    {
+     "w": "the",
+     "start": 32.85,
+     "end": 32.95
+    },
+    {
+     "w": "cool",
+     "start": 32.95,
+     "end": 33.21
+    },
+    {
+     "w": "table",
+     "start": 33.21,
+     "end": 33.57
+    },
+    {
+     "w": "at",
+     "start": 33.57,
+     "end": 33.77
+    },
+    {
+     "w": "school.",
+     "start": 33.77,
+     "end": 34.03
+    },
+    {
+     "w": "They",
+     "start": 34.59,
+     "end": 34.79
+    },
+    {
+     "w": "ignore",
+     "start": 34.79,
+     "end": 35.15
+    },
+    {
+     "w": "you,",
+     "start": 35.15,
+     "end": 35.43
+    },
+    {
+     "w": "so",
+     "start": 35.43,
+     "end": 35.67
+    },
+    {
+     "w": "you",
+     "start": 35.67,
+     "end": 35.83
+    },
+    {
+     "w": "want",
+     "start": 35.83,
+     "end": 36.05
+    },
+    {
+     "w": "a",
+     "start": 36.05,
+     "end": 36.13
+    },
+    {
+     "w": "seat.",
+     "start": 36.13,
+     "end": 36.39
+    }
+   ]
+  },
+  {
+   "id": "weeks",
+   "job": "reveal",
+   "text": "But two weeks later? The wanting faded.",
+   "start": 37.1048,
+   "end": 39.6298,
+   "pause_after": 0.55,
+   "direction": "intrigued, lighter",
+   "heard": "But two weeks later, the wanting faded.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "But",
+     "start": 37.105,
+     "end": 37.245
+    },
+    {
+     "w": "two",
+     "start": 37.245,
+     "end": 37.465
+    },
+    {
+     "w": "weeks",
+     "start": 37.465,
+     "end": 37.685
+    },
+    {
+     "w": "later?",
+     "start": 37.685,
+     "end": 38.025
+    },
+    {
+     "w": "The",
+     "start": 38.505,
+     "end": 38.605
+    },
+    {
+     "w": "wanting",
+     "start": 38.605,
+     "end": 38.925
+    },
+    {
+     "w": "faded.",
+     "start": 38.925,
+     "end": 39.385
+    }
+   ]
+  },
+  {
+   "id": "bag",
+   "job": "land",
+   "text": "You never wanted the bag. You wanted her to be wrong.",
+   "start": 40.1798,
+   "end": 43.2548,
+   "pause_after": 0.7,
+   "direction": "quiet truth",
+   "heard": "You never wanted the bag. You wanted her to be wrong.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "You",
+     "start": 40.18,
+     "end": 40.34
+    },
+    {
+     "w": "never",
+     "start": 40.34,
+     "end": 40.56
+    },
+    {
+     "w": "wanted",
+     "start": 40.56,
+     "end": 40.9
+    },
+    {
+     "w": "the",
+     "start": 40.9,
+     "end": 41.06
+    },
+    {
+     "w": "bag.",
+     "start": 41.06,
+     "end": 41.4
+    },
+    {
+     "w": "You",
+     "start": 41.9,
+     "end": 42.08
+    },
+    {
+     "w": "wanted",
+     "start": 42.08,
+     "end": 42.3
+    },
+    {
+     "w": "her",
+     "start": 42.3,
+     "end": 42.46
+    },
+    {
+     "w": "to",
+     "start": 42.46,
+     "end": 42.56
+    },
+    {
+     "w": "be",
+     "start": 42.56,
+     "end": 42.7
+    },
+    {
+     "w": "wrong.",
+     "start": 42.7,
+     "end": 43.0
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "job": "build",
+   "text": "So wait two weeks. Still love it? Then buy it.",
+   "start": 43.9548,
+   "end": 46.8148,
+   "pause_after": 0.4,
+   "direction": "warm, practical",
+   "heard": "So wait two weeks, still love it, then buy it.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "So",
+     "start": 43.955,
+     "end": 44.135
+    },
+    {
+     "w": "wait",
+     "start": 44.135,
+     "end": 44.335
+    },
+    {
+     "w": "two",
+     "start": 44.335,
+     "end": 44.555
+    },
+    {
+     "w": "weeks.",
+     "start": 44.555,
+     "end": 44.835
+    },
+    {
+     "w": "Still",
+     "start": 45.155,
+     "end": 45.395
+    },
+    {
+     "w": "love",
+     "start": 45.395,
+     "end": 45.655
+    },
+    {
+     "w": "it?",
+     "start": 45.655,
+     "end": 45.875
+    },
+    {
+     "w": "Then",
+     "start": 46.055,
+     "end": 46.215
+    },
+    {
+     "w": "buy",
+     "start": 46.215,
+     "end": 46.495
+    },
+    {
+     "w": "it.",
+     "start": 46.495,
+     "end": 46.755
+    }
+   ]
+  },
+  {
+   "id": "send",
+   "job": "build",
+   "text": "I'm sending this to my cousin. She shops when she's angry.",
+   "start": 47.2148,
+   "end": 50.5398,
+   "pause_after": 0.5,
+   "direction": "fond, wry",
+   "heard": "I'm sending this to my cousin. She shops when she's angry.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "I'm",
+     "start": 47.215,
+     "end": 47.395
+    },
+    {
+     "w": "sending",
+     "start": 47.395,
+     "end": 47.675
+    },
+    {
+     "w": "this",
+     "start": 47.675,
+     "end": 47.955
+    },
+    {
+     "w": "to",
+     "start": 47.955,
+     "end": 48.075
+    },
+    {
+     "w": "my",
+     "start": 48.075,
+     "end": 48.215
+    },
+    {
+     "w": "cousin.",
+     "start": 48.215,
+     "end": 48.495
+    },
+    {
+     "w": "She",
+     "start": 49.075,
+     "end": 49.255
+    },
+    {
+     "w": "shops",
+     "start": 49.255,
+     "end": 49.555
+    },
+    {
+     "w": "when",
+     "start": 49.555,
+     "end": 49.795
+    },
+    {
+     "w": "she's",
+     "start": 49.795,
+     "end": 50.035
+    },
+    {
+     "w": "angry.",
+     "start": 50.035,
+     "end": 50.295
+    }
+   ]
+  },
+  {
+   "id": "let",
+   "job": "turn",
+   "text": "Next time they look at your shoes,",
+   "start": 51.0398,
+   "end": 52.6798,
+   "pause_after": 0.3,
+   "direction": "chin up",
+   "heard": "Next time they look at your shoes",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Next",
+     "start": 51.04,
+     "end": 51.3
+    },
+    {
+     "w": "time",
+     "start": 51.3,
+     "end": 51.58
+    },
+    {
+     "w": "they",
+     "start": 51.58,
+     "end": 51.74
+    },
+    {
+     "w": "look",
+     "start": 51.74,
+     "end": 51.9
+    },
+    {
+     "w": "at",
+     "start": 51.9,
+     "end": 52.0
+    },
+    {
+     "w": "your",
+     "start": 52.0,
+     "end": 52.1
+    },
+    {
+     "w": "shoes,",
+     "start": 52.1,
+     "end": 52.38
+    }
+   ]
+  },
+  {
+   "id": "slow",
+   "job": "land",
+   "text": "walk slower.",
+   "start": 52.9798,
+   "end": 54.0648,
+   "pause_after": 0.3,
+   "direction": "a dare, a smile, all the time in the world",
+   "heard": "Walk slower",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "walk",
+     "start": 52.98,
+     "end": 53.32
+    },
+    {
+     "w": "slower.",
+     "start": 53.32,
+     "end": 53.74
+    }
+   ]
+  }
+ ]
+}

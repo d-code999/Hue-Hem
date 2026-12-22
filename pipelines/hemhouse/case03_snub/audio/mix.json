@@ -1,0 +1,243 @@
+{
+ "music": {
+  "file": "sounds/bed.wav",
+  "under_voice_db": 26,
+  "duck_db": 5,
+  "fade_in": 0.2,
+  "fade_out": 0.2,
+  "cues": [
+   {
+    "at": 0,
+    "do": "out",
+    "fade": 0.01
+   },
+   {
+    "at": "why.start-0.1",
+    "do": "in",
+    "fade": 0.3
+   },
+   {
+    "at": "fine.end",
+    "do": "out",
+    "fade": 0.08
+   },
+   {
+    "at": "know.start",
+    "do": "in",
+    "fade": 0.6
+   },
+   {
+    "at": "leave.end",
+    "do": "out",
+    "fade": 0.25
+   },
+   {
+    "at": "prof.start-0.1",
+    "do": "in",
+    "fade": 0.4
+   },
+   {
+    "at": "bought.start-0.1",
+    "do": "out",
+    "fade": 0.4
+   },
+   {
+    "at": "tested.start-0.1",
+    "do": "in",
+    "fade": 0.4
+   },
+   {
+    "at": "school:ignore-0.1",
+    "do": "out",
+    "fade": 0.4
+   },
+   {
+    "at": "weeks.start",
+    "do": "in",
+    "fade": 0.4
+   },
+   {
+    "at": "weeks:faded",
+    "do": "out",
+    "fade": 0.3
+   },
+   {
+    "at": "wait.start-0.1",
+    "do": "in",
+    "fade": 0.4
+   },
+   {
+    "at": "let:shoes",
+    "do": "out",
+    "fade": 0.3
+   },
+   {
+    "at": "slow:slower",
+    "do": "in",
+    "fade": 0.2
+   }
+  ]
+ },
+ "sfx": [
+  {
+   "file": "sounds/tag.wav",
+   "at": 0.0,
+   "under_voice_db": 14
+  },
+  {
+   "file": "sounds/whoosh.wav",
+   "at": "hook:looked#2-0.2",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/chime.wav",
+   "at": "why:more-0.05",
+   "under_voice_db": 16
+  },
+  {
+   "file": "sounds/door.wav",
+   "at": "fine.end+0.18",
+   "under_voice_db": 9
+  },
+  {
+   "file": "sounds/kettle.wav",
+   "at": "fine.end+0.06",
+   "under_voice_db": 20,
+   "align": "start"
+  },
+  {
+   "file": "sounds/scream_street.wav",
+   "at": "fine.end+1.12",
+   "under_voice_db": -7,
+   "align": "start"
+  },
+  {
+   "file": "sounds/wings.wav",
+   "at": "fine.end+1.3",
+   "under_voice_db": 15,
+   "align": "start"
+  },
+  {
+   "file": "sounds/lamp.wav",
+   "at": "know.start-0.16",
+   "under_voice_db": 13
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": "leave:leave-0.05",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/chime.wav",
+   "at": "leave:buy",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/stamp.wav",
+   "at": "leave:show-0.05",
+   "under_voice_db": 16
+  },
+  {
+   "file": "sounds/whoosh.wav",
+   "at": "prof.start-0.2",
+   "under_voice_db": 19
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": "prof:old",
+   "under_voice_db": 19
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": "prof:buying",
+   "under_voice_db": 19
+  },
+  {
+   "file": "sounds/printer.wav",
+   "at": "bought:So-0.1",
+   "under_voice_db": 17,
+   "align": "start"
+  },
+  {
+   "file": "sounds/stamp.wav",
+   "at": "bought:bought-0.02",
+   "under_voice_db": 9
+  },
+  {
+   "file": "sounds/gasp.wav",
+   "at": "bought.end+0.03",
+   "under_voice_db": 12,
+   "align": "start"
+  },
+  {
+   "file": "sounds/whoosh.wav",
+   "at": "tested:want-0.1",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/whoosh.wav",
+   "at": "school:ignore-0.2",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": "school:seat",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/pages.wav",
+   "at": "weeks:two-0.1",
+   "under_voice_db": 17,
+   "align": "start"
+  },
+  {
+   "file": "sounds/deflate.wav",
+   "at": "weeks:faded",
+   "under_voice_db": 16,
+   "align": "start"
+  },
+  {
+   "file": "sounds/sigh.wav",
+   "at": "weeks.end+0.0",
+   "under_voice_db": 13,
+   "align": "start"
+  },
+  {
+   "file": "sounds/whoosh.wav",
+   "at": "bag:her-0.2",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": "wait:wait",
+   "under_voice_db": 19
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": "send:she",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": 51.188,
+   "under_voice_db": 13
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": 51.804,
+   "under_voice_db": 13
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": 52.42,
+   "under_voice_db": 13
+  },
+  {
+   "file": "sounds/chime.wav",
+   "at": "slow:slower",
+   "under_voice_db": 14
+  }
+ ],
+ "target_lufs": -14,
+ "true_peak": -1.5
+}
