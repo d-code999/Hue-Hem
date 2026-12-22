@@ -10,15 +10,52 @@
   {
    "id": "hook",
    "job": "turn",
-   "text": "She looked at my shoes. Then she looked away.",
-   "spoken": "She looked at my shoes. Then she looked away.",
-   "speed": 0.941,
+   "text": "You know that look you get in a fancy shop?",
+   "spoken": "You know that look you get in a fancy shop?",
+   "speed": 0.931,
    "pitch": 0.1,
-   "pause": 0.45,
+   "pause": 0.3,
+   "emphasis": [
+    "look"
+   ],
+   "direction": "leaning in, a friend starting a story"
+  },
+  {
+   "id": "hi",
+   "job": "setup",
+   "text": "Hi!",
+   "spoken": "Hi!",
+   "speed": 0.96,
+   "pitch": 0.6,
+   "pause": 1.05,
+   "emphasis": [],
+   "direction": "bright, friendly, to the shop assistant"
+  },
+  {
+   "id": "scan",
+   "job": "build",
+   "text": "My hair. My dress. My shoes.",
+   "spoken": "My hair. [0.12] My dress. [0.16] My shoes.",
+   "speed": 0.826,
+   "pitch": -0.2,
+   "pause": 1.55,
    "emphasis": [
     "shoes"
    ],
-   "direction": "hurt, telling a friend, disbelief"
+   "direction": "smaller each time, feeling the eyes move down; the eye roll sits in the pause after"
+  },
+  {
+   "id": "there",
+   "job": "land",
+   "text": "Like I'm not even there.",
+   "spoken": "Like I'm not even there.",
+   "speed": 0.864,
+   "pitch": -0.4,
+   "pause": 0.5,
+   "emphasis": [
+    "even"
+   ],
+   "direction": "quiet, hurt"
   },
   {
    "id": "why",
@@ -58,26 +95,13 @@
    "direction": "tiny, embarrassed, to passers-by"
   },
   {
-   "id": "know",
-   "job": "turn",
-   "text": "You know that look. Suddenly, you're wearing the wrong shoes.",
-   "spoken": "You know that look. Suddenly, you're wearing the wrong shoes.",
-   "speed": 0.883,
-   "pitch": -0.3,
-   "pause": 0.55,
-   "emphasis": [
-    "wrong"
-   ],
-   "direction": "low and close, remembering"
-  },
-  {
    "id": "leave",
    "job": "build",
-   "text": "You should leave. But now you want to buy something. Just to show her.",
-   "spoken": "You should leave. But now you want to buy something. Just to show her.",
+   "text": "You should go home. But now you want to go back in. Just to show her.",
+   "spoken": "You should go home. But now you want to go back in. Just to show her.",
    "speed": 0.941,
    "pitch": 0,
-   "pause": 0.55,
+   "pause": 0.5,
    "emphasis": [
     "show"
    ],

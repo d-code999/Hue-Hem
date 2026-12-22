@@ -1,22 +1,26 @@
-# Script v1 (as recorded, 54.4 s)
+# Script v2 (as recorded, 57.6 s)
 
-Feelings: stung → annoyed → fake calm → **scream** → embarrassed → small → defiant → gossip → surprise → "so that's why" → left out → relief → quiet truth → in control → fond → proud
+Feelings: friendly → watched → scanned → insulted → invisible → annoyed → fake calm → **scream** → embarrassed → defiant → gossip → surprise → "so that's why" → left out → relief → quiet truth → in control → fond → proud
+
+Opening, played out: Tia walks in (bell); the saleswoman is fixing a bag; "Hi!"; her hands stop; side eye; her eyes go hair, dress, shoes; slow eye roll and a sigh; back to the bag; Tia's wave drops.
 
 | Time | Line |
 |---|---|
-| 0.1 | She looked at my shoes. Then she looked away. |
-| 3.0 | So why do I want that bag even more? |
-| 5.7 | I'm fine. I'm totally fine. |
-| 10.0 | Sorry. |
-| 11.1 | You know that look. Suddenly, you're wearing the wrong shoes. |
-| 15.1 | You should leave. But now you want to buy something. Just to show her. |
-| 19.6 | A professor got that look. Old jeans, buying Hermès cologne. |
-| 23.9 | They looked down on him. So he bought it. |
-| 26.8 | Then he studied it. Rude staff made people who dreamed of a luxury brand want it more. |
-| 32.6 | It's the cool table at school. They ignore you, so you want a seat. |
-| 37.1 | But two weeks later? The wanting faded. |
-| 40.2 | You never wanted the bag. You wanted her to be wrong. |
-| 44.0 | So wait two weeks. Still love it? Then buy it. |
-| 47.2 | I'm sending this to my cousin. She shops when she's angry. |
-| 51.0 | Next time they look at your shoes, |
-| 53.0 | walk slower. |
+| 0.1 | You know that look you get in a fancy shop? |
+| 2.5 | Hi! |
+| 4.0 | My hair. My dress. My shoes. |
+| 8.3 | Like I'm not even there. |
+| 10.2 | So why do I want that bag even more? |
+| 12.8 | I'm fine. I'm totally fine. |
+| 17.1 | Sorry. |
+| 18.2 | You should go home. But now you want to go back in. Just to show her. |
+| 22.8 | A professor got that look. Old jeans, buying Hermès cologne. |
+| 27.1 | They looked down on him. So he bought it. |
+| 30.1 | Then he studied it. Rude staff made people who dreamed of a luxury brand want it more. |
+| 35.9 | It's the cool table at school. They ignore you, so you want a seat. |
+| 40.3 | But two weeks later? The wanting faded. |
+| 43.4 | You never wanted the bag. You wanted her to be wrong. |
+| 47.2 | So wait two weeks. Still love it? Then buy it. |
+| 50.4 | I'm sending this to my cousin. She shops when she's angry. |
+| 54.3 | Next time they look at your shoes, |
+| 56.2 | walk slower. |

@@ -143,7 +143,7 @@ Build rules for every piece:
 4. The stakes and promise are clear by 3 s, and the video delivers exactly that.
 5. One open question, answered only at the end. The ending is abrupt and loops back to the first line where possible.
 6. A new beat every 2-4 s, and a re-hook before the usual drop point. No dead frames, including the last second.
-7. Length fits the story: sketch/quiz 20-35 s, case file 35-55 s.
+7. Length fits the story: sketch/quiz 20-35 s, case file 35-55 s. The build-up is played out on screen before the first outburst or lesson, and is clear on mute.
 8. All text and faces sit inside x 110-900, y 270-1250, checked on a phone in both apps.
 
 **Share**

@@ -7,9 +7,9 @@
   "fade_out": 0.2,
   "cues": [
    {
-    "at": 0,
+    "at": "hi.end+0.02",
     "do": "out",
-    "fade": 0.01
+    "fade": 0.05
    },
    {
     "at": "why.start-0.1",
@@ -22,9 +22,9 @@
     "fade": 0.08
    },
    {
-    "at": "know.start",
+    "at": "leave.start",
     "do": "in",
-    "fade": 0.6
+    "fade": 0.5
    },
    {
     "at": "leave.end",
@@ -80,14 +80,58 @@
  },
  "sfx": [
   {
-   "file": "sounds/tag.wav",
+   "file": "sounds/bell.wav",
+   "at": 0.12,
+   "under_voice_db": 17,
+   "align": "start"
+  },
+  {
+   "file": "sounds/door.wav",
    "at": 0.0,
-   "under_voice_db": 14
+   "under_voice_db": 20
+  },
+  {
+   "file": "sounds/lamp.wav",
+   "at": "hi.end+0.02",
+   "under_voice_db": 15
   },
   {
    "file": "sounds/whoosh.wav",
-   "at": "hook:looked#2-0.2",
-   "under_voice_db": 18
+   "at": "hi.end+0.12",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/eye.wav",
+   "at": "hi.start+0.76",
+   "under_voice_db": 14,
+   "align": "start"
+  },
+  {
+   "file": "sounds/look1.wav",
+   "at": "scan:hair-0.02",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/look2.wav",
+   "at": "scan:dress-0.02",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/look3.wav",
+   "at": "scan:shoes-0.02",
+   "under_voice_db": 15
+  },
+  {
+   "file": "sounds/roll.wav",
+   "at": "scan.end+0.42",
+   "under_voice_db": 19,
+   "align": "start"
+  },
+  {
+   "file": "sounds/sigh.wav",
+   "at": "scan.end+0.62",
+   "under_voice_db": 13,
+   "align": "start"
   },
   {
    "file": "sounds/chime.wav",
@@ -118,18 +162,13 @@
    "align": "start"
   },
   {
-   "file": "sounds/lamp.wav",
-   "at": "know.start-0.16",
-   "under_voice_db": 13
-  },
-  {
    "file": "sounds/pop.wav",
-   "at": "leave:leave-0.05",
+   "at": "leave:home-0.05",
    "under_voice_db": 18
   },
   {
    "file": "sounds/chime.wav",
-   "at": "leave:buy",
+   "at": "leave:back",
    "under_voice_db": 18
   },
   {
@@ -197,12 +236,6 @@
    "align": "start"
   },
   {
-   "file": "sounds/sigh.wav",
-   "at": "weeks.end+0.0",
-   "under_voice_db": 13,
-   "align": "start"
-  },
-  {
    "file": "sounds/whoosh.wav",
    "at": "bag:her-0.2",
    "under_voice_db": 18
@@ -219,17 +252,37 @@
   },
   {
    "file": "sounds/step.wav",
-   "at": 51.188,
+   "at": 0.218,
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": 0.654,
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": 1.091,
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": 1.527,
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": 54.418,
    "under_voice_db": 13
   },
   {
    "file": "sounds/step.wav",
-   "at": 51.804,
+   "at": 55.034,
    "under_voice_db": 13
   },
   {
    "file": "sounds/step.wav",
-   "at": 52.42,
+   "at": 55.65,
    "under_voice_db": 13
   },
   {
@@ -238,6 +291,10 @@
    "under_voice_db": 14
   }
  ],
+ "ambience": {
+  "file": "sounds/air.wav",
+  "under_voice_db": 42
+ },
  "target_lufs": -14,
  "true_peak": -1.5
 }

@@ -45,6 +45,8 @@ Read before you plan:
 13. **Make it personal and emotional.** Every script goes through skill `feel-the-story` before it is recorded: the viewer's own moment, the sting, the trick, the way out. Words that carry feeling, never a list of facts, and no lost middle.
 14. **Every instruction she has ever given still applies.** Before any video, read all of `references/taste.md`, its feedback log included, and follow it without being reminded. Save each new instruction there in the same session, before delivering. If two conflict, the newer one wins; say so.
 
+13. **Build up, then pay off.** Play the scene (arrive, notice, trigger step by step, hurt) before any outburst or lesson. Never swap an action for an object in a circle or a line that reports it.
+
 ## Workflow (gates in bold need her yes)
 
 For any full video, `cinematic-storytelling-director` runs this workflow in detail and `cinematic-audio-director` runs steps 3 and 5. The rules on this page still win.

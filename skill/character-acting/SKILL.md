@@ -15,10 +15,13 @@ Divya, 22 Dec 2026: "like how a human would just scream if they get annoyed. So 
 - At most one callback per film, and it must mean something new the second time (the shoes in Case File 03).
 
 ## The outburst: one big, one or two small
-1. **Cause** on screen. 2. **Politeness** that is too bright (1.5 to 2 s). 3. **Door**: a change of place, music out. 4. **Pressure**: about 0.7 s, face reddens, small tremble, rising quiet sound. 5. **Snap**: hard cut to a close-up on the first sample of the scream; 0.9 to 1.2 s; eyes squeezed shut, mouth follows the recording's loudness, hair and arms fly, camera kicks. 6. **Silence**, frozen, about 0.4 s. 7. **Recovery**: tiny and embarrassed, with witnesses.
+0. **Build-up:** the whole scene that leads here, played out (`feel-the-story`, "Build up before you pay off"). 1. **Cause** on screen. 2. **Politeness** that is too bright (1.5 to 2 s). 3. **Door**: a change of place, music out. 4. **Pressure**: about 0.7 s, face reddens, small tremble, rising quiet sound. 5. **Snap**: hard cut to a close-up on the first sample of the scream; 0.9 to 1.2 s; eyes squeezed shut, mouth follows the recording's loudness, hair and arms fly, camera kicks. 6. **Silence**, frozen, about 0.4 s. 7. **Recovery**: tiny and embarrassed, with witnesses.
 - Use a real recording: Divya's own if they give one, else CC0. The voice engine can't scream. Annoyed is rough and mid-pitched; a high clean shriek reads as fear.
 - The scream sits 3 to 5 dB above the talking voice, under the true-peak limit, with no fact under or near it.
 - **`mix.py` aligns effects by their loudest point.** Give screams, sighs, gasps and risers `"align": "start"`, or they play early. Then check the loudness every 0.1 s around the outburst.
+
+## A look that hurts (the mean once-over)
+Hands stop. Eyes slide sideways while the head stays turned away. Eyes travel hair, dress, shoes, resting on each. Pause at the shoes. Slow roll up and round with the lids half down. Head turns away, back to the task as if nobody came in. Show what the eyes see, on the person wearing it.
 
 ## Faces and bodies
 - Eyes move first, then head, then body. Faces change about 2 frames before the word.

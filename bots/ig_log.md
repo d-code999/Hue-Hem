@@ -47,3 +47,4 @@ Followers 152. Only one new post since 17 Dec.
 - 54.4 s, -14.1 LUFS, pacing_qa 0 fail/3 warn. First film with a real scream (CC0), a second character and a full-body walk. Pack: episodes/queue/2026-12-23_CaseFile03_Snub_DRAFT.md
 - New skills: character-acting (ours), character-body-animation and motion-design (MIT). Details in tools-catalog.md.
 - Lesson: mix.py aligns effects by peak; use "align": "start" for screams, sighs and risers.
+- v2, 57.6 s: new acted opening (enters, side eye, once-over, eye roll) after Divya's "build up is again missing". Rule saved in taste.md, feel-the-story, character-acting, video-taste and the playbook Gate.

@@ -7,12 +7,12 @@ const LIN=(t,a,b)=>cl((t-a)/(b-a));
 let C=[],F1=0;
 function init(tm,vs,scr){tm.lines.forEach(l=>T[l.id]=l);V=vs;ENV=scr;END=tm.duration;
  TS=e('fine')+1.12;F1=e('fine')+.2;const c=(i,o=.16)=>s(i)-o;
- C=[0,c('why'),c('fine'),F1,TS-.02,TS+1.2,c('know'),c('leave'),c('prof'),c('bought'),c('tested'),c('school'),c('weeks'),c('bag',.3),c('wait'),c('send'),c('let'),c('slow',.1),999];
+ C=[0,c('why'),c('fine'),F1,TS-.02,TS+1.2,c('leave'),c('leave'),c('prof'),c('bought'),c('tested'),c('school'),c('weeks'),c('bag',.3),c('wait'),c('send'),c('let'),c('slow',.1),999];
  const up=[540,640],lo=[70,790],ro=[530,790];
  GK=[[0,RL,RR],[C[1],RL,up,-3],[W('why','want'),[210,800],[390,800],3],[W('why','more')-.05,[128,470],[472,470],0],
  [C[2],RL,RR,0],[W('fine','fine'),lo,ro,3],[W('fine','totally'),[128,560],[472,560],-4],[e('fine'),[90,900],[510,900],0],
  [C[3],[150,985],[450,985],0],[TS-.5,[196,800],[404,800],0],[C[4],[66,440],[534,440],0],[C[5],[104,520],[496,520],0],[C[5]+.42,[232,800],[368,800],5],[s('sorry')-.1,[236,486],[364,486],5],
- [C[6],RL,RR,0,0],[C[7],lo,RR,-4,-5],[W('leave','but'),RL,up,3,2],[W('leave','buy'),RL,[590,600],4,5],[W('leave','show')-.05,[150,945],[450,945],-4,0],
+ [C[7],RL,RR,-4,0],[W('leave','home')-.1,lo,ro,4],[W('leave','but'),RL,up,3,2],[W('leave','back'),RL,[590,600],4,5],[W('leave','show')-.05,[150,945],[450,945],-4,0],
  [C[8],RL,RR,0],[W('bought','so')-.1,RL,RR,-3],[W('bought','bought')-.05,[128,470],[472,470],0],
  [C[10],RL,up,-3],[W('tested','rude'),lo,RR,3],[W('tested','dreamed'),RL,[560,620],-2],[W('tested','more')-.05,[60,600],[540,600],3],
  [C[11],[210,840],[390,840],-3],[W('school','ignore'),[210,840],[390,840],5,-2],[W('school','seat'),[210,840],[560,700],-4,4],
@@ -23,7 +23,7 @@ function init(tm,vs,scr){tm.lines.forEach(l=>T[l.id]=l);V=vs;ENV=scr;END=tm.dura
  [C[17],RL,RR,0],[C[17]+.35,RL,[545,600],-5]];
  KEY=[[0,'worried'],[C[1],'sceptical'],[W('why','want'),'worried'],[W('why','more'),'shocked'],
  [C[2],'happy'],[W('fine','totally'),'strain'],[C[3],'strain'],[C[3]+.45,'frozen'],[C[4]-.066,'scream'],[C[5]-.066,'frozen'],[C[5]+.42,'embarrassed'],
- [C[6],'worried'],[W('know','wrong'),'down'],[C[7],'worried'],[W('leave','but'),'sceptical'],[W('leave','just'),'smug'],
+ [C[7],'embarrassed'],[W('leave','home'),'down'],[W('leave','but'),'sceptical'],[W('leave','just'),'smug'],
  [C[8],'neutral'],[C[9],'neutral'],[W('bought','bought'),'shocked'],[C[10],'neutral'],[W('tested','rude'),'sceptical'],[W('tested','dreamed'),'happy'],[W('tested','more'),'shocked'],
  [C[11],'happy'],[W('school','ignore'),'down'],[W('school','so'),'worried'],[C[12],'sceptical'],[W('weeks','later'),'worried'],[W('weeks','faded'),'shocked'],
  [C[13],'down'],[W('bag','you',2),'neutral'],[W('bag','her'),'worried'],[W('bag','wrong'),'down'],[C[14],'neutral'],[W('wait','love'),'happy'],[W('wait','buy'),'smug'],
@@ -35,6 +35,12 @@ const shoe=(x,y,k,r=0,fl=1)=>`<g transform="translate(${x},${y}) rotate(${r}) sc
 const leg=(hx,hy,a,b,k=1)=>{const L=250*k,kx=hx+Math.sin(a)*L,ky=hy+Math.cos(a)*L,q=a-b,fx=kx+Math.sin(q)*L,fy=ky+Math.cos(q)*L;return{fy,h:o=>`<path d="M${hx},${hy+o}Q${kx},${ky+o} ${fx},${fy+o-30}" stroke="${INK}" stroke-width="74" fill="none" stroke-linecap="round"/><path d="M${hx},${hy+o}Q${kx},${ky+o} ${fx},${fy+o-30}" stroke="#8D5A3B" stroke-width="62" fill="none" stroke-linecap="round"/><path d="M${fx-31},${fy+o-96}h62v44h-62z" fill="#F3EBDC" stroke="${INK}" stroke-width="5"/>${shoe(fx+24,fy+o+22,1.35,Math.min(38,Math.max(-30,q*-34)))}`}};
 const txt=(t,ws,x,y,sz,col,o={})=>`<div class=d style="left:${x}px;top:${y}px;font-size:${sz}px;color:${col};text-shadow:${o.sh||DS};${o.st||''}">${ws.map(w=>`<span style="opacity:${o.full?1:P(t,w.start-.06,.08)};${(o.k||[]).includes(w.w.replace(/[^A-Za-z]/g,'').toLowerCase())?`color:${o.kc}`:''}">${w.w}</span>`).join(' ')}</div>`;
 const chip=(h,x,y,c=IV)=>`<div class=src style="left:${x}px;top:${y}px;color:${c};background:#1c2a22cc;padding:8px 14px;border-radius:6px;white-space:nowrap">${h}</div>`;
+/* full-body Tia. ph = step phase, amp 0 (standing) to 1 (walking), G = floor */
+function strut(t,o){const{X,G,k,ph=0,amp=1,shy=0}=o,sg=Math.sin(ph)*amp,L=(p,d)=>leg(d*40*(1-amp),0,.4*Math.sin(p)*amp+d*shy*.1,Math.max(0,Math.cos(p))*.95*amp),A=L(ph,1),B=L(ph+Math.PI,-1),low=Math.max(A.fy,B.fy)+60,sw=10*sg,h=o.hands||[[150-70*sg,1000-20*Math.abs(sg)],[450-70*sg,1000-20*Math.abs(sg)]];
+ return`<svg class=i width=1080 height=1920><ellipse cx=${X+310*k} cy=${G+6} rx=${280*k} ry=${28*k} fill="#0007"/></svg>`+tia(t,{x:X,y:G-(1130+low)*k,w:600*k,sw,turn:o.turn??.42,tilt:(o.tilt??-3)+sg*2,key:o.key,mute:o.mute,look:o.look,legs:`<g transform="translate(300,1130)">${B.h(0)}${A.h(0)}</g>`,red:o.red,gk:o.gk||[[0,h[0],h[1],0,2*amp]]})}
+const floor=y=>`<div class=i style="background:linear-gradient(transparent ${y/19.2}%,#4a3120 ${y/19.2+.05}%,#1e140e)"></div>`;
+const door=(q)=>`<svg class=i width=1080 height=1920><rect x=-40 y=470 width=236 height=742 fill="#FFF3CF"/><path d="M-40,470H196V1212" stroke="#5d3b26" stroke-width=20 fill="none"/><path d="M196,480L${lerp(330,206,q)},${lerp(530,482,q)}V${lerp(1290,1212,q)}L196,1212Z" fill="#7a5134" stroke="#3b2416" stroke-width=7 /><g transform="translate(120,500) rotate(${26*Math.sin(q*22)*(1-q)})"><path d="M0,0V26" stroke="#3b2416" stroke-width=5 /><path d="M-24,58Q-20,22 0,22Q20,22 24,58Z" fill="#F1D27C" stroke="#3b2416" stroke-width=5 /><circle cy=62 r=7 fill="#3b2416"/></g></svg>`;
+const shelf=(x,y)=>`<svg class=i width=1080 height=1920><rect x=${x-130} y=${y} width=400 height=24 fill="#7a5134" stroke="#3b2416" stroke-width=5 /><path d="M${x-90},${y+24}v40M${x+90},${y+24}v40" stroke="#3b2416" stroke-width=10 /></svg>`;
 let SH0;
 function bagAt(x,y,w,o={}){const b=$('bagd').style;b.display=w>4?'block':'none';b.transform=`translate(${x-w/2}px,${y-w/2}px) scale(${w/535*(o.fx??1)},${w/535}) rotate(${o.r||0}deg)`;if(o.fx!==undefined)b.transform=`translate(${x-w/2*o.fx}px,${y-w/2}px) scale(${w/535*o.fx},${w/535})`;b.filter=o.f||'drop-shadow(0 18px 20px #0007)';b.opacity=o.op??1}
 const glow=(x,y,r,a,c='#FFE39A')=>`<div class=i style="background:radial-gradient(circle ${r}px at ${x}px ${y}px,${c},${c}00);opacity:${a}"></div>`;
@@ -46,39 +52,46 @@ function render(t){let n=0;while(n<C.length-2&&C[n+1]<=t)n++;const a=C[n],z=C[n+
  const dk=(a=.5,b=.75)=>`<div class=i style="background:linear-gradient(rgba(30,20,14,${b}) 0,rgba(30,20,14,${a*.35}) 38%,rgba(30,20,14,${a}) 100%)"></div>`;
  /* the look: her eyes go down first, then the head; then she turns away */
  const snob=(o={})=>tia(t,{who:SNOB,u:'s',mute:1,gk:REST,key:[[0,'snob']],seed:1.3,...o});
- if(n==0){const aw=W('hook','then')-.05,lk=io(P(t,W('hook','looked',2)-.12,.4)),sad=io(P(t,W('hook','away'),.5));shop(-900,0,1.02,1.08,'saturate(1.1) brightness(.62) blur(5px)');mid=dk(.55,.7);
-  const eyeY=io(P(t,.0,.45));
-  fg+=snob({x:262,y:lerp(478,466,lk),w:496,l:[150,985],r:[450,985],turn:lerp(0,.62,lk),tilt:lerp(2,-9,lk),key:[[0,'snob'],[W('hook','looked',2)-.1,'snobaway']]});
-  const R=176-22*sad,wob=1+.05*Math.sin(P(t,W('hook','shoes'),.3)*Math.PI);
-  fg+=`<svg class=i width=1080 height=1920><g transform="translate(510,1080) scale(${wob})"><circle r=${R} fill="#F3EBDC" stroke="${CH}" stroke-width=12 /><g transform="translate(0,${8+18*sad}) rotate(${sad*5})">${shoe(-50,24,.76,-3)}${shoe(22,56,.88,2)}</g></g></svg>`;
-  const w=T.hook.words;fg+=t<aw?`<div class=d style="left:100px;top:276px;font-size:112px;color:${IV};text-shadow:${DS}">She looked at<br>my <span style="color:${GO}">shoes.</span></div>`:txt(t,w.slice(5),100,276,112,IV,{k:['away'],kc:GO,st:'white-space:normal;width:660px'});}
+ if(n==0){/* the scene, played out: arrive, she is busy, the notice, the once-over, the eye roll, ignored */
+  const hi=s('hi'),n1=hi+.62,n2=s('scan')-.14,n3=e('scan')+.32,n4=s('there')-.14,k=.44,G=1250;
+  const wide=()=>{shop(-820,0,1.03,1.03,'saturate(1.1) brightness(.72) blur(3px)');mid=dk(.45,.72)+floor(1195)};
+  if(t<n1||t>=n4){wide();const aft=t>=n4,q=P(t,.15,1.9),fr=t>hi+.22&&!aft,wv=aft?1-io(P(t,n4+.25,.7)):back(P(t,hi-.12,.25)),X=aft?150:lerp(-70,150,out(P(t,0,2.05))),amp=aft?0:1-io(P(t,1.75,.35)),fid=fr?0:1,f=t*7;
+   mid+=(aft?'':door(io(P(t,.7,.9))))+shelf(880,832);bagAt(880,748+(fid?Math.sin(f)*2:0),190,{r:fid*Math.sin(f)*2.2});
+   fg+=strut(t,{X,G,k,ph:t*7.2,amp,hands:t>hi-.15?[[150,1000],[lerp(450,540+(aft?0:26*Math.sin(t*17)),wv),lerp(1000,470,wv)]]:null,key:aft?[[0,'happy'],[n4+.2,'worried'],[W('there','even'),'down']]:[[0,'happy']]});
+   const lk=io(P(t,hi+.3,.22));
+   fg+=snob({x:572,y:G-1776*.44,w:264,turn:aft?.75:.7,tilt:aft?-7:3,l:[452+fid*Math.sin(f)*10,690],r:[560,640+fid*Math.cos(f)*12],look:aft?[24,2,.66]:[lerp(24,-40,lk),lerp(8,4,lk),lerp(.4,.5,lk)],brow:aft?18:6});
+   fg+=aft?caps(t,['there'],IV,DS,300,{there:['even','there'],c:GO}):t<hi-.1?`<div class=d style="left:100px;top:268px;font-size:92px;line-height:.93;color:${IV};text-shadow:${DS}">You know that <span style="color:${GO}">look</span><br>you get in a fancy shop?</div>`:pop(t,hi-.05,'Hi!','left:120px;top:330px;background:#F3EBDC;color:#2A3F33;font:800 104px/1 Bri;font-stretch:78%;padding:16px 38px 22px;border-radius:44px 44px 44px 8px','20% 100%')}
+  else if(t<n2){/* the side eye: the head stays on the bags, only the eyes move */const q=LIN(t,n1,n2),b=io(P(t,n1+.12,.22));shop(-1000,-100,1.15,1.15,'saturate(1.1) brightness(.55) blur(8px)');mid=dk(.5,.5);
+   fg+=snob({x:lerp(60,40,q),y:lerp(330,312,q),w:lerp(900,940,q),turn:.62,tilt:lerp(5,2,q),l:[150,985],r:[450,985],look:[lerp(26,-44,b),lerp(6,8,b),lerp(.36,.5,b)],brow:lerp(4,20,b)})}
+  else if(t<n3){/* her eyes above, what they see below: hair, dress, shoes on her feet */
+   const d=io(P(t,W('scan','dress')-.34,.42)),z=io(P(t,W('scan','shoes')-.36,.46)),h0=P(t,n2,.2),K1=1.02,fy=lerp(lerp(150,860,d),1600,z),yy=1010-fy*K1,em=io(P(t,W('scan','shoes')+.1,.35)),Gd=yy+1690*K1;
+   shop(-700,lerp(0,-120,(d+z)/2),1.3,1.3,'saturate(1.1) brightness(.62) blur(7px)');mid=dk(.35,.35)+`<div style="left:0;top:${Gd-70}px;width:1080px;height:1200px;background:linear-gradient(#4a3120,#1e140e)"></div>`+glow(540,1010,430,.33);
+   fg=strut(t,{X:540-300*K1,G:Gd,k:K1,amp:0,shy:-em*1.6,turn:.3,tilt:0,mute:1,hands:[[lerp(150,215,z),lerp(1000,930,z)],[lerp(450,385,z),lerp(1000,930,z)]],key:[[0,'happy'],[W('scan','dress')-.2,'worried']]});
+   fg+=`<div style="left:0;top:0;width:1080px;height:640px;overflow:hidden;background:#3a2a20;border-bottom:12px solid ${IV}">${snob({x:-46,y:-168,w:1172,turn:lerp(.1,.02,h0),tilt:lerp(2,5,z),l:[150,985],r:[450,985],look:[lerp(-26,-8,z),lerp(lerp(-26,8,d),46,z),lerp(lerp(.3,.4,d),.52,z)],brow:lerp(16,2,z)})}</div>`+caps(t,['scan'],IV,DS,676,{scan:['shoes'],c:GO})}
+  else{/* the eye roll, slow, all the way round */const q=LIN(t,n3,n4),rr=io(LIN(t,n3+.16,n4-.26)),th=(90+rr*230)*Math.PI/180,off=io(P(t,n4-.24,.24));shop(-1000,-100,1.15,1.15,'saturate(1.1) brightness(.55) blur(8px)');mid=dk(.5,.5);
+   fg+=snob({x:70,y:lerp(330,322,q),w:910,turn:lerp(0,.8,off),tilt:lerp(4,-5,rr)-6*off,l:[150,985],r:[450,985],look:[lerp(40*Math.cos(th),26,off),lerp(Math.sin(th)<0?32*Math.sin(th):46*Math.sin(th),0,off),lerp(lerp(.46,.12,Math.sin(rr*Math.PI)),.8,off)],brow:lerp(0,26,Math.sin(Math.min(1,rr*1.4)*Math.PI/2))})}}
  if(n==1){shop(-1130,60,1.05,1.12);mid=dk(.5,.55);const m=back(P(t,W('why','more')-.06,.32)),g=.35+.65*cl(m);mid+=rays(t,'#FFE39A',.16*g+.14*m,540,540)+glow(540,540,430,g*.8);
   bagAt(540,540+Math.sin(t*2.4)*7,lerp(300,430,m));fg+=caps(t,['why'],IV,DS,772,{why:['bag','more'],c:GO});fg+=tia(t,{x:320,y:858,w:440})}
  if(n==2){shop(-300,0,1.04,1.1,'saturate(1.1) brightness(.66) blur(3px)');mid=dk(.5,.6);const tr=P(t,W('fine','totally'),1.2);
   fg+=txt(t,T.fine.words.slice(0,2),110,300,130,IV)+txt(t,T.fine.words.slice(2),110,425,130,IV,{k:['totally'],kc:GO});
   fg+=tia(t,{x:lerp(250,240,u)+Math.sin(t*60)*2.2*tr,y:620,w:560,red:.35*tr})}
  if(n==3){mid=street(t);const k=io(P(t,a,.35)),b=LIN(t,TS-.75,TS);/* the door closes behind her: quiet, then pressure builds */
-  fg+=tia(t,{x:lerp(330,250,b*b)+Math.sin(t*75)*(1+9*b*b),y:lerp(700,560,b*b),w:lerp(420,580,b*b),red:.25+.75*b,mute:1})+(b>0?[0,1].map(i=>{const q=(t*2.4+i*.5)%1;return`<svg class=i width=1080 height=1920 style="opacity:${b*(1-q)}"><circle cx=${540+(i?130:-130)} cy=${600-q*110} r=${16+q*26} fill="#F3EBDC"/></svg>`}).join(''):'')}
+  {const k=lerp(.7,.967,b*b);fg+=strut(t,{X:lerp(330,250,b*b)+Math.sin(t*75)*(1+9*b*b),G:lerp(700,560,b*b)+1690*k,k,amp:0,red:.25+.75*b,mute:1,turn:0,tilt:0,gk:GK})}fg+=(b>0?[0,1].map(i=>{const q=(t*2.4+i*.5)%1;return`<svg class=i width=1080 height=1920 style="opacity:${b*(1-q)}"><circle cx=${540+(i?130:-130)} cy=${600-q*110} r=${16+q*26} fill="#F3EBDC"/></svg>`}).join(''):'')}
  if(n==4){const v=env(t),fr=Math.round(t*30),j=(fr%2?1:-1)*v;bg=CH;mid=rays(t*7,'#E2473B',.95,540,900)+glow(540,900,620,.55+.3*v,'#FFB347');cam.transform=`translate(${j*15}px,${-j*10}px) rotate(${j*.7}deg) scale(${1.04+.03*v})`;
   const kk=back(P(t,a,.12));fg=[0,1,2,3,4].map(i=>{const q=P(t,TS+.02+i*.03,.9);return`<svg class=i width=1080 height=1920>${bird(540+(i-2)*(130+q*150),470-q*(330+i*35),Math.sin(t*32+i))}</svg>`}).join('');
   fg+=tia(t,{x:lerp(210,60,kk)-20,y:lerp(560,470,kk),w:lerp(600,940,kk),red:1,mute:1});
   fg+=`<div class=d style="left:0;width:1080px;text-align:center;top:285px;font-size:${168+26*v}px;color:${GO};text-shadow:0 10px 0 #3a0510;transform:rotate(-4deg) scale(${lerp(.4,1,kk)})">A<span style="font-size:.95em">A</span>A<span style="font-size:1.12em">A</span>A<span style="font-size:.9em">R</span>GH!</div>`}
  if(n==5){mid=street(t);const pk=[[0,'stunned']],p=back(P(t,a,.22)),pp=P(t,e('sorry')+.05,.4);
   const g=[[0,RL,RR,0]];fg+=tia(t,{who:P2,u:'p',x:lerp(-90,86,p),y:760,w:268,mute:1,gk:g,key:pk,turn:.45,tilt:3,seed:2.1})+tia(t,{who:P3,u:'q',x:lerp(900,646,p),y:726,w:268,mute:1,gk:g,key:pk,turn:-.45,tilt:-3,seed:.4});
-  const f=P(t,a,3);fg+=tia(t,{x:350,y:lerp(800,830,P(t,a+.42,.3)),w:300,red:.45});
+  const f=P(t,a,3);fg+=strut(t,{X:350,G:1610+20*P(t,a+.42,.3),k:.5,amp:0,red:.45,turn:0,tilt:0,gk:GK});
   fg+=[0,1,2].map(i=>`<svg class=i width=1080 height=1920><path transform="translate(${400+i*130+Math.sin(t*3+i)*34},${330+f*900+i*60}) rotate(${Math.sin(t*3+i)*50})" d="M0,-26Q16,0 0,26Q-16,0 0,-26Z" fill="#F3EBDC" stroke="${INK}" stroke-width="3"/></svg>`).join('');
   fg+=caps(t,['sorry'],IV,DS,640)}
- if(n==6){bg='#1b2621';const wr=io(P(t,W('know','wrong')-.05,.4));mid=glow(540,1120,430,.5);const push=lerp(1,1.05,u);
-  fg+=snob({x:540-500*push,y:-20,w:1000*push,l:[150,985],r:[450,985],tilt:2,key:[[0,'snob']]});
-  fg+=`<div class=i style="background:linear-gradient(#1b262100 0,#1b262100 40%,#1b2621 50%)"></div><div class=i style="background:radial-gradient(ellipse 300px 150px at 500px 1240px,#FFE39A88,#FFE39A00)"></div>`+bug();
-  const w=lerp(260,150,wr);fg+=`<svg class=i width=1080 height=1920><path d="M430,640L${500-w},1250H${500+w}L600,640Z" fill="#FFE39A" opacity=".13"/></svg>`+tia(t,{x:500-w/2,y:1250-w*1.12,w});
-  fg+=`<div class=i style="background:linear-gradient(transparent 65%,#1b2621 67.5%)"></div>`+caps(t,['know'],IV,DS,846,{know:['wrong'],c:GO})}
- if(n==7){shop(lerp(-700,-1130,io(P(t,W('leave','but')-.1,.6))),40,1.04,1.1);mid=dk(.5,.6);const ex=t<W('leave','but')-.02,q=io(P(t,W('leave','but')-.05,.4)),b=back(P(t,W('leave','buy')-.05,.3));
+ if(n==7){shop(lerp(-700,-1130,io(P(t,W('leave','but')-.1,.6))),40,1.04,1.1);mid=dk(.5,.6);const ex=t<W('leave','but')-.06,q=io(P(t,W('leave','but')-.05,.4)),b=back(P(t,W('leave','back')-.05,.3));if(ex){sh.display='none';mid=street(t)+'<div class=i style="background:#14201bA6"></div>'}else 
   mid+=glow(620,530,360,q*.8);
-  if(ex)fg+=pop(t,W('leave','leave')-.05,'EXIT','left:110px;top:330px;background:#2f8a57;color:#fff;font:800 92px Bri;padding:18px 40px;border-radius:14px;border:7px solid #F3EBDC');
+  if(ex)fg+=pop(t,W('leave','home')-.05,'← HOME','left:110px;top:470px;background:#2f8a57;color:#fff;font:800 92px Bri;padding:18px 40px;border-radius:14px;border:7px solid #F3EBDC');
   else bagAt(620+(1-q)*400,530+Math.sin(t*2.4)*6,lerp(290,360,b));
   if(!ex)fg+=pop(t,W('leave','show')-.05,'just to show her','left:120px;top:330px;background:#8A1024;color:#F3EBDC;font:800 54px Bri;font-stretch:78%;padding:14px 26px;box-shadow:0 10px 24px #0008;rotate:-6deg');
-  fg+=caps(t,['leave'],IV,DS,772,{leave:['buy','her'],c:GO})+tia(t,{x:lerp(120,300,q),y:858,w:440})}
+  fg+=caps(t,['leave'],IV,DS,772,{leave:['home','back','in','her'],c:GO})+tia(t,{x:ex?300:lerp(200,300,q),y:858,w:440})}
  if(n==8){st.display='block';st.transform=`scale(${lerp(1.02,1.14,u)})`;st.filter='saturate(1.1) brightness(.82)';mid=`<div class=i style="background:linear-gradient(#1b2621e0 0,#1b262155 32%,transparent 45%,#1b2621cc 100%)"></div>`;
   const k=out(P(t,a,.5));fg+=txt(t,T.prof.words.slice(0,5),110,292,96,IV,{k:['professor'],kc:GO,st:'white-space:normal;width:560px'});
   fg+=tia(t,{who:PROF,u:'f',back:1,mute:1,gk:REST,x:lerp(220,385,k),y:lerp(640,600,k)+Math.abs(Math.sin(t*7))*-10*(1-P(t,a+.5,.4)),w:350,tilt:Math.sin(t*1.7)*2});
@@ -114,10 +127,8 @@ function render(t){let n=0;while(n<C.length-2&&C[n+1]<=t)n++;const a=C[n],z=C[n+
   fg+=`<div class=d style="left:110px;top:284px;font-size:104px;color:${DEEP};line-height:.95">${T.send.words.slice(0,6).map(w=>`<span style="opacity:${P(t,w.start-.06,.08)};${/cousin/.test(w.w)?`color:${CH}`:''}">${w.w}</span>`).join(' ').replace('to</span>','to</span><br>')}</div>`;
   fg+=pop(t,W('send','she')-.06,`She shops when she's <span style="color:${GO}">angry.</span>`,`left:150px;top:560px;background:${CH};color:${IV};font:800 62px Bri;font-stretch:78%;padding:24px 34px;border-radius:34px 34px 34px 6px;white-space:nowrap`,'0% 100%')+pop(t,W('send','angry')+.05,'Send this to your angry shopper','left:150px;top:712px;font:800 38px Man;color:#2A3F33;white-space:nowrap','0 50%');
   fg+=tia(t,{x:300,y:800,w:440,fist:1,l:[210,770+ty],r:[390,770-ty]})+`<svg style="left:0;top:0" width=1080 height=1920><g transform="translate(520,1364) rotate(-4)"><rect x=-58 y=-95 width=116 height=200 rx=18 fill="#1d1a17"/><circle cy=-66 r=9 fill="#555"/></g></svg>`}
- if(n==16){/* the first shot again, but now the shoes are in charge */const ph=(t-a)*5.1,k=.47,X=lerp(20,318,io(u*.9)),G=1250;shop(lerp(-820,-990,u),0,1.06,1.06,'saturate(1.1) brightness(.66) blur(4px)');mid=dk(.5,.7)+`<div class=i style="background:linear-gradient(transparent 62.5%,#2a1b12 63%,#1e140e)"></div>`;
-  const tl=X+141;fg+=snob({x:596,y:G-1776*.46,w:276,l:[150,985],r:[450,985],turn:lerp(-.7,-.35,u),tilt:-3,key:[[0,'snob']]});
-  const A=leg(0,0,.4*Math.sin(ph),Math.max(0,Math.cos(ph))*.95),B=leg(0,0,.4*Math.sin(ph+Math.PI),Math.max(0,Math.cos(ph+Math.PI))*.95),low=Math.max(A.fy,B.fy)+60,sw=10*Math.sin(ph),sg=Math.sin(ph);
-  fg+=`<svg class=i width=1080 height=1920><ellipse cx=${tl+10} cy=${G+6} rx=130 ry=13 fill="#0007"/></svg>`+tia(t,{x:X,y:G-(1130+low)*k,w:600*k,sw,turn:.42,tilt:-3+sg*2,legs:`<g transform="translate(300,1130)">${B.h(0)}${A.h(0)}</g>`,gk:[[0,[150-70*sg,1000-20*Math.abs(sg)],[450-70*sg,1000-20*Math.abs(sg)],0,2]]})+bug();
+ if(n==16){/* the first shot again, but now she takes her time */const X=lerp(20,318,io(u*.9)),G=1250;shop(lerp(-820,-990,u),0,1.06,1.06,'saturate(1.1) brightness(.72) blur(3px)');mid=dk(.45,.7)+floor(1195);
+  fg+=snob({x:596,y:G-1776*.46,w:276,turn:lerp(-.7,-.35,u),tilt:-3,l:[150,985],r:[450,985],key:[[0,'snob']]})+strut(t,{X,G,k:.47,ph:(t-a)*5.1})+bug();
   fg+=txt(t,T.let.words,100,276,100,IV,{k:['shoes'],kc:GO,st:'white-space:normal;width:800px'})}
  if(n==17){shop(-1000,0,1.04,1.1,'saturate(1.2) brightness(.8) blur(4px)');const q=LIN(t,a,END);mid=`<div class=i style="background:linear-gradient(#1b2621dd 0,#1b262133 36%,#1b262100)"></div>`+rays(t,'#FFE39A',.22,560,1000);
   fg+=snob({x:600,y:760,w:290,l:[150,985],r:[450,985],turn:-.4,key:[[0,'stunned']]});

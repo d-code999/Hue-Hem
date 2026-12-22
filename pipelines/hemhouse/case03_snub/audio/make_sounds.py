@@ -15,7 +15,17 @@ def steps():return mix([(0,tom(150,70,.09),.8),(0,noise(.05,.012,False),.5)],.16
 def deflate():
     n=int(.75*SR);x=np.arange(n)/SR;f=420*np.exp(-1.7*x);return np.sin(2*np.pi*np.cumsum(f)/SR+.6*np.sin(2*np.pi*6*x))*np.minimum(1,x/.02)*np.exp(-3*x)
 def lamp(): return mix([(0,noise(.03,.006),.5),(.02,tom(140,60,.35),.9)],.45)
-for n,f in dict(tag=s.hit,pages=pages,printer=printer,stamp=stamp,door=door,kettle=kettle,wings=wings,step=steps,deflate=deflate,lamp=lamp,chime=s.shimmer,whoosh=s.whoosh,pop=s.pop).items():
+def bell():
+    n=int(1.1*SR);x=np.arange(n)/SR;g=lambda t0,a:np.where(x>=t0,a*sum(np.sin(2*np.pi*f*(x-t0))*w for f,w in((2093,1),(4190,.5),(6300,.25)))*np.exp(-5.5*np.maximum(0,x-t0)),0);return g(0,1)+g(.16,.8)+g(.3,.5)
+def note(f):
+    n=int(.32*SR);x=np.arange(n)/SR;return np.sin(2*np.pi*f*x)*np.exp(-13*x)+.35*np.sin(2*np.pi*f*4*x)*np.exp(-30*x)
+def roll():
+    n=int(1.05*SR);x=np.arange(n)/SR;f=230+230*np.sin(np.pi*x/1.05)**1.5;return np.sin(2*np.pi*np.cumsum(f)/SR+.5*np.sin(2*np.pi*6.5*x))*np.sin(np.pi*x/1.05)**.6
+def air():
+    y=np.random.default_rng(3).normal(size=8*SR);return np.convolve(y,np.ones(60)/60,'same')
+def eye():
+    n=int(.4*SR);x=np.arange(n)/SR;f=310-170*(x/.4);return np.sin(2*np.pi*np.cumsum(f)/SR)*np.sin(np.pi*x/.4)**.7
+for n,f in dict(air=air,eye=eye,bell=bell,look1=lambda:note(523),look2=lambda:note(415),look3=lambda:note(262),roll=roll,tag=s.hit,pages=pages,printer=printer,stamp=stamp,door=door,kettle=kettle,wings=wings,step=steps,deflate=deflate,lamp=lamp,chime=s.shimmer,whoosh=s.whoosh,pop=s.pop).items():
     y=f(); sf.write(f'{H}/sounds/{n}.wav',(y/np.abs(y).max()*.8).astype('float32'),SR)
 y,r=sf.read(H+'/sounds/scream.wav');n=int(1.2*r);z=np.pad(y,(0,n))
 for d,g in((.27,.20),(.52,.09),(.78,.04)): k=int(d*r);z[k:k+len(y)]+=y*g

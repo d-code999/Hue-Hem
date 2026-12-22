@@ -36,6 +36,12 @@ If 1 or 2 is missing, don't write yet.
 
 **Feeling first, number second.** A statistic before the sting is homework; after it, it's evidence.
 
+## Build up before you pay off (Divya has asked twice; never skip it)
+The viewer must watch the thing happen before anyone reacts to it. Before the first outburst or lesson, show in order: **1. arrive** (who walks into where, in what mood), **2. the other person** already busy with something, **3. the notice**, **4. the trigger in small steps** (eyes on hair, dress, shoes), **5. the insult** (the eye roll), **6. a beat on the hurt face**, and only then **7. the outburst**.
+- A close-up of an object must belong to someone we can see: shoes on her feet, on that floor.
+- The hook can still be second one: say the hook line *while* step 1 plays.
+- Mute test: with no sound or text, can a stranger tell who did what to whom? If not, rebuild it.
+
 ## Line rules
 - **"You", present tense**, for the moment and the sting. The character says "I" when they confess.
 - **One concrete detail beats three adjectives.** "You bought it last month", not "consumers feel dissatisfied".
@@ -66,7 +72,8 @@ Blame the trick, never the viewer. Emotive words are the character's view ("I ca
 4. **Cut:** remove each line. If nothing breaks, it stays out.
 5. **Swap:** replace the brand. If every line survives, the moment is too general.
 6. **Mute the numbers:** without any statistic, does it still sting?
-7. **Fair:** would the company call the facts accurate, even if it hates the opinion?
+7. **Build-up:** are steps 1 to 6 on screen before the outburst, clear on mute?
+8. **Fair:** would the company call the facts accurate, even if it hates the opinion?
 
 Write the result as a feelings line in the film's folder: `curious → accused → nostalgic → stung → angry → caught (laugh) → in control`.
 

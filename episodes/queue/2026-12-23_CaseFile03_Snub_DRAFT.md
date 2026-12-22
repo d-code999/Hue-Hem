@@ -1,10 +1,10 @@
 # Tia's Case Files #3: The snub (DRAFT, waiting for Divya's verdict)
-- Video: `HueHem_CaseFile03_Snub_v1.mp4` (1080x1920, 54 s; sent in chat, not in git). Cover: `pipelines/hemhouse/case03_snub/out/cover.jpg`
+- Video: `HueHem_CaseFile03_Snub_v2.mp4` (1080x1920, 58 s; sent in chat, not in git). Cover: `pipelines/hemhouse/case03_snub/out/cover.jpg`
 - Suggested time: Wed 23 Dec, Instagram Reel 8:07 pm IST, YouTube Short 5:37 pm IST
 
 ## Instagram caption (copy all)
 ```
-She looked at my shoes. Then she looked away. So why did I want the bag even more?
+You know that look you get in a fancy shop? Hair. Dress. Shoes. Eye roll. So why did I want the bag even more?
 
 It has a name in research: rejection makes us want in. A professor was snubbed while buying Hermès cologne in old jeans. He bought it anyway, then studied why.
 Rude staff made people who dreamed of a luxury brand want it more.
@@ -26,4 +26,4 @@ Pinned comment: `Sources: Ward & Dahl, "Should the Devil Sell Prada?", Journal o
 - Tags: rude luxury store staff, why we want luxury brands, shopping psychology, impulse buying, hermes store experience
 
 ## Gate (playbook section 9)
-1 yes, the look and the shoes. 2 yes, voice at 0.1 s. 3 yes. 4 yes, question by 5 s. 5 yes, last line answers the first shot. 6 yes. 7 yes, 54.4 s. 8 yes on stills for text and main faces (a bystander's edge sits just outside); phone check still to do. 9 anger, then control. 10 yes, cousin line + send card. 11 "Wait 2 weeks" card with source; it has ₹ but no price. 12 yes. 13 yes. 14 yes; Hermès is named only for the professor's story and the film doesn't say brands plan it. 15 yes. 16 yes. 17 from week plan v2, approved by Divya.
+1 yes, "You know that look you get in a fancy shop?" with both people on screen. 2 yes, voice at 0.1 s. 3 yes. 4 partly: the hook question is at 0 s and the look by 3 s; the main question ("why do I want that bag even more?") lands at 10 s, after the build-up Divya asked for. 5 yes, last line answers the first shot. 6 yes. 7 **NO: 57.6 s, 2.6 s over, for the build-up**; build-up clear on mute: yes. 8 yes on stills for text and main faces (a bystander's edge sits just outside); phone check still to do. 9 anger, then control. 10 yes, cousin line + send card. 11 "Wait 2 weeks" card with source; it has ₹ but no price. 12 yes. 13 yes. 14 yes; Hermès is named only for the professor's story and the film doesn't say brands plan it. 15 yes. 16 yes. 17 from week plan v2, approved by Divya.
