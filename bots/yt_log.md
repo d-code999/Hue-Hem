@@ -28,3 +28,6 @@ Fixes for every Short from now on:
 3. Post the series in episode order, and pick the thumbnail frame in the upload screen (the hook frame).
 4. Re-cut the Dior Short to open on "€2,600 → €53" side by side (see the head QA in the 18 Dec plan).
 OPEN: which channel is the 500k target, @bntk09 or @SneakingIn09? Connect the right one to Windsor/vidIQ.
+
+## 22 Dec morning: no YouTube numbers reported
+vidIQ is connected only to @bntk09. Windsor's daily YouTube quota was used up, so its channel could not be re-checked (18 Dec: @bntk09). Divya wants numbers only from @SneakingIn09; connection links went to her in the notification.

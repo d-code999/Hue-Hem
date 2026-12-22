@@ -34,6 +34,7 @@ Her full instruction history, quoted, is in `brief/USER_INSTRUCTIONS_LOG.md` (wr
 
 ## Standing rules carried over (do not drop)
 - **Divya posts everything herself (rule from 18 Dec 2026, replaces the old "publish on her yes" rule).** No bot or head ever publishes, schedules or posts, and nobody asks her for a "yes, post it". Every finished piece is handed over as a **ready-to-post pack**: final file (MP4 or slide JPGs), cover/thumbnail, title, caption or description, hashtags/tags, pinned comment, posting time, and credits/sources.
+- **YouTube reporting (owner, scheduled-task brief, seen 22 Dec 2026):** report YouTube numbers only from **@SneakingIn09** ("Hue & Hem Academy of Fashion"). If vidIQ or Windsor reads another channel, say "not connected" and give no YouTube number.
 - **Never post to her personal channel "Divya Tripathi"** (@divyatripathi-y2h).
 - **Never spend paid credits or money without asking.**
 - Facts must be real and cited; drop anything that can't be sourced. Real photos are credited.

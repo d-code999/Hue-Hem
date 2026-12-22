@@ -18,3 +18,16 @@ All four went up in 4.5 h on the same evening (12:30-17:00 UTC), Ep2 before Ep1.
 | 14 Dec 19:14 | Free palette offer | 348 | 275 | 1 | 3 | 55% | KEEP (best views of the week) |
 Captions as posted carry the pack labels "Niche: / Mid: / Broad:" and most hashtags lost their #. Packs now ship as one copy-paste block.
 | 2026-12-18 | flex slot | IG Reel "Colour Truth #1: Dark girls can't wear yellow? Then why is every bride yellow at her haldi" (C3, 34 s) | ready, not posted; 6:37 pm IST | /home/user/hueandhem/HueHem_ColourTruth01_HaldiYellow.mp4 · pack episodes/queue/2026-12-18_ColourTruth01_HaldiYellow.md |
+
+## 22 Dec morning (Windsor, lifetime views; last 8 Reels)
+Followers 152. Only one new post since 17 Dec.
+| posted (UTC) | piece | views | reach | shares | saves | skip <3 s | verdict |
+|---|---|---|---|---|---|---|---|
+| 19 Dec 05:21 | Colour Truth #1 haldi | 265 | 228 | 2 | 0 | 52% | SCALE (lowest skip of the 8; sequel is in the 22 Dec plan) |
+| 17 Dec 13:21 | Hem House Ep1 "The Intern" | 231 | 196 | 0 | 0 | 54% | KEEP |
+| 17 Dec 13:30 | Hem House Ep3 "Midnight Visitor" | 160 | 142 | 0 | 0 | 58% | KEEP format, no repeat |
+| 17 Dec 17:00 | Tia's Case Files #1 Dior | 151 | 142 | 0 | 0 | 65% | KILL this opening |
+| 17 Dec 12:30 | Hem House Ep2 "70% Off" | 148 | 150 | 2 | 2 | 61% | KEEP format; topic closed by Divya |
+| 16 Dec 14:37 | MYTH 01 ₹40,000 T-shirt | 156 | 131 | 0 | 0 | 75% | KILL (worst hold) |
+| 15 Dec 04:38 | Wardrobe Wrapped | 287 | 229 | 1 | 0 | 58% | KEEP |
+| 14 Dec 19:14 | Free palette offer | 350 | 275 | 1 | 3 | 55% | KEEP (most views and saves) |
