@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Brico;src:url(fonts/BricolageGrotesque.ttf);font-weight:200 800;font-stretch:75% 100%}
+@font-face{font-family:Inst;src:url(fonts/InstrumentSerif-Italic.ttf);font-style:italic}
+@font-face{font-family:Man;src:url(fonts/Manrope.ttf);font-weight:200 800}
+@font-face{font-family:Mukta;src:url(fonts/Mukta-ExtraBold.ttf);font-weight:800}
+:root{--paper:#EFE6D6;--sage:#3E5B49;--ink:#2A3F33;--acc:#8A1024;--forest:#3E5B49;--emerald:#2F5A47;--cherry:#8A1024;--oxblood:#3A0A0E;--gold:#F1D27C;--marigold:#C8551C;--ivory:#F3EBDC}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1600px;background:var(--paper);color:var(--ink);font-family:Man,sans-serif;position:relative}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.18;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .2  0 0 0 0 .2  0 0 0 0 .15  0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.wrap{padding:90px 100px;position:relative}
+.folio{display:flex;justify-content:space-between;font:600 15px Man;letter-spacing:.22em;text-transform:uppercase;border-bottom:1.5px solid var(--sage);padding-bottom:16px;color:var(--acc)}
+h1{font:800 168px/0.86 Brico;font-stretch:80%;letter-spacing:-.035em;margin-top:60px}
+h1 em{font:italic 400 176px/0.86 Inst;color:var(--sage)}
+h1 span{color:var(--cherry)}
+.lede{font:500 26px/1.45 Man;max-width:980px;margin-top:34px;opacity:.92}
+.sec{font:700 14px Man;letter-spacing:.24em;text-transform:uppercase;margin:84px 0 26px;display:flex;gap:18px;align-items:center;color:var(--acc)}
+.sec:after{content:"";flex:1;height:1.5px;background:var(--sage);opacity:.6}
+.sw{display:grid;grid-template-columns:2fr 1.4fr 1.4fr 1fr 1fr 1fr 1.1fr;gap:14px;height:400px}
+.c{padding:22px;display:flex;flex-direction:column;justify-content:space-between;border-radius:4px}
+.c b{font:700 22px Brico}.c i{font:italic 400 24px Inst}.c small{font:600 13px/1.5 Man;letter-spacing:.04em}
+.c .pct{font:800 60px Brico}
+.lt{color:var(--ink)}
+.type{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+.lab{font:700 13px Man;letter-spacing:.2em;text-transform:uppercase;margin:16px 0 6px;color:var(--acc);opacity:.85}
+.big{font:800 120px/.9 Brico;font-stretch:78%;letter-spacing:-.04em}
+.ser{font:italic 400 116px/.9 Inst;color:var(--acc)}
+.body{font:500 29px/1.4 Man}
+.hin{font:800 64px/1.1 Mukta}
+.gridwrap{display:flex;gap:60px;align-items:flex-start}
+.phone{width:690px;background:#FBF8F2;border-radius:44px;padding:28px 0 0;box-shadow:0 30px 70px rgba(42,63,51,.22);overflow:hidden;flex:none;border:1px solid #D9D0BF}
+.ph-h{display:flex;align-items:center;gap:22px;padding:0 26px 18px}
+.av{width:96px;height:96px;border-radius:50%;background:var(--cherry);display:grid;place-items:center;color:var(--gold);font:italic 400 44px Inst;border:3px solid var(--sage)}
+.ph-h b{font:700 22px Man}.ph-h p{font:500 17px/1.35 Man;opacity:.85}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.t{aspect-ratio:3/4;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:16px}
+.t img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.t:has(img):after{content:'';position:absolute;inset:0;background:linear-gradient(rgba(42,63,51,.55),transparent 25%,transparent 55%,rgba(42,63,51,.75))}
+.t .k{font:700 10px Man;letter-spacing:.2em;text-transform:uppercase;position:relative;z-index:2}
+.t .h{font:800 34px/.9 Brico;font-stretch:80%;letter-spacing:-.03em;position:relative;z-index:2}
+.t .s{font:italic 400 30px/.95 Inst;position:relative;z-index:2}
+.notes{font:500 20px/1.5 Man}
+.notes b{font:800 24px Brico;display:block;margin:18px 0 6px;color:var(--acc)}
+.cmp{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.cmp div{border:1px solid rgba(62,91,73,.35);border-radius:6px;padding:16px;font:500 16px/1.45 Man}
+.cmp .bar{display:flex;height:46px;border-radius:3px;overflow:hidden;margin-bottom:12px}
+.cmp .bar i{flex:1}
+.cmp b{font:800 20px Brico;display:block;margin-bottom:4px}
+.cmp .win{border:2px solid var(--cherry);background:rgba(62,91,73,.08)}
+</style></head><body><div class="grain"></div><div class="wrap">
+<div class="folio"><span>Hue &amp; Hem · Brand System</span><span>No. 04 · Dec 2026</span><span>Instagram + Reels</span></div>
+<h1>Paper,<br><span>Cherry</span> &amp; <em>Sage.</em></h1>
+<p class="lede">Your Emerald + Cherry board, lightened. A warm paper base, cherry and oxblood velvet, and the soft sage-olive from stripe 3 as the only green beside red. Gold stays as thread. It reads like a fashion magazine, not Christmas.</p>
+
+<div class="sec">01 — Palette</div>
+<div class="sw">
+ <div class="c lt" style="background:var(--paper);border:1.5px solid rgba(62,91,73,.45)"><b>Paper</b><i>the base</i><small>#EFE6D6 · 50%<br>warm, never white</small><span class="pct">50</span></div>
+ <div class="c" style="background:var(--sage);color:var(--ivory)"><b>Sage Olive</b><i>the only green</i><small>#3E5B49 · 20% · ink, panels<br>always the partner of red</small></div>
+ <div class="c" style="background:var(--cherry);color:var(--ivory)"><b>Cherry Madder</b><i>the hero red</i><small>#8A1024 · Pinny, Ms. Hem,<br>accents, the one red word</small></div>
+ <div class="c" style="background:var(--oxblood);color:var(--ivory)"><b>Oxblood</b><small>#3A0A0E<br>series: PSYCH</small></div>
+ <div class="c lt" style="background:var(--gold)"><b>Golden Coin</b><small>#F1D27C<br>thread only: on sage<br>or cherry, never on paper</small></div>
+ <div class="c" style="background:var(--marigold);color:var(--ivory)"><b>Marigold</b><small>#C8551C<br>series: MYTH<br>(the spark, max 10%)</small></div>
+ <div class="c lt" style="background:var(--ivory);border:1.5px solid rgba(62,91,73,.3)"><b>Ivory Silk</b><small>#F3EBDC<br>cards, text on<br>sage and cherry</small></div>
+</div>
+
+<div class="sec">02 — Type (unchanged, all free)</div>
+<div class="type">
+ <div><div class="lab">Display: Bricolage Grotesque ExtraBold</div><div class="big">STOP<br>BUYING<br><span style="color:var(--cherry)">BLACK.</span></div></div>
+ <div><div class="lab">Voice accent: Instrument Serif Italic, in cherry</div><div class="ser">darling,<br>no.</div><div class="lab" style="margin-top:24px">Hindi: Mukta ExtraBold</div><div class="hin" style="color:var(--acc)">रंग बोलते हैं।</div></div>
+ <div><div class="lab">Body: Manrope, Ink on Paper</div><div class="body">Cost per wear beats price tag. A ₹4,000 jacket worn 200 times costs ₹20 a wear.</div><div class="lab" style="margin-top:24px">Folio in cherry</div><div style="font:700 18px Man;letter-spacing:.22em;color:var(--acc)">NO. 014 · THE HEM EDIT · MYTH</div></div>
+</div>
+
+<div class="sec">03 — How the grid will look</div>
+<div class="gridwrap">
+ <div class="phone">
+  <div class="ph-h"><div class="av">H&amp;H</div><div><b>hue.hemapp</b><p>Hue &amp; Hem · The Hem Edit<br>Know your colours. Buy less. Wear it longer.<br>Free colour scan ↓ huenhem.com</p></div></div>
+  <div class="g">
+   <div class="t" style="background:var(--marigold)"><span class="k">No. 014 · Myth</span><span class="h" style="color:var(--forest)">₹40,000<br>tee came<br>28th.</span><span class="s" style="color:var(--ivory)">out of 47.</span></div>
+   <div class="t"><img src="pinny.jpg"><span class="k" style="color:var(--gold)">Reel · Pinny</span></div>
+   <div class="t" style="background:var(--ivory);color:var(--ink);border:1px solid #E3DACB"><span class="k">No. 013 · Ms. Hem</span><span class="s" style="color:var(--cherry);font-size:40px">darling,<br>no.</span><span class="h" style="font-size:24px">3 buys I'd<br>return today</span></div>
+   <div class="t" style="background:var(--sage);color:var(--ivory)"><span class="k" style="color:var(--gold)">No. 012 · Style</span><span class="h">1 blazer.<br>4 moods.</span><span class="s" style="color:var(--gold)">swipe →</span></div>
+   <div class="t"><img src="wash.jpg"><span class="k" style="color:var(--gold)">No. 011 · Care</span><span class="h" style="color:var(--ivory)">50<br>washes.</span></div>
+   <div class="t" style="background:var(--oxblood);color:var(--ivory)"><span class="k" style="color:var(--gold)">No. 010 · Psych</span><span class="h">Why 70% off<br>costs you<br><span style="color:var(--gold)">more.</span></span></div>
+   <div class="t" style="background:var(--cherry);color:var(--ivory)"><span class="k" style="color:var(--gold)">No. 009 · Wrapped</span><span class="h">Your 2026<br>wardrobe,<br><span style="color:var(--gold)">wrapped.</span></span></div>
+   <div class="t" style="background:var(--sage);color:var(--ivory)"><span class="k" style="color:var(--gold)">No. 008 · Colour</span><span class="h" style="font-size:28px">Warm or<br>cool?</span><span style="display:flex;gap:6px;position:relative"><i style="width:34px;height:34px;border-radius:50%;background:#C9824F"></i><i style="width:34px;height:34px;border-radius:50%;background:#8E5A86"></i><i style="width:34px;height:34px;border-radius:50%;background:#2F5A47"></i><i style="width:34px;height:34px;border-radius:50%;background:#F1D27C"></i></span></div>
+   <div class="t"><img src="lab.jpg"><span class="k" style="color:var(--gold)">No. 007 · Myth</span><span class="h" style="color:var(--ivory)">Lab-<br>tested.</span></div>
+  </div>
+ </div>
+ <div class="notes">
+  <b>Why this one</b>
+  Paper, cherry and sage carry the whole feed, so the grid is recognisable at a glance and feels like a printed magazine.
+  <b>Sustainability, unsaid</b>
+  Undyed-paper base, velvet, silk and a muted plant green say "natural and crafted" without leaves or the word "eco".
+  <b>Rules</b>
+  50% Paper, 20% Sage, one red moment per post. Gold is thread: only on sage or cherry. Marigold is a spark (max 10%).
+  Every third post is a sage or cherry "statement" tile so the grid has rhythm.
+  <b>The Christmas rule (owner, 17 Dec)</b>
+  Dark red always pairs with Sage Olive #3E5B49, never with deep forest or emerald. No tartan, no snow, no red + dark-green blocks.
+ </div>
+</div>
+
+<div class="sec">04 — Your four boards, scored for Hue &amp; Hem</div>
+<div class="cmp">
+ <div><span class="bar"><i style="background:#344F30"></i><i style="background:#13260F"></i><i style="background:#411102"></i><i style="background:#9F350B"></i><i style="background:#F47230"></i><i style="background:#FDD973"></i></span><b>1 · Palm Leaf · 7/10</b>Indian-luxe and warm. 6 colours is busy, and the brown turns muddy on phones. → We borrowed the gold and the orange.</div>
+ <div><span class="bar"><i style="background:#BD6809"></i><i style="background:#9A3F4A"></i><i style="background:#3D1419"></i><i style="background:#2F4731"></i><i style="background:#121B13"></i></span><b>2 · Tropical · 6/10</b>Lush, but the pink reads as cosmetics, and the darks blur in a small grid.</div>
+ <div><span class="bar"><i style="background:#131936"></i><i style="background:#C2571A"></i><i style="background:#6A0409"></i><i style="background:#301728"></i></span><b>3 · Navy + Orange · 6.5/10</b>Strong contrast, but the pumpkin tones feel seasonal and autumn-only.</div>
+ <div class="win"><span class="bar"><i style="background:#770819"></i><i style="background:#3A080B"></i><i style="background:#395849"></i><i style="background:#122319"></i><i style="background:#090E08"></i></span><b>4 · Emerald + Cherry · 9/10 ★</b>The most premium and coherent. → Our core, lightened: cherry pairs with stripe 3 (sage-olive), on paper.</div>
+ <div><span class="bar"><i style="background:#EFE9DF"></i><i style="background:#1C1A17"></i><i style="background:#8B2232"></i><i style="background:#26385C"></i><i style="background:#D39B2A"></i><i style="background:#3F8F86"></i></span><b>v2 · Natural Dye · 7.5/10</b>Clean and calm, but lighter and quieter than the moody luxury you're drawn to.</div>
+</div>
+</div></body></html>

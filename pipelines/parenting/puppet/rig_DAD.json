@@ -1,0 +1,92 @@
+{
+ "scale": 0.52,
+ "head_scale": 0.6,
+ "parts": {
+  "head": "piece0.png",
+  "torso": "piece1.png",
+  "armB": "piece2.png",
+  "armF": "piece3.png",
+  "legB": "piece4.png",
+  "legF": "piece5.png",
+  "head_side": "piece6.png",
+  "blink": "piece7.png"
+ },
+ "pivot": {
+  "head": [
+   213,
+   540
+  ],
+  "torso": [
+   249,
+   555
+  ],
+  "armB": [
+   76,
+   30
+  ],
+  "armF": [
+   75,
+   30
+  ],
+  "legB": [
+   100,
+   18
+  ],
+  "legF": [
+   110,
+   18
+  ]
+ },
+ "attach": {
+  "head": [
+   249,
+   59
+  ],
+  "armB": [
+   439,
+   119
+  ],
+  "armF": [
+   59,
+   119
+  ],
+  "legB": [
+   309,
+   555
+  ],
+  "legF": [
+   189,
+   555
+  ]
+ },
+ "mouth": [
+  286,
+  404
+ ],
+ "mouth_w": 47,
+ "nose": [
+  296,
+  323
+ ],
+ "skin": [
+  249,
+  146,
+  77
+ ],
+ "eyes": [
+  [
+   213,
+   268,
+   16,
+   31
+  ],
+  [
+   332,
+   260,
+   19,
+   22
+  ]
+ ],
+ "no_nose": true,
+ "smile_bias": 0.3
+}

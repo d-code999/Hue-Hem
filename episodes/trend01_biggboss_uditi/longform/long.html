@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Mukta:wght@800&family=Inter:wght@700;900&family=Special+Elite&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#000}#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0B0B0B}
+.sc{position:absolute;inset:0}#cap{position:absolute;left:0;right:0;top:1440px;text-align:center;font-family:Mukta;font-weight:800;font-size:84px;line-height:1.08;color:#fff;-webkit-text-stroke:13px #000;paint-order:stroke fill;padding:0 70px;z-index:20}
+#cap b{color:#FFE600}#ov{position:absolute;inset:0;z-index:15;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%)}
+#grain{position:absolute;inset:-50px;z-index:16;opacity:.12;mix-blend-mode:overlay}
+#tag{position:absolute;z-index:21;left:60px;top:90px;font-family:Inter;font-weight:900;font-size:34px;color:#F4EFE6;letter-spacing:3px;opacity:.9}#tag span{background:#FF1E1E;color:#fff;padding:4px 12px;margin-right:12px}
+#prog{position:absolute;z-index:22;left:0;top:0;height:10px;background:#FF1E1E}</style>
+<script src="engine.js"></script><script src="shots.js"></script></head><body>
+<div id="stage"><div id="A" class="sc"></div><div id="B" class="sc"></div><div id="ov"></div>
+<svg id="grain" width="1180" height="2020"><filter id="gn"><feTurbulence id="tb" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/></filter><rect width="100%" height="100%" filter="url(#gn)"/></svg>
+<div id="tag"><span>CASE FILE #01</span>BIGG BOSS 20</div><div id="cap"></div><div id="prog"></div></div>
+<script>
+let ENV=[];window.setEnv=a=>{ENV=a};
+function env(t){const i=Math.floor(t*30);return Math.min(1,(ENV[i]||0))}
+function idx(t){for(let i=0;i<SH.length;i++)if(t<SH[i].t1)return i;return SH.length-1}
+function draw(el,sh,t){el.innerHTML=drawShot(sh,t-sh.t0,t,env(t))}
+window.render=function(t){const A=document.getElementById('A'),B=document.getElementById('B');const i=idx(t),sh=SH[i];
+ A.style.cssText='';B.style.cssText='display:none';B.innerHTML='';draw(A,sh,t);
+ const d=t-sh.t0,TD=0.22;
+ if(i>0&&d<TD&&sh.tr!=='cut'){const prev=SH[i-1],p=d/TD,q=1-Math.pow(1-p,3);B.innerHTML=A.innerHTML;draw(A,prev,t);B.style.cssText='display:block;z-index:2';A.style.zIndex=1;
+  if(sh.tr==='diag'){const x=-400+1880*q;B.style.clipPath=`polygon(-900px 0, ${x+500}px 0, ${x-300}px 1920px, -900px 1920px)`;A.style.filter=`blur(${8*p}px)`;A.style.transform=`translate(${180*q}px,${-120*q}px)`}
+  if(sh.tr==='whip'){A.style.transform=`translateX(${-1080*q}px)`;A.style.filter=`blur(${30*Math.sin(p*Math.PI)}px)`;B.style.transform=`translateX(${1080*(1-q)}px)`;B.style.filter=`blur(${30*Math.sin(p*Math.PI)}px)`}
+  if(sh.tr==='zoom'){A.style.transform=`scale(${1+3*q})`;A.style.opacity=1-q;A.style.filter=`blur(${20*q}px)`;B.style.transform=`scale(${1.4-.4*q})`}}
+ if(sh.tr==='cut'&&d<0.05&&i>0){A.style.transform='scale(1.04)'}
+ const cap=document.getElementById('cap');const c=sh.cap||'';cap.innerHTML=c;const pk=Math.min(1,d/0.09);cap.style.transform=`scale(${1.2-.2*pk})`;cap.style.display=c?'block':'none';
+ document.getElementById('tag').style.opacity=(t<OFF)?0:.9;document.getElementById('prog').style.width=(1080*t/TOTAL)+'px';
+ document.getElementById('tb').setAttribute('seed',Math.floor(t*30)%97);document.getElementById('grain').style.transform=`translate(${(t*37%50)-25}px,${(t*53%50)-25}px)`;}
+</script></body></html>

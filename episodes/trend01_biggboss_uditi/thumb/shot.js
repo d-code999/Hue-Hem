@@ -1,0 +1,1 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:1460},deviceScaleFactor:1});await p.goto('file://'+__dirname+'/t.html');await p.waitForTimeout(2500);for(const id of ['A','B'])await (await p.$('#'+id)).screenshot({path:__dirname+`/thumb_${id}.jpg`,quality:90});await b.close()})()

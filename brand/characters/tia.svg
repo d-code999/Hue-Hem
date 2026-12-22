@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" id="tia">
+ <defs>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="4" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.1 0 0 0 -0.45" result="d"/><feComposite in="d" in2="SourceGraphic" operator="in" result="g"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="g"/></feMerge></filter>
+  <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B47A50"/><stop offset="1" stop-color="#9C6440"/></linearGradient>
+  <linearGradient id="neck" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8C5634"/><stop offset=".55" stop-color="#AE744A"/><stop offset="1" stop-color="#94603C"/></linearGradient>
+  <linearGradient id="hood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9B8F2"/><stop offset="1" stop-color="#8E79CF"/></linearGradient>
+  <radialGradient id="hair" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#4A2C1C"/><stop offset="1" stop-color="#1E120B"/></radialGradient>
+  <radialGradient id="blush" r="50%"><stop offset="0" stop-color="#D0566A" stop-opacity=".45"/><stop offset="1" stop-color="#D0566A" stop-opacity="0"/></radialGradient>
+ </defs>
+ <g filter="url(#grain)">
+ <!-- curls: a tall cloud pulled up into a claw clip -->
+ <g id="hair_back" transform="translate(300,436) scale(1.22) translate(-300,-368)" fill="url(#hair)">
+  <circle cx="300" cy="150" r="96"/><circle cx="232" cy="190" r="62"/><circle cx="368" cy="190" r="62"/><circle cx="212" cy="262" r="46"/><circle cx="388" cy="262" r="46"/><circle cx="222" cy="322" r="34"/><circle cx="378" cy="322" r="34"/>
+ </g>
+ <path d="M278,420 C278,470 274,510 266,548 L334,548 C326,510 322,470 322,420 Z" fill="url(#neck)"/>
+ <!-- oversized lilac hoodie: deliberately off-palette until the finale -->
+ <g id="body">
+  <path d="M70,900 C66,760 92,640 150,590 C196,552 240,540 300,540 C360,540 404,552 450,590 C508,640 534,760 530,900 Z" fill="url(#hood)"/>
+  <path d="M206,548 C230,600 370,600 394,548 C370,580 230,580 206,548 Z" fill="#7C67BD"/>
+  <path d="M272,590 C268,640 264,690 270,720 M328,590 C332,640 336,690 330,720" stroke="#F3EBDC" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M150,700 C160,760 160,830 150,900 M450,700 C440,760 440,830 450,900" stroke="#6E5AAE" stroke-width="3" fill="none" opacity=".6"/>
+  <!-- phone glowing pink: Mr. Markdown is in there -->
+  <g id="phone" transform="translate(392,690) rotate(-14)">
+   <rect x="-36" y="-66" width="72" height="132" rx="12" fill="#1C1A17"/>
+   <rect x="-30" y="-58" width="60" height="116" rx="7" fill="#FF2E93"/>
+   <text x="0" y="-22" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="22" fill="#E6FF3B">70%</text>
+   <text x="0" y="-4" text-anchor="middle" font-family="Manrope, sans-serif" font-weight="800" font-size="11" fill="#E6FF3B">OFF</text>
+   <rect x="-20" y="14" width="40" height="14" rx="7" fill="#E6FF3B"/>
+   <path d="M-46,10 C-58,34 -52,62 -26,70 L14,72 C24,60 22,38 8,28 Z" fill="url(#skin)" stroke="#7A4A2C" stroke-width="1.5"/>
+   <path d="M-40,8 l4,-8 M-28,4 l2,-9" stroke="#8E79CF" stroke-width="4" stroke-linecap="round"/>
+  </g>
+ </g>
+ <!-- head: tall egg, young, wide-eyed, eyes cut down to the phone -->
+ <g id="head" transform="translate(300,436) scale(1.22) translate(-300,-368)">
+  <path d="M300,166 C352,166 374,210 372,264 C370,316 334,362 300,368 C266,362 230,316 228,264 C226,210 248,166 300,166 Z" fill="url(#skin)"/>
+  <path d="M230,260 C218,256 216,282 228,290" fill="#9C6440"/><path d="M370,260 C382,256 384,282 372,290" fill="#9C6440"/>
+  <circle cx="226" cy="300" r="7" fill="none" stroke="#F1D27C" stroke-width="2.5"/><circle cx="374" cy="300" r="7" fill="none" stroke="#F1D27C" stroke-width="2.5"/>
+  <ellipse cx="252" cy="304" rx="22" ry="11" fill="url(#blush)"/><ellipse cx="348" cy="304" rx="22" ry="11" fill="url(#blush)"/>
+  <g id="eye_L">
+   <path d="M236,262 C246,242 278,242 288,262 C278,280 246,282 236,262 Z" fill="#FBF5EA"/>
+   <circle cx="272" cy="268" r="13" fill="#3E2414"/><circle cx="272" cy="268" r="6" fill="#100804"/><circle cx="276" cy="264" r="3" fill="#fff"/>
+   <path d="M234,258 C246,240 278,240 290,256" stroke="#1A0F0A" stroke-width="5" fill="none" stroke-linecap="round"/>
+   <path d="M238,252 l-6,-6 M246,246 l-3,-7" stroke="#1A0F0A" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g id="eye_R">
+   <path d="M312,262 C322,242 354,242 364,262 C354,280 322,282 312,262 Z" fill="#FBF5EA"/>
+   <circle cx="348" cy="268" r="13" fill="#3E2414"/><circle cx="348" cy="268" r="6" fill="#100804"/><circle cx="352" cy="264" r="3" fill="#fff"/>
+   <path d="M310,256 C322,240 354,240 366,258" stroke="#1A0F0A" stroke-width="5" fill="none" stroke-linecap="round"/>
+   <path d="M362,252 l6,-6 M354,246 l3,-7" stroke="#1A0F0A" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <path id="brow_L" d="M238,228 C252,216 274,216 288,224" stroke="#2A1810" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path id="brow_R" d="M312,222 C326,212 348,214 362,226" stroke="#2A1810" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M298,272 C298,292 294,302 290,308 C296,314 306,314 312,308" stroke="#7A4A2C" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <!-- mouth: an excited little "ooh" at the sale -->
+  <g id="mouth"><ellipse cx="302" cy="334" rx="11" ry="13" fill="#5A1420"/><ellipse cx="302" cy="340" rx="7" ry="5" fill="#D0566A"/><path d="M289,330 C294,320 310,320 315,330" stroke="#8C3A44" stroke-width="3" fill="none"/></g>
+ </g>
+ <!-- front curls + tortoiseshell claw clip -->
+ <g id="hair_front" transform="translate(300,436) scale(1.22) translate(-300,-368)" fill="url(#hair)">
+  <circle cx="246" cy="184" r="34"/><circle cx="292" cy="168" r="30"/><circle cx="340" cy="180" r="34"/><circle cx="228" cy="220" r="22"/><circle cx="374" cy="216" r="24"/>
+  <path d="M262,196 C270,214 262,232 250,238" stroke="#1E120B" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <circle cx="240" cy="180" r="9" fill="#6E4630" opacity=".55"/><circle cx="336" cy="172" r="8" fill="#6E4630" opacity=".55"/><circle cx="300" cy="96" r="12" fill="#6E4630" opacity=".5"/>
+  <g id="claw" transform="translate(300,66)"><path d="M-50,10 C-42,-24 42,-24 50,10 L38,16 C32,-6 -32,-6 -38,16 Z" fill="#8A5A2B"/><path d="M-32,8 l-4,20 M-12,4 l-2,22 M12,4 l2,22 M32,8 l4,20" stroke="#6A4320" stroke-width="8" stroke-linecap="round"/><circle cx="-20" cy="-6" r="5" fill="#C49A5E"/><circle cx="16" cy="-8" r="4" fill="#C49A5E"/></g>
+ </g>
+ </g>
+</svg>

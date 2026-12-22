@@ -1,0 +1,865 @@
+{
+ "episode": 1,
+ "slug": "ep01",
+ "title": "ना",
+ "lang": "hi",
+ "channel": "बेटे की परवरिश",
+ "speakers": {
+  "N": {
+   "name": "NARRATOR (सूत्रधार)",
+   "voice": "N",
+   "about": "calm, slow, serious"
+  },
+  "D": {
+   "name": "PAPA (पापा)",
+   "voice": "D",
+   "about": "warm, loud in front of family, soft alone"
+  },
+  "M": {
+   "name": "MOM (मम्मी)",
+   "voice": "M",
+   "about": "calm, never shouts, firm"
+  },
+  "B": {
+   "name": "BUA (बुआ)",
+   "voice": "B",
+   "about": "loud, affectionate, a little bossy"
+  },
+  "AA": {
+   "name": "AARAV, 21",
+   "voice": "AA",
+   "about": "charming, confident, a little pushy"
+  },
+  "ME": {
+   "name": "MEERA, 21",
+   "voice": "ME",
+   "about": "polite, tired, uncomfortable, then relieved"
+  },
+  "A": {
+   "name": "LITTLE AARAV",
+   "voice": "A",
+   "about": "playful, innocent"
+  },
+  "P": {
+   "name": "PIHU",
+   "voice": "P",
+   "about": "giggly, then upset, then cheeky"
+  }
+ },
+ "scenes": {
+  "party": {
+   "mood": "party"
+  },
+  "freeze": {
+   "mood": "tension"
+  },
+  "title": {
+   "mood": "title"
+  },
+  "tickle": {
+   "mood": "playful"
+  },
+  "adults": {
+   "mood": "playful"
+  },
+  "lesson": {
+   "mood": "dark"
+  },
+  "mom": {
+   "mood": "tender"
+  },
+  "hug": {
+   "mood": "comic"
+  },
+  "hug2": {
+   "mood": "warm"
+  },
+  "ball": {
+   "mood": "light"
+  },
+  "sunset": {
+   "mood": "emotional"
+  },
+  "party2": {
+   "mood": "tension"
+  },
+  "echo": {
+   "mood": "tension"
+  },
+  "after": {
+   "mood": "resolve"
+  },
+  "task": {
+   "mood": "resolve"
+  },
+  "end": {
+   "mood": "end"
+  }
+ },
+ "lines": [
+  {
+   "id": "o1",
+   "scene": "party",
+   "sp": "N",
+   "dir": "low, intimate documentary narrator",
+   "text": "ये आरव है। इक्कीस साल। कॉलेज का आख़िरी दिन।",
+   "pause": 0.5
+  },
+  {
+   "id": "o2",
+   "scene": "party",
+   "sp": "N",
+   "dir": "low, intimate, slight unease",
+   "text": "फ़ेयरवेल पार्टी। रात के ग्यारह बजे हैं। और आरव को लग रहा है... आज की रात उसकी है।",
+   "pause": 0.6
+  },
+  {
+   "id": "o3",
+   "scene": "party",
+   "sp": "AA",
+   "dir": "charming, playful, a little too confident",
+   "text": "अरे मीरा! कहाँ जा रही हो? अभी तो पार्टी शुरू हुई है यार।",
+   "pause": 0.3
+  },
+  {
+   "id": "o4",
+   "scene": "party",
+   "sp": "ME",
+   "dir": "polite, tired, slightly uneasy",
+   "text": "आरव, बहुत लेट हो गया है। मुझे घर जाना है।",
+   "pause": 0.3
+  },
+  {
+   "id": "o5",
+   "scene": "party",
+   "sp": "AA",
+   "dir": "leaning in, coaxing, persistent",
+   "text": "बस दस मिनट... प्लीज़? एक गाना। बस एक।",
+   "pause": 0.4
+  },
+  {
+   "id": "o6",
+   "scene": "party",
+   "sp": "ME",
+   "dir": "quiet but firm, uncomfortable",
+   "text": "नहीं, आरव। ना।",
+   "pause": 1.2
+  },
+  {
+   "id": "o7",
+   "scene": "freeze",
+   "sp": "N",
+   "dir": "slow, heavy, sudden stop",
+   "text": "रुकिए।",
+   "pause": 0.8
+  },
+  {
+   "id": "o8",
+   "scene": "freeze",
+   "sp": "N",
+   "dir": "slow, grave, suspenseful",
+   "text": "अगले पाँच सेकंड में आरव जो करेगा... वो सिर्फ़ मीरा की रात नहीं... दोनों की ज़िंदगी तय करेगा।",
+   "pause": 0.6
+  },
+  {
+   "id": "o9",
+   "scene": "freeze",
+   "sp": "N",
+   "dir": "slow, grave, revealing",
+   "text": "लेकिन सच ये है... कि ये फ़ैसला आज रात नहीं हो रहा। ये फ़ैसला सोलह साल पहले हो चुका था।",
+   "pause": 1.2
+  },
+  {
+   "id": "t1",
+   "scene": "title",
+   "sp": "N",
+   "dir": "almost a whisper",
+   "text": "ना।",
+   "pause": 1.6
+  },
+  {
+   "id": "a1",
+   "scene": "tickle",
+   "sp": "N",
+   "dir": "soft, nostalgic",
+   "text": "सोलह साल पहले। एक इतवार की दोपहर। आरव पाँच साल का था।",
+   "pause": 0.4
+  },
+  {
+   "id": "a2",
+   "scene": "tickle",
+   "sp": "A",
+   "dir": "giggling, mischievous little boy",
+   "text": "गुदगुदी आ रही है? गुदगुदी!",
+   "pause": 0.2
+  },
+  {
+   "id": "a3",
+   "scene": "tickle",
+   "sp": "P",
+   "dir": "laughing, breathless little girl",
+   "text": "भैया... बस! बस करो!",
+   "pause": 0.2
+  },
+  {
+   "id": "a4",
+   "scene": "tickle",
+   "sp": "A",
+   "dir": "laughing, excited",
+   "text": "और करूँगा! और!",
+   "pause": 0.2
+  },
+  {
+   "id": "a5",
+   "scene": "tickle",
+   "sp": "P",
+   "dir": "laughter turning into crying, distressed",
+   "text": "भैया, बस! मुझे नहीं खेलना! मम्मी!",
+   "pause": 0.5
+  },
+  {
+   "id": "a6",
+   "scene": "tickle",
+   "sp": "N",
+   "dir": "quiet, observant",
+   "text": "पिहू हँस रही थी। लेकिन वो बस भी कह रही थी। और ये फ़र्क़... कोई नहीं सुन रहा था।",
+   "pause": 0.3
+  },
+  {
+   "id": "a7",
+   "scene": "adults",
+   "sp": "B",
+   "dir": "dismissive, amused aunt",
+   "text": "अरे छोड़ो ना, बच्चे हैं, खेल रहे हैं।",
+   "pause": 0.2
+  },
+  {
+   "id": "a8",
+   "scene": "adults",
+   "sp": "D",
+   "dir": "proud, laughing loudly",
+   "text": "देखो देखो, शेर है मेरा बेटा!",
+   "pause": 0.8
+  },
+  {
+   "id": "a9",
+   "scene": "lesson",
+   "sp": "N",
+   "dir": "heavy, slow",
+   "text": "सब हँस रहे थे। और उस दोपहर आरव एक सबक़ सीख रहा था... जो किसी ने उसे सिखाने का सोचा भी नहीं था।",
+   "pause": 0.4
+  },
+  {
+   "id": "a10",
+   "scene": "lesson",
+   "sp": "N",
+   "dir": "heavy, bitter, slow",
+   "text": "कि किसी की ना... मज़ाक़ होती है।",
+   "pause": 1.1
+  },
+  {
+   "id": "m1",
+   "scene": "mom",
+   "sp": "M",
+   "dir": "sharp, firm, not angry",
+   "text": "आरव। रुको।",
+   "pause": 1.0
+  },
+  {
+   "id": "m2",
+   "scene": "mom",
+   "sp": "A",
+   "dir": "confused, defensive, small voice",
+   "text": "पर मम्मी... वो तो हँस रही थी।",
+   "pause": 0.6
+  },
+  {
+   "id": "m3",
+   "scene": "mom",
+   "sp": "M",
+   "dir": "gentle, calm, kneeling at eye level",
+   "text": "बेटा, मेरी तरफ़ देखो। हँसते-हँसते भी अगर कोई बस बोले... तो तुम्हें रुकना है। उसी वक़्त।",
+   "pause": 0.5
+  },
+  {
+   "id": "m4",
+   "scene": "mom",
+   "sp": "M",
+   "dir": "soft but serious",
+   "text": "हर बार। समझे?",
+   "pause": 0.6
+  },
+  {
+   "id": "m5",
+   "scene": "mom",
+   "sp": "A",
+   "dir": "quiet, ashamed",
+   "text": "सॉरी पिहू।",
+   "pause": 0.3
+  },
+  {
+   "id": "m6",
+   "scene": "mom",
+   "sp": "P",
+   "dir": "sniffling, then okay",
+   "text": "ठीक है भैया।",
+   "pause": 0.6
+  },
+  {
+   "id": "m7",
+   "scene": "mom",
+   "sp": "N",
+   "dir": "warm, thoughtful",
+   "text": "उस दिन मम्मी ने सिर्फ़ एक खेल नहीं रोका था। उन्होंने एक आदत की नींव रखी थी।",
+   "pause": 0.4
+  },
+  {
+   "id": "m8",
+   "scene": "mom",
+   "sp": "N",
+   "dir": "hint of suspense",
+   "text": "वो पार्टी याद है? हम वहीं लौटेंगे। लेकिन पहले... दो और सबक़।",
+   "pause": 0.8
+  },
+  {
+   "id": "b1",
+   "scene": "hug",
+   "sp": "B",
+   "dir": "loud, affectionate, overbearing aunt",
+   "text": "आ जा आरव! आ, बुआ के गले लग जा!",
+   "pause": 0.3
+  },
+  {
+   "id": "b2",
+   "scene": "hug",
+   "sp": "A",
+   "dir": "shy, uncomfortable, stepping back",
+   "text": "नहीं...",
+   "pause": 0.4
+  },
+  {
+   "id": "b3",
+   "scene": "hug",
+   "sp": "D",
+   "dir": "embarrassed, pushing",
+   "text": "अरे आरव! जाओ ना बेटा, बुआ हैं तुम्हारी।",
+   "pause": 0.3
+  },
+  {
+   "id": "b4",
+   "scene": "hug",
+   "sp": "M",
+   "dir": "polite but firm, smiling",
+   "text": "रहने दीजिए दीदी, उसका मन नहीं है। आरव, बुआ को नमस्ते करो।",
+   "pause": 0.3
+  },
+  {
+   "id": "b5",
+   "scene": "hug",
+   "sp": "A",
+   "dir": "relieved, sweet",
+   "text": "नमस्ते बुआ!",
+   "pause": 0.4
+  },
+  {
+   "id": "b6",
+   "scene": "hug",
+   "sp": "B",
+   "dir": "offended, muttering",
+   "text": "हुँह... आजकल के बच्चे।",
+   "pause": 0.7
+  },
+  {
+   "id": "b7",
+   "scene": "hug2",
+   "sp": "N",
+   "dir": "warm, meaningful",
+   "text": "बुआ थोड़ी नाराज़ हुईं। पर आरव ने उस दिन कुछ बहुत बड़ा सीखा। मेरा शरीर... मेरा है। और इसीलिए... किसी और का शरीर, उसका है।",
+   "pause": 0.9
+  },
+  {
+   "id": "c1",
+   "scene": "ball",
+   "sp": "A",
+   "dir": "excited, grabbing",
+   "text": "ये बॉल मेरी!",
+   "pause": 0.3
+  },
+  {
+   "id": "c2",
+   "scene": "ball",
+   "sp": "D",
+   "dir": "calm, raising an eyebrow",
+   "text": "आरव... पूछा था?",
+   "pause": 0.6
+  },
+  {
+   "id": "c3",
+   "scene": "ball",
+   "sp": "A",
+   "dir": "sighs, then asks properly",
+   "text": "पिहू... क्या मैं ये बॉल ले सकता हूँ?",
+   "pause": 0.4
+  },
+  {
+   "id": "c4",
+   "scene": "ball",
+   "sp": "P",
+   "dir": "cheeky, firm",
+   "text": "ना।",
+   "pause": 1.0
+  },
+  {
+   "id": "c5",
+   "scene": "ball",
+   "sp": "A",
+   "dir": "disappointed but accepting",
+   "text": "ठीक है।",
+   "pause": 0.8
+  },
+  {
+   "id": "c6",
+   "scene": "ball",
+   "sp": "N",
+   "dir": "gentle",
+   "text": "छोटी सी बात। पर यहीं से बनती है वो आदत... ना सुनकर, रुक जाने की।",
+   "pause": 0.8
+  },
+  {
+   "id": "d1",
+   "scene": "sunset",
+   "sp": "N",
+   "dir": "soft",
+   "text": "उस शाम, पापा आरव के पास छत पर बैठे।",
+   "pause": 0.6
+  },
+  {
+   "id": "d2",
+   "scene": "sunset",
+   "sp": "D",
+   "dir": "quiet, reflective",
+   "text": "पता है आरव... दोपहर में जब पिहू रो रही थी... मैं भी हँसा था।",
+   "pause": 0.7
+  },
+  {
+   "id": "d3",
+   "scene": "sunset",
+   "sp": "D",
+   "dir": "heavy voice, slightly ashamed",
+   "text": "मुझे बचपन में किसी ने नहीं सिखाया... कि रुक जाना भी मर्दानगी होती है।",
+   "pause": 0.7
+  },
+  {
+   "id": "d4",
+   "scene": "sunset",
+   "sp": "D",
+   "dir": "warm, emotional, soft smile",
+   "text": "पर तुम्हें... मैं सिखाऊँगा।",
+   "pause": 1.1
+  },
+  {
+   "id": "e1",
+   "scene": "party2",
+   "sp": "N",
+   "dir": "building tension",
+   "text": "और अब... वापस उसी रात।",
+   "pause": 0.6
+  },
+  {
+   "id": "e2",
+   "scene": "party2",
+   "sp": "ME",
+   "dir": "scared but firm",
+   "text": "आरव... ना।",
+   "pause": 0.5
+  },
+  {
+   "id": "e3",
+   "scene": "echo",
+   "sp": "M",
+   "dir": "distant memory, soft and firm",
+   "text": "आरव। रुको।",
+   "pause": 0.8,
+   "fx": "echo"
+  },
+  {
+   "id": "e4",
+   "scene": "party2",
+   "sp": "AA",
+   "dir": "after a pause, stepping back, sincere",
+   "text": "ठीक है। सॉरी, मीरा। मुझे ज़िद नहीं करनी चाहिए थी।",
+   "pause": 0.4
+  },
+  {
+   "id": "e5",
+   "scene": "party2",
+   "sp": "AA",
+   "dir": "gentle, caring",
+   "text": "रुको, मैं तुम्हारे लिए कैब बुक कर देता हूँ। घर पहुँचकर मैसेज कर देना।",
+   "pause": 0.4
+  },
+  {
+   "id": "e6",
+   "scene": "party2",
+   "sp": "ME",
+   "dir": "relieved, grateful, soft",
+   "text": "थैंक यू, आरव।",
+   "pause": 1.0
+  },
+  {
+   "id": "f1",
+   "scene": "after",
+   "sp": "N",
+   "dir": "quiet, understated",
+   "text": "बस। इतना ही। कोई हीरो वाला सीन नहीं। कोई भाषण नहीं।",
+   "pause": 0.4
+  },
+  {
+   "id": "f2",
+   "scene": "after",
+   "sp": "N",
+   "dir": "quiet, weighty",
+   "text": "एक लड़के ने ना सुना... और रुक गया।",
+   "pause": 0.6
+  },
+  {
+   "id": "f3",
+   "scene": "after",
+   "sp": "N",
+   "dir": "quiet, weighty",
+   "text": "क्योंकि ये बात उसके अंदर सोलह साल पहले... उसके अपने घर में बो दी गई थी।",
+   "pause": 1.0
+  },
+  {
+   "id": "g1",
+   "scene": "task",
+   "sp": "N",
+   "dir": "direct, intimate, serious",
+   "text": "हर लड़का किसी का बेटा होता है। हर ख़बर वाला लड़का भी।",
+   "pause": 0.6
+  },
+  {
+   "id": "g2",
+   "scene": "task",
+   "sp": "N",
+   "dir": "direct, intimate, serious",
+   "text": "आपका बेटा कैसा आदमी बनेगा... ये किसी कॉलेज में नहीं, आज, आपके घर में तय हो रहा है।",
+   "pause": 0.6
+  },
+  {
+   "id": "g3",
+   "scene": "task",
+   "sp": "N",
+   "dir": "direct, warm, firm",
+   "text": "आज रात से शुरू कीजिए। खेल में बस का मतलब... बस।",
+   "pause": 0.9
+  },
+  {
+   "id": "g4",
+   "scene": "end",
+   "sp": "N",
+   "dir": "warm, clear",
+   "text": "ये वीडियो हर उस माँ-बाप तक पहुँचाइए जिनका एक बेटा है। और बेटे की परवरिश को सब्सक्राइब कीजिए।",
+   "pause": 2.5
+  }
+ ],
+ "labels": [
+  {
+   "at": "o1",
+   "text": "आरव  ·  21 साल"
+  },
+  {
+   "at": "a1",
+   "text": "16 साल पहले"
+  },
+  {
+   "at": "d1",
+   "text": "उसी शाम"
+  },
+  {
+   "at": "e1",
+   "text": "वापस उसी रात"
+  }
+ ],
+ "title_card": {
+  "at": "t1",
+  "text": "बेटे की परवरिश  ·  एपिसोड 1"
+ },
+ "big": [
+  {
+   "at": "g1",
+   "text": "हर लड़का\\Nकिसी का बेटा होता है।"
+  },
+  {
+   "at": "g3",
+   "text": "खेल में \"बस\" का मतलब...\\N{\\1c&H3C8CF0&}बस।"
+  }
+ ],
+ "end_card_at": "g4",
+ "shots": [
+  {
+   "id": "S01",
+   "at": "o1",
+   "move": "push",
+   "prompt": "Wide shot. College rooftop farewell party at night, warm string lights, students dancing blurred in background, city lights behind. ARAV stands near the railing laughing with friends. Blue night, warm and pink party lights."
+  },
+  {
+   "id": "S02",
+   "at": "o2",
+   "move": "drift",
+   "prompt": "Medium shot. ARAV smiling confidently, holding a cold drink, string-light bokeh behind him, pink light on one side of his face."
+  },
+  {
+   "id": "S03",
+   "at": "o3",
+   "move": "pan",
+   "prompt": "Medium shot. MEERA picking up her bag, tired polite smile, looking at her glowing phone. Party lights blurred behind."
+  },
+  {
+   "id": "S04",
+   "at": "o5",
+   "move": "push",
+   "prompt": "Over-the-shoulder from behind MEERA. ARAV steps closer, smiling, one hand raised as if saying \"just ten more minutes\"."
+  },
+  {
+   "id": "S05",
+   "at": "o6",
+   "move": "slowpush",
+   "prompt": "Close-up. MEERA uncomfortable, eyebrows tense, holding her bag strap tightly, saying \"no\". Cool blue light on her face."
+  },
+  {
+   "id": "S06",
+   "at": "o7",
+   "move": "still",
+   "prompt": "Extreme close-up of ARAV's eyes and face, his smile fading, unsure. Party blurred behind."
+  },
+  {
+   "id": "S07",
+   "at": "o8",
+   "move": "pullback",
+   "prompt": "Wide shot, frozen moment. ARAV and MEERA facing each other in the middle of the party, everyone around them blurred, cold blue colour."
+  },
+  {
+   "id": "BLACK",
+   "at": "t1",
+   "move": "title",
+   "prompt": ""
+  },
+  {
+   "id": "S08",
+   "at": "a1",
+   "move": "drift",
+   "prompt": "Wide shot. Cosy Indian middle-class living room on a Sunday afternoon, golden sunlight through curtains, dust in the air. DAD, MOM and BUA on the sofa with cups of tea."
+  },
+  {
+   "id": "S09",
+   "at": "a2",
+   "move": "handheld",
+   "prompt": "Medium shot. LITTLE ARAV playfully tickling PIHU on the carpet, both laughing. Innocent happy family moment, warm sunlight."
+  },
+  {
+   "id": "S10",
+   "at": "a3",
+   "move": "push",
+   "prompt": "Close-up. PIHU laughing but eyes squeezed shut, small hands pushing her brother away."
+  },
+  {
+   "id": "S11",
+   "at": "a5",
+   "move": "push",
+   "prompt": "Close-up. PIHU upset now, teary eyes, calling for her mummy."
+  },
+  {
+   "id": "S12",
+   "at": "a7",
+   "move": "drift",
+   "prompt": "Medium shot. BUA on the sofa laughing and waving her hand dismissively, tea cup in other hand."
+  },
+  {
+   "id": "S13",
+   "at": "a8",
+   "move": "push",
+   "prompt": "Medium shot. DAD laughing proudly on the sofa, pointing at LITTLE ARAV."
+  },
+  {
+   "id": "S14",
+   "at": "a9",
+   "move": "slowpush",
+   "prompt": "Low angle from the floor. LITTLE ARAV looking up at the laughing adults, feeling proud; adults tall and slightly blurred above him."
+  },
+  {
+   "id": "S15",
+   "at": "m1",
+   "move": "push",
+   "prompt": "Medium shot. MOM standing up from the sofa, calm and serious, one hand raised gently: \"stop\"."
+  },
+  {
+   "id": "S16",
+   "at": "m2",
+   "move": "still",
+   "prompt": "Close-up. LITTLE ARAV frozen mid-giggle, confused."
+  },
+  {
+   "id": "S17",
+   "at": "m3",
+   "move": "slowpush",
+   "prompt": "Medium shot at child's eye level. MOM kneeling in front of LITTLE ARAV, holding his hands, gentle but serious. Soft window light on both."
+  },
+  {
+   "id": "S18",
+   "at": "m4",
+   "move": "push",
+   "prompt": "Close-up. LITTLE ARAV looking down, guilty, lower lip pushed out."
+  },
+  {
+   "id": "S20",
+   "at": "m5",
+   "move": "drift",
+   "prompt": "Medium shot. LITTLE ARAV saying sorry to PIHU; PIHU wiping a tear, small smile coming back."
+  },
+  {
+   "id": "S19",
+   "at": "m7",
+   "move": "drift",
+   "prompt": "Over-the-shoulder from behind MOM. LITTLE ARAV listening carefully to her."
+  },
+  {
+   "id": "S21",
+   "at": "b1",
+   "move": "push",
+   "prompt": "Medium shot. BUA standing in the doorway with arms wide open, big smile, calling LITTLE ARAV for a hug."
+  },
+  {
+   "id": "S22",
+   "at": "b2",
+   "move": "still",
+   "prompt": "Medium shot. LITTLE ARAV stepping back shyly, half hiding behind MOM's saree."
+  },
+  {
+   "id": "S23",
+   "at": "b3",
+   "move": "drift",
+   "prompt": "Medium shot. DAD a little embarrassed, gesturing to LITTLE ARAV \"go on\"."
+  },
+  {
+   "id": "S24",
+   "at": "b4",
+   "move": "drift",
+   "prompt": "Medium shot. MOM smiling politely but firmly, her hand on LITTLE ARAV's shoulder."
+  },
+  {
+   "id": "S25",
+   "at": "b5",
+   "move": "push",
+   "prompt": "Medium shot. LITTLE ARAV doing namaste to BUA with folded hands, sweet smile."
+  },
+  {
+   "id": "S26",
+   "at": "b6",
+   "move": "push",
+   "prompt": "Close-up. BUA slightly offended, one eyebrow raised, lips pressed."
+  },
+  {
+   "id": "S41",
+   "at": "b7",
+   "move": "drift",
+   "prompt": "Wide shot. The same living room at golden hour, empty and quiet, a few toys on the carpet."
+  },
+  {
+   "id": "S27",
+   "at": "c1",
+   "move": "handheld",
+   "prompt": "Medium shot. Small home garden, late afternoon. LITTLE ARAV grabbing a red ball near PIHU."
+  },
+  {
+   "id": "S28",
+   "at": "c2",
+   "move": "push",
+   "prompt": "Medium shot. DAD sitting on a garden chair, eyebrow raised, kind smile."
+  },
+  {
+   "id": "S29",
+   "at": "c3",
+   "move": "drift",
+   "prompt": "Two-shot. LITTLE ARAV politely asking PIHU, hands behind his back."
+  },
+  {
+   "id": "S30",
+   "at": "c4",
+   "move": "push",
+   "prompt": "Close-up. PIHU cheeky, hugging the red ball, shaking her head \"no\"."
+  },
+  {
+   "id": "S31",
+   "at": "c5",
+   "move": "slowpush",
+   "prompt": "Close-up. LITTLE ARAV a bit disappointed but nodding \"okay\"."
+  },
+  {
+   "id": "S32",
+   "at": "d1",
+   "move": "slowpull",
+   "prompt": "Wide shot from behind. DAD and LITTLE ARAV sitting on the home rooftop edge, huge orange-pink sunset, birds in the sky, silhouettes."
+  },
+  {
+   "id": "S33",
+   "at": "d2",
+   "move": "slowpush",
+   "prompt": "Close-up. DAD looking at the horizon, eyes slightly wet, thoughtful. Sunset rim light on his face."
+  },
+  {
+   "id": "S34",
+   "at": "d3",
+   "move": "slowpush",
+   "prompt": "Close-up. LITTLE ARAV looking up at DAD, listening. Warm sunset light."
+  },
+  {
+   "id": "S35",
+   "at": "d4",
+   "move": "drift",
+   "prompt": "Medium shot. DAD smiling softly, hand on LITTLE ARAV's head. Sunset behind."
+  },
+  {
+   "id": "S36",
+   "at": "e1",
+   "move": "push",
+   "prompt": "Close-up. MEERA at the night party, scared but firm, saying \"no\". Cool blue light."
+  },
+  {
+   "id": "S37",
+   "at": "e3",
+   "move": "slowpush",
+   "prompt": "Close-up. ARAV pausing, his eyes softening as he remembers something. A faint warm glow on his face."
+  },
+  {
+   "id": "S38",
+   "at": "e4",
+   "move": "drift",
+   "prompt": "Medium shot. ARAV stepping back with both hands raised gently, apologetic face. MEERA relaxing."
+  },
+  {
+   "id": "S39",
+   "at": "e5",
+   "move": "drift",
+   "prompt": "Medium shot. ARAV showing his glowing phone to MEERA (booking a cab), MEERA relieved."
+  },
+  {
+   "id": "S40",
+   "at": "e6",
+   "move": "pullback",
+   "prompt": "Wide shot. MEERA walking toward the rooftop stairs, turning back with a small grateful smile. ARAV stays near the railing."
+  },
+  {
+   "id": "S42",
+   "at": "f1",
+   "move": "drift",
+   "prompt": "Medium shot. MOM and DAD on the sofa, LITTLE ARAV and PIHU playing calmly and happily on the carpet in front of them. Warm and peaceful."
+  },
+  {
+   "id": "S43",
+   "at": "f3",
+   "move": "slowpush",
+   "prompt": "Close-up. ARAV (21) at night on the rooftop, looking at the city lights, calm and thoughtful."
+  }
+ ]
+}

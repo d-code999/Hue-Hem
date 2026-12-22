@@ -1,0 +1,8 @@
+node_modules/
+fr/
+*.mp4
+*.wav
+seg/
+*.log
+pipelines/hemhouse/*/build/
+__pycache__/

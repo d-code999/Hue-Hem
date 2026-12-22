@@ -1,0 +1,72 @@
+BETE KI PARVARISH · EP 1 · MOTION PROMPTS (image -> video)
+
+HOW TO USE
+- Open a free image-to-video app (see the options in chat). Upload ONE shot image (S01, S02 ...)
+  and paste its motion prompt below. Choose 5 seconds (10 seconds where it says 10s).
+- Download the clip, name it the same as the shot (S01.mp4 ...), and send the clips to me in batches.
+- Start with the 12 STAR shots (*) - they matter most. Any shot without a clip stays as the
+  moving still you've already seen, so the film works with any number of clips.
+- If a face changes during the clip, generate again (faces must match the sheet).
+
+ADD THIS LINE TO EVERY PROMPT:
+"Keep the character's face and clothes exactly the same. Natural, realistic human movement.
+Cinematic, smooth, no camera shake, no text."
+
+PART 1 - FAREWELL PARTY
+*S01 (10s) Arav laughs with his friends, sips his drink, friends talking and gesturing, string lights twinkle, people dancing in the background, slow camera push in.
+*S02 Arav talks with a confident smile, slightly tilts his head, raises his cup a little, lights twinkle behind him.
+*S03 Meera puts her bag strap on her shoulder, looks at her phone, sighs, then looks up with a tired polite smile.
+*S04 Arav leans in toward Meera, smiling, raises his hand as he talks, persuading her.
+*S05 Meera grips her bag strap, shakes her head slowly, says "no" with an uncomfortable, firm face.
+S06 Arav's smile slowly fades, he blinks, unsure, eyes moving.
+*S07 (10s) Arav and Meera stand facing each other, completely still, as everyone around them slows down and freezes; the camera slowly pulls back.
+
+PART 2 - SUNDAY AFTERNOON
+S08 Mom, Dad and Bua sip tea and chat on the sofa, laughing softly, sunlight and dust floating in the air.
+*S09 Little Arav tickles Pihu on the carpet, both giggle and wriggle, innocent play.
+S10 Pihu laughs with eyes shut, pushing her brother's hands away with both hands.
+*S11 Pihu's laugh turns into crying, tears roll down, she stretches her hand out calling for her mother.
+S12 Bua laughs and waves her hand dismissively, holding her tea cup.
+S13 Dad laughs proudly and points at Little Arav, nodding.
+S14 Little Arav looks up at the adults and smiles proudly, the adults laugh above him.
+
+PART 3 - MOM STEPS IN
+*S15 Mom puts down her cup, stands up and raises her hand calmly, saying "stop".
+S16 Little Arav freezes mid-giggle, his smile fades, confused.
+*S17 (10s) Mom kneels in front of Little Arav, holds his hands and talks to him gently and seriously; he listens.
+S18 Little Arav looks down, guilty, pushes his lip out, nods slowly.
+S19 Mom talks softly; Little Arav listens and nods.
+S20 Little Arav says sorry to Pihu with folded hands; Pihu wipes her tears and smiles a little.
+
+PART 4 - BUA'S HUG
+S21 Bua opens her arms wide and calls out happily for a hug.
+S22 Little Arav steps back shyly and hides behind his mother's saree.
+S23 Dad gestures with his hand, a little embarrassed, saying "go on".
+S24 Mom smiles politely and puts her hand on Little Arav's shoulder protectively.
+S25 Little Arav folds his hands and says namaste with a sweet smile.
+S26 Bua raises an eyebrow, purses her lips and looks away, mildly offended.
+
+PART 5 - THE BALL
+S27 Little Arav reaches down and grabs the red ball near Pihu.
+S28 Dad raises his eyebrow and talks calmly with a kind smile.
+S29 Little Arav puts his hands behind his back and asks Pihu politely.
+S30 Pihu hugs the ball and shakes her head "no" cheekily.
+S31 Little Arav looks a bit sad, then nods "okay" and smiles slightly.
+
+PART 6 - ROOFTOP SUNSET
+*S32 Dad and Little Arav sit on the rooftop watching the sunset, birds fly across the sky, Dad slowly puts his arm around his son.
+*S33 Dad looks at the horizon and talks softly, his eyes become wet, he swallows emotionally.
+S34 Little Arav looks up at his dad, listening, blinks, a soft breeze in his hair.
+S35 Dad smiles softly and gently ruffles Little Arav's hair.
+
+PART 7 - BACK TO THE PARTY
+*S36 Meera, scared but firm, says "no" and steps back slightly.
+*S37 Arav pauses, his eyes soften, he takes a breath as if remembering something.
+S38 Arav steps back and raises both hands gently, apologising.
+S39 Arav shows his phone to Meera, she looks at it and smiles with relief.
+S40 Meera walks down the stairs, turns back and gives a small grateful smile.
+
+PART 8 - ENDING
+S41 The empty living room, sunlight slowly moving, curtains moving gently in the breeze.
+S42 (10s) Mom and Dad smile on the sofa while Little Arav and Pihu play happily with toys on the carpet.
+S43 (10s) Arav stands at night looking at the city lights, breathes calmly and gives a small thoughtful smile.

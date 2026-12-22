@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:MX;src:url(fonts/Mukta-ExtraBold.ttf)}@font-face{font-family:MB;src:url(fonts/Mukta-Bold.ttf)}@font-face{font-family:PX;src:url(fonts/Poppins-ExtraBold.ttf)}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#05060a}
+.w{position:relative;width:1280px;height:720px;overflow:hidden}
+.bg{position:absolute;inset:0;background-size:cover;background-position:70% 50%;filter:brightness(1.8) contrast(1.15) saturate(1.1)}
+.vg{position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,5,9,.97) 0%,rgba(4,5,9,.88) 45%,rgba(4,5,9,0) 78%)}
+.t{position:absolute;left:66px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;color:#fff;font-family:MX;line-height:1.05}
+.en{font-family:PX;line-height:1.08}.s{font-size:74px}.r{color:#ff2b2b;font-size:132px;text-shadow:0 0 40px rgba(255,30,30,.35)}
+.en .s{font-size:62px}.en .r{font-size:104px}
+.pill{display:inline-flex;gap:18px;margin-top:26px}.p{font-family:PX;font-size:44px;padding:4px 22px;border-radius:12px}
+</style></head><body><div class="w"><div class="bg" id="bg"></div><div class="vg"></div><div class="t" id="t"></div></div>
+<script>document.fonts.load('40px PX').then(()=>{const q=new URLSearchParams(location.search);const bgE=document.getElementById('bg');bgE.style.backgroundImage=`url(${q.get('img')})`;if(q.get('v')==='b'){bgE.style.display='none';const c=document.createElement('canvas');c.width=360;c.height=640;c.style.cssText='position:absolute;right:120px;top:40px;border-radius:36px;box-shadow:0 0 0 14px #16171c,0 0 90px rgba(255,40,40,.35)';document.querySelector('.w').insertBefore(c,document.querySelector('.vg'));const g=c.getContext('2d');g.fillStyle='#7fd0c0';g.fillRect(0,0,360,640);g.fillStyle='#fff';g.font='38px PX';g.textAlign='center';g.fillText('PUZZLE FUN',180,70);g.fillStyle='#2ec45a';g.fillRect(140,90,80,40);g.fillStyle='#fff';g.font='28px PX';g.fillText('3+',180,121);g.fillStyle='rgba(0,0,0,.55)';g.fillRect(0,0,360,640);g.fillStyle='#fff';g.beginPath();g.roundRect(40,170,280,400,24);g.fill();let sd=7;const r=()=>{sd=(sd*16807)%2147483647;return sd/2147483647};for(let y=200;y<470;y+=22)for(let x=62;x<298;x+=22){const v=r();g.fillStyle=`hsl(${15+v*30},${30+v*25}%,${55+v*25}%)`;g.fillRect(x,y,22,22)}g.save();g.translate(180,335);g.rotate(-.25);g.strokeStyle='#e02424';g.lineWidth=6;g.fillStyle='rgba(255,255,255,.9)';g.fillRect(-100,-26,200,52);g.strokeRect(-100,-26,200,52);g.fillStyle='#e02424';g.font='32px PX';g.fillText('CENSORED',0,12);g.restore();g.fillStyle='#e02424';g.beginPath();g.roundRect(125,495,110,50,12);g.fill();g.fillStyle='#fff';g.font='34px PX';g.fillText('18+',180,532)}const v=q.get('v'),T=document.getElementById('t');
+const H={a:`<div class="s">आपका बेटा</div><div class="r">"गेम"</div><div class="s">नहीं खेल रहा।</div>`,
+ b:`<div class="s">गेम बच्चों का।</div><div class="s">विज्ञापन...?</div><div class="pill"><span class="p" style="background:#2ec45a">3+</span><span class="p" style="background:#ff2b2b">18+</span></div>`};
+const E={a:`<div class="s">Your son isn't</div><div class="s">just playing a</div><div class="r">"GAME"</div>`,
+ b:`<div class="s">Kids' game.</div><div class="s">Adult ad.</div><div class="pill"><span class="p" style="background:#2ec45a">3+</span><span class="p" style="background:#ff2b2b">18+</span></div>`};
+if(q.get('l')==='en'){T.classList.add('en');T.innerHTML=E[v]}else T.innerHTML=H[v];document.fonts.ready.then(()=>window.OK=1)})</script></body></html>
