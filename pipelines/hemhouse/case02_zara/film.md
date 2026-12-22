@@ -29,8 +29,8 @@
 ## Approvals
 | Stop | Shown | Decision, by whom, when |
 |---|---|---|
-| A concept and hook | 3 concepts, 3 hooks, 22 Dec | waiting for Divya |
-| B script and sources | | |
+| A concept and hook | 3 concepts, 3 hooks, 22 Dec | concept 1, hook A; Divya, 22 Dec |
+| B script and sources | script.md v1, 22 Dec | waiting for Divya |
 | C look and voice | | |
 | D draft | | |
 

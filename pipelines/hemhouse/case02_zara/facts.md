@@ -12,3 +12,9 @@
 | Zara does shoot campaigns (Meisel, "50 Years 50 Icons", 2025) | https://theimpression.com/zara-50-years-50-icons-2025-ad-campaign-review/ | 2025 | sure (search summary; open the page at stage 5) | beat 5 |
 
 Dropped: "next to Prada" (not verified), the store-window origin story (not verified).
+
+Added at script stage:
+| Claim | Source | Published | Confidence | Used in |
+|---|---|---|---|---|
+| "the stores are the main drivers of the chain's image" | Inditex Annual Report 2010, https://www.annualreports.com/HostedData/AnnualReportArchive/i/inditex_2010.pdf | FY2010 | sure (primary, old) | line 4 |
+| Stores receive merchandise twice a week, each shipment with new styles | same report | FY2010 | sure for then; past tense | line 5 |
