@@ -36,3 +36,4 @@ Followers 152. Only one new post since 17 Dec.
 | 2026-12-22 | on request | Zara Case File #2, draft v2: livelier gestures, earlier stamps, background 9 dB lower | awaiting Divya's approval | HueHem_CaseFile02_Zara_v2.mp4 |
 | 2026-12-22 | on request | Zara Case File #2, draft v3: new emotional script ("the trap"), new scenes; new skill feel-the-story | awaiting Divya's approval | HueHem_CaseFile02_Zara_v3.mp4 |
 | 2026-12-22 | on request | Zara Case File #2, draft v4: the 17 explained, clearer sister line, challenge ending | awaiting Divya's approval | HueHem_CaseFile02_Zara_v4.mp4 |
+| 2026-12-22 | on request | Zara Case File #2, v4 final (66 s) | APPROVED and POSTED by Divya; platform and link not stated. Read its retention before setting the next length | HueHem_CaseFile02_Zara_v4.mp4 |

@@ -18,4 +18,4 @@ Append every new piece here the day it is made.
 | 18 Dec | v2 slate (Sale Trick #1, 5-checks carousel, inside-out quiz) | cancelled as repeats |
 | 18 Dec | Samples v2: Colour Truth #1 haldi, Fashion DNA #1 calico ban, Before You Buy #1 returns, We asked India poll 1 | samples; haldi = today's flex Reel |
 - C3 Dusky girls & yellow / haldi (Colour Truth #1, IG Reel, 18 Dec 2026): posted on IG 19 Dec
-| 22 Dec | Tia's Case Files #2 Zara: ₹30 crore Mumbai rent, under 0.5% of sales on ads vs H&M 4%, store as billboard, twice-weekly stock, 17 visits vs 3.5, "top feels old" trap and bait test | DRAFT, IG + YT |
+| 22 Dec | Tia's Case Files #2 Zara: ₹30 crore Mumbai rent, under 0.5% of sales on ads vs H&M 4%, store as billboard, twice-weekly stock, 17 visits vs 3.5, "top feels old" trap and bait test | POSTED by Divya (told us 22 Dec; platform not stated) |

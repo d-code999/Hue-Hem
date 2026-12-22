@@ -48,6 +48,9 @@ If 1 or 2 is missing, don't write yet.
 ## Give the big number a bridge
 One number per film gets this; the rest are labels. Say, in order: **who** ("Zara shoppers walked in"), **the number**, a one-word **gasp** and silence, **the comparison** ("the average shop got three or four"), **what it means in a normal week** ("a trip every three weeks"), **why it's alarming** ("nobody runs out of clothes every three weeks"). Only then the joke. Test: a viewer who heard only this part can explain the number to a friend.
 
+## Let the character lose it
+One big human outburst per film, plus one or two small ones (groan, gasp, muttering, sulk). Build it: calm, irritation, trying to stay polite, **snap**, silence, embarrassed recovery. Something on screen must cause it. The whole body goes (eyes, hair, arms, camera shake). A scream stays under the loudness limit and never covers a fact.
+
 ## Make it seen and heard
 - The face changes on the feeling word, not after it.
 - Show the feeling happening to a thing: the hoodie fades, the rail moves out of reach.
