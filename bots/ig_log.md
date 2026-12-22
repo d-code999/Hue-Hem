@@ -37,3 +37,8 @@ Followers 152. Only one new post since 17 Dec.
 | 2026-12-22 | on request | Zara Case File #2, draft v3: new emotional script ("the trap"), new scenes; new skill feel-the-story | awaiting Divya's approval | HueHem_CaseFile02_Zara_v3.mp4 |
 | 2026-12-22 | on request | Zara Case File #2, draft v4: the 17 explained, clearer sister line, challenge ending | awaiting Divya's approval | HueHem_CaseFile02_Zara_v4.mp4 |
 | 2026-12-22 | on request | Zara Case File #2, v4 final (66 s) | APPROVED and POSTED by Divya; platform and link not stated. Read its retention before setting the next length | HueHem_CaseFile02_Zara_v4.mp4 |
+
+## 22 Dec 2026: Colour Truth #3 "Same brown, opposite colours" (C2), DRAFT
+- Made with cinematic-storytelling-director (stops A, B, C approved by Divya in chat) + cinematic-audio-director. 48.4 s, -14.1 LUFS, pacing_qa 0 fail/0 warn.
+- New: Tia's same-depth rosy cousin; one real Library of Congress daylight photo (no known restrictions). Pack: episodes/queue/2026-12-22_ColourTruth03_SameBrown_DRAFT.md
+- Under-chin test (used in CT1) swapped for MAC's cheek test to avoid a repeat.
