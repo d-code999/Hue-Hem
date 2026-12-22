@@ -93,15 +93,48 @@
    "job": "build",
    "text": "Rosy? Go berry, emerald and navy.",
    "speed": 0.94,
+   "pause": 0.5
+  },
+  {
+   "id": "matter",
+   "job": "build",
+   "text": "Get it right, and your clothes start working for you. Brighter skin. Fewer returns.",
+   "direction": "warm, convinced; each benefit its own beat",
+   "spoken": "Get it right, and your clothes start working for you. [0.2] Brighter skin. [0.15] Fewer returns.",
+   "speed": 0.98,
+   "emphasis": [
+    "working"
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "season",
+   "job": "reveal",
+   "text": "Put depth and lean together, and you're halfway to your colour season.",
+   "direction": "a small reveal, slow on 'colour season'",
+   "speed": 0.94,
+   "emphasis": [
+    "season"
+   ],
+   "pause": 0.35
+  },
+  {
+   "id": "cta",
+   "job": "build",
+   "text": "Find yours on the Hue and Hem app. And follow for more.",
+   "direction": "friendly invitation, not salesy",
+   "spoken": "Find yours on the Hue and Hem app. [0.2] And follow for more.",
+   "speed": 0.86,
    "pause": 0.4
   },
   {
    "id": "send",
    "job": "build",
-   "text": "Send this to the cousin who borrows your clothes.",
-   "direction": "cheeky",
-   "speed": 0.96,
-   "pause": 0.45
+   "text": "Send this to the friend who says: same colour, so it'll suit me too.",
+   "direction": "cheeky, mimic the friend lightly on the quote",
+   "spoken": "Send this to the friend who says: [0.15] same colour, so it'll suit me too.",
+   "speed": 0.92,
+   "pause": 0.55
   },
   {
    "id": "last",

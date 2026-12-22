@@ -99,9 +99,33 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F4EFE6;font-fam
  <div class="fig" style="left:280px;top:960px"><img src="cousin_emerald_happy.svg"></div>
 </div>
 
+<!-- s9a why it matters -->
+<div class="shot cream" id="s9a">
+ <div class="t w" style="top:270px;font-size:76px">Your clothes start<br><span class="r">working for you.</span></div>
+ <div class="tag" id="k1" style="left:110px;top:510px;font-size:46px;padding:14px 30px;background:#FFD23F;color:#2a1a10">✓ Brighter skin</div>
+ <div class="tag" id="k2" style="left:110px;top:610px;font-size:46px;padding:14px 30px;background:#FFD23F;color:#2a1a10">✓ Fewer returns</div>
+ <div class="fig" style="left:280px;top:960px"><img src="tia_mustard_happy.svg"></div>
+</div>
+<!-- s9b colour season -->
+<div class="shot wine" id="s9b">
+ <div class="t c" style="top:270px;font-size:64px">Depth + lean =</div>
+ <div class="t y" id="half" style="top:360px;font-size:84px">halfway to your<br>colour season</div>
+ <div id="ring" style="position:absolute;left:290px;top:640px;width:500px;height:500px"></div>
+ <div class="t c" id="ringtxt" style="top:850px;font-size:44px;text-align:center;left:110px">12 seasons</div>
+</div>
+<!-- s9c Hue & Hem call-out -->
+<div class="shot paper" id="s9c">
+ <div class="t w" style="top:270px;font-size:72px">Find your<br><span class="r">colour season</span></div>
+ <div class="card" id="app" style="top:520px;background:#6B1E2E;color:#F4EFE6;text-align:center;padding:40px 36px">
+  <div style="font:800 76px P;letter-spacing:-1px">Hue <span style="color:#FFD23F">&amp;</span> Hem</div>
+  <div style="font:600 36px P;margin-top:6px;color:#f4efe6cc">colour analysis for every skin tone</div>
+  <div id="dots" style="display:flex;justify-content:center;gap:10px;margin-top:26px"></div>
+  <div style="font:800 34px P;margin-top:26px;color:#FFD23F">huenhem.com · link in bio</div></div>
+ <div class="tag" id="fol" style="left:280px;top:1000px;font-size:52px;padding:18px 40px">+ Follow Hue &amp; Hem</div>
+</div>
 <!-- s9 send + screenshot card -->
 <div class="shot wine" id="s9">
- <div class="t c" style="top:270px;font-size:66px">Send this to the cousin<br>who <span class="y">borrows your clothes.</span></div>
+ <div class="t c" style="top:270px;font-size:58px">Send this to the friend who says <span class="y">“same colour, it'll suit me too.”</span></div>
  <div style="position:absolute;left:110px;top:500px;width:860px;background:#F4EFE6;border-radius:26px;padding:30px">
   <div style="font:800 36px P;color:#6B1E2E">Same depth ≠ same colours</div>
   <div style="font:600 26px P;color:#6b5a48;margin:6px 0 18px">Check your cheeks in daylight, no make-up</div>
@@ -122,13 +146,17 @@ const E=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
 const S=id=>T[id].start, EN=id=>T[id].end;
 const W=(id,w,n=0)=>{const ws=T[id].words.filter(x=>x.w.toLowerCase().replace(/[^a-z0-9,+-]/g,'').replace(/,/g,'').startsWith(w));return (ws[n]||ws[0]||{start:S(id)}).start};
 function build(){SH=[['s1',0,S('one')-0.1],['s2',S('one')-0.1,S('pantone')-0.1],['s3',S('pantone')-0.1,S('two')-0.1],['s4',S('two')-0.1,S('brands')-0.1],
-['s5',S('brands')-0.1,W('check','check')-0.1],['s6',W('check','check')-0.1,S('golden')-0.1],['s7',S('golden')-0.1,S('rosy')-0.1],['s8',S('rosy')-0.1,S('send')-0.1],
-['s9',S('send')-0.1,S('last')-0.1],['s10',S('last')-0.1,DUR+1]];
+['s5',S('brands')-0.1,W('check','check')-0.1],['s6',W('check','check')-0.1,S('golden')-0.1],['s7',S('golden')-0.1,S('rosy')-0.1],['s8',S('rosy')-0.1,S('matter')-0.1],
+['s9a',S('matter')-0.1,S('season')-0.1],['s9b',S('season')-0.1,S('cta')-0.1],['s9c',S('cta')-0.1,S('send')-0.1],['s9',S('send')-0.1,S('last')-0.1],['s10',S('last')-0.1,DUR+1]];
  // grid cells 4 cols x 6 rows
  const g=document.getElementById('grid');const Y=[[212,160,40],[200,130,40],[190,100,60],[180,80,70]];
  for(let r=0;r<6;r++)for(let c=0;c<4;c++){const d=document.createElement('div');d.className='chipc';const L=1-r*0.15;
   const base=[[236,200,160],[226,186,160],[222,178,165],[220,170,168]][c];const col=base.map((v,i)=>Math.round(v*L*(i==0?1:1)));
   d.style.cssText=`left:${c*180+6}px;top:${r*125+6}px;width:168px;height:113px;background:rgb(${col})`;d.dataset.r=r;d.dataset.c=c;g.appendChild(d)}
+ const SC=['#F7C59F','#E8A87C','#D4A373','#B5651D','#F2B5D4','#C3A6D8','#8FA8C8','#7D8CA3','#FFB4A2','#B85C38','#5B8C5A','#2E4057'];
+ const rg=document.getElementById('ring');SC.forEach((c,i)=>{const d=document.createElement('div');const a=i/12*2*Math.PI-Math.PI/2;
+  d.style.cssText=`position:absolute;width:96px;height:96px;border-radius:50%;background:${c};left:${202+200*Math.cos(a)}px;top:${202+200*Math.sin(a)}px;border:6px solid #6B1E2E`;d.dataset.i=i;rg.appendChild(d)});
+ const dt=document.getElementById('dots');SC.forEach(c=>{const d=document.createElement('div');d.style.cssText=`width:44px;height:44px;border-radius:50%;background:${c}`;dt.appendChild(d)});
  const f=document.getElementById('fan');for(let i=0;i<14;i++){const d=document.createElement('div');const L=1-i*0.055;const a=-70+i*10.8;
   d.style.cssText=`position:absolute;left:-55px;top:-480px;width:110px;height:480px;border-radius:14px;transform-origin:55px 470px;transform:rotate(${a}deg);background:rgb(${[232,196,165].map((v,k)=>Math.round(v*L*(k==2?0.92:1)))})`;f.appendChild(d)}
 }
@@ -166,12 +194,18 @@ window.render=function(t){
  [['b1','berry'],['b2','emerald'],['b3','navy']].forEach(([i,w],k)=>{pop(i,W('rosy',w)-0.15,1.2);document.getElementById('lb'+(k+1)).style.opacity=E((t-W('rosy',w)+0.15)/0.28)});
  // photo push-in
  {const ph=document.getElementById('ph');const q=E((t-W('check','check'))/0.4);ph.style.opacity=q;ph.style.transform=`scale(${0.94+0.06*q})`;}
+ // s9a/b/c
+ pop('k1',W('matter','brighter')-0.1,1.2);pop('k2',W('matter','fewer')-0.1,1.2);
+ pop('half',W('season','halfway')-0.1,1.1);
+ [...document.getElementById('ring').children].forEach(d=>{const i=+d.dataset.i;const q=E((t-S('season')-0.2-i*0.06)/0.25);d.style.opacity=(i<6?1:0.28)*q;d.style.transform=`scale(${0.6+0.4*q})`});
+ document.getElementById('ringtxt').style.opacity=E((t-W('season','season'))/0.3);
+ pop('app',S('cta'),1.08);pop('fol',W('cta','follow')-0.1,1.2);
  // last
  document.getElementById('l1').style.opacity=1;pop('l2',W('last','nobody')-0.05,1.1);
  document.getElementById('bug').style.opacity=(t>S('one')&&cur&&cur[0]!=='s10')?1:0;
  // captions: below headline zones; position per shot
  const ln=T.lines.find(l=>t>=l.start-0.05&&t<l.end+0.15);const cap=document.getElementById('cap');
- const pos={s1:690,s2:900,s3:1370,s4:1500,s5:1150,s6:995,s7:790,s8:790,s9:1300,s10:1300};
+ const pos={s1:690,s2:900,s3:1370,s4:1500,s5:1150,s6:995,s7:790,s8:790,s9:1300,s9a:770,s9b:1200,s9c:1150,s10:1300};
  cap.style.top=(cur?pos[cur[0]]:900)+'px';cap.innerHTML=(ln&&cur&&cur[0]!=='s10')?'<span>'+ln.text+'</span>':'';
 };
 fetch('timing.json').then(r=>r.json()).then(j=>{T=j;j.lines.forEach(l=>T[l.id]=l);DUR=j.duration;build();document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.decode()))).then(()=>{window.READY=1})});

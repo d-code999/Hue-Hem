@@ -1,5 +1,5 @@
 {
- "duration": 48.425,
+ "duration": 62.72,
  "format": "short",
  "lang": "en-us",
  "target_seconds": null,
@@ -625,7 +625,7 @@
    "text": "Rosy? Go berry, emerald and navy.",
    "start": 37.83,
    "end": 40.1,
-   "pause_after": 0.4,
+   "pause_after": 0.5,
    "direction": "",
    "heard": "Rosie, Goberry, Emerald and Navy.",
    "match": 0.941,
@@ -666,60 +666,314 @@
    ]
   },
   {
-   "id": "send",
+   "id": "matter",
    "job": "build",
-   "text": "Send this to the cousin who borrows your clothes.",
-   "start": 40.5,
-   "end": 43.02,
-   "pause_after": 0.45,
-   "direction": "cheeky",
-   "heard": "Send this to the cousin who borrows your clothes.",
+   "text": "Get it right, and your clothes start working for you. Brighter skin. Fewer returns.",
+   "start": 40.6,
+   "end": 45.205,
+   "pause_after": 0.6,
+   "direction": "warm, convinced; each benefit its own beat",
+   "heard": "Get it right and your clothes start working for you. Brighter skin, fewer returns.",
    "match": 1.0,
    "words": [
     {
-     "w": "Send",
-     "start": 40.5,
-     "end": 40.7
+     "w": "Get",
+     "start": 40.6,
+     "end": 40.72
     },
     {
-     "w": "this",
-     "start": 40.7,
-     "end": 40.92
+     "w": "it",
+     "start": 40.72,
+     "end": 40.82
     },
     {
-     "w": "to",
-     "start": 40.92,
+     "w": "right,",
+     "start": 40.82,
      "end": 41.06
     },
     {
-     "w": "the",
+     "w": "and",
      "start": 41.06,
-     "end": 41.16
-    },
-    {
-     "w": "cousin",
-     "start": 41.16,
-     "end": 41.42
-    },
-    {
-     "w": "who",
-     "start": 41.42,
-     "end": 41.86
-    },
-    {
-     "w": "borrows",
-     "start": 41.86,
-     "end": 42.32
+     "end": 41.48
     },
     {
      "w": "your",
-     "start": 42.32,
-     "end": 42.4
+     "start": 41.48,
+     "end": 41.58
     },
     {
-     "w": "clothes.",
-     "start": 42.4,
-     "end": 42.7
+     "w": "clothes",
+     "start": 41.58,
+     "end": 41.9
+    },
+    {
+     "w": "start",
+     "start": 41.9,
+     "end": 42.2
+    },
+    {
+     "w": "working",
+     "start": 42.2,
+     "end": 42.44
+    },
+    {
+     "w": "for",
+     "start": 42.44,
+     "end": 42.68
+    },
+    {
+     "w": "you.",
+     "start": 42.68,
+     "end": 42.88
+    },
+    {
+     "w": "Brighter",
+     "start": 43.1,
+     "end": 43.56
+    },
+    {
+     "w": "skin.",
+     "start": 43.56,
+     "end": 43.8
+    },
+    {
+     "w": "Fewer",
+     "start": 44.24,
+     "end": 44.42
+    },
+    {
+     "w": "returns.",
+     "start": 44.42,
+     "end": 44.86
+    }
+   ]
+  },
+  {
+   "id": "season",
+   "job": "reveal",
+   "text": "Put depth and lean together, and you're halfway to your colour season.",
+   "start": 45.805,
+   "end": 49.22,
+   "pause_after": 0.35,
+   "direction": "a small reveal, slow on 'colour season'",
+   "heard": "Put depth and lean together, and you're halfway to your color season.",
+   "match": 0.991,
+   "words": [
+    {
+     "w": "Put",
+     "start": 45.805,
+     "end": 45.965
+    },
+    {
+     "w": "depth",
+     "start": 45.965,
+     "end": 46.285
+    },
+    {
+     "w": "and",
+     "start": 46.285,
+     "end": 46.485
+    },
+    {
+     "w": "lean",
+     "start": 46.485,
+     "end": 46.645
+    },
+    {
+     "w": "together,",
+     "start": 46.645,
+     "end": 47.025
+    },
+    {
+     "w": "and",
+     "start": 47.345,
+     "end": 47.585
+    },
+    {
+     "w": "you're",
+     "start": 47.585,
+     "end": 47.725
+    },
+    {
+     "w": "halfway",
+     "start": 47.725,
+     "end": 48.045
+    },
+    {
+     "w": "to",
+     "start": 48.045,
+     "end": 48.305
+    },
+    {
+     "w": "your",
+     "start": 48.305,
+     "end": 48.385
+    },
+    {
+     "w": "colour",
+     "start": 48.385,
+     "end": 48.645
+    },
+    {
+     "w": "season.",
+     "start": 48.645,
+     "end": 49.005
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "job": "build",
+   "text": "Find yours on the Hue and Hem app. And follow for more.",
+   "start": 49.57,
+   "end": 53.05,
+   "pause_after": 0.4,
+   "direction": "friendly invitation, not salesy",
+   "heard": "Find yours on the Hue and Hem app and follow for more.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Find",
+     "start": 49.57,
+     "end": 49.85
+    },
+    {
+     "w": "yours",
+     "start": 49.85,
+     "end": 50.23
+    },
+    {
+     "w": "on",
+     "start": 50.23,
+     "end": 50.57
+    },
+    {
+     "w": "the",
+     "start": 50.57,
+     "end": 50.69
+    },
+    {
+     "w": "Hue",
+     "start": 50.69,
+     "end": 50.89
+    },
+    {
+     "w": "and",
+     "start": 50.89,
+     "end": 51.01
+    },
+    {
+     "w": "Hem",
+     "start": 51.01,
+     "end": 51.17
+    },
+    {
+     "w": "app.",
+     "start": 51.17,
+     "end": 51.47
+    },
+    {
+     "w": "And",
+     "start": 51.47,
+     "end": 51.97
+    },
+    {
+     "w": "follow",
+     "start": 51.97,
+     "end": 52.33
+    },
+    {
+     "w": "for",
+     "start": 52.33,
+     "end": 52.59
+    },
+    {
+     "w": "more.",
+     "start": 52.59,
+     "end": 52.79
+    }
+   ]
+  },
+  {
+   "id": "send",
+   "job": "build",
+   "text": "Send this to the friend who says: same colour, so it'll suit me too.",
+   "start": 53.45,
+   "end": 57.215,
+   "pause_after": 0.55,
+   "direction": "cheeky, mimic the friend lightly on the quote",
+   "heard": "Send this to the friend who says same color, so it'll suit me too",
+   "match": 0.99,
+   "words": [
+    {
+     "w": "Send",
+     "start": 53.45,
+     "end": 53.65
+    },
+    {
+     "w": "this",
+     "start": 53.65,
+     "end": 53.87
+    },
+    {
+     "w": "to",
+     "start": 53.87,
+     "end": 54.01
+    },
+    {
+     "w": "the",
+     "start": 54.01,
+     "end": 54.11
+    },
+    {
+     "w": "friend",
+     "start": 54.11,
+     "end": 54.37
+    },
+    {
+     "w": "who",
+     "start": 54.37,
+     "end": 54.57
+    },
+    {
+     "w": "says:",
+     "start": 54.57,
+     "end": 54.81
+    },
+    {
+     "w": "same",
+     "start": 54.81,
+     "end": 55.47
+    },
+    {
+     "w": "colour,",
+     "start": 55.47,
+     "end": 55.85
+    },
+    {
+     "w": "so",
+     "start": 56.03,
+     "end": 56.29
+    },
+    {
+     "w": "it'll",
+     "start": 56.29,
+     "end": 56.45
+    },
+    {
+     "w": "suit",
+     "start": 56.45,
+     "end": 56.67
+    },
+    {
+     "w": "me",
+     "start": 56.67,
+     "end": 56.81
+    },
+    {
+     "w": "too.",
+     "start": 56.81,
+     "end": 57.01
     }
    ]
   },
@@ -727,8 +981,8 @@
    "id": "last",
    "job": "land",
    "text": "Your whole life, people asked how dark you are. Nobody asked which way.",
-   "start": 43.47,
-   "end": 47.925,
+   "start": 57.765,
+   "end": 62.22,
    "pause_after": 0.5,
    "direction": "quiet, sincere; land 'which way'",
    "heard": "Your whole life, people asked how dark you are. Nobody asked which way.",
@@ -736,68 +990,68 @@
    "words": [
     {
      "w": "Your",
-     "start": 43.47,
-     "end": 43.61
+     "start": 57.765,
+     "end": 57.905
     },
     {
      "w": "whole",
-     "start": 43.61,
-     "end": 43.83
+     "start": 57.905,
+     "end": 58.125
     },
     {
      "w": "life,",
-     "start": 43.83,
-     "end": 44.21
+     "start": 58.125,
+     "end": 58.505
     },
     {
      "w": "people",
-     "start": 44.49,
-     "end": 44.73
+     "start": 58.785,
+     "end": 59.025
     },
     {
      "w": "asked",
-     "start": 44.73,
-     "end": 45.09
+     "start": 59.025,
+     "end": 59.385
     },
     {
      "w": "how",
-     "start": 45.09,
-     "end": 45.31
+     "start": 59.385,
+     "end": 59.605
     },
     {
      "w": "dark",
-     "start": 45.31,
-     "end": 45.55
+     "start": 59.605,
+     "end": 59.845
     },
     {
      "w": "you",
-     "start": 45.55,
-     "end": 45.75
+     "start": 59.845,
+     "end": 60.045
     },
     {
      "w": "are.",
-     "start": 45.75,
-     "end": 45.99
+     "start": 60.045,
+     "end": 60.285
     },
     {
      "w": "Nobody",
-     "start": 46.43,
-     "end": 46.75
+     "start": 60.725,
+     "end": 61.045
     },
     {
      "w": "asked",
-     "start": 46.75,
-     "end": 47.25
+     "start": 61.045,
+     "end": 61.545
     },
     {
      "w": "which",
-     "start": 47.25,
-     "end": 47.47
+     "start": 61.545,
+     "end": 61.765
     },
     {
      "w": "way.",
-     "start": 47.47,
-     "end": 47.69
+     "start": 61.765,
+     "end": 61.985
     }
    ]
   }

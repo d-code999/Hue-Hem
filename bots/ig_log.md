@@ -37,3 +37,4 @@ Followers 152. Only one new post since 17 Dec.
 - Made with cinematic-storytelling-director (stops A, B, C approved by Divya in chat) + cinematic-audio-director. 48.4 s, -14.1 LUFS, pacing_qa 0 fail/0 warn.
 - New: Tia's same-depth rosy cousin; one real Library of Congress daylight photo (no known restrictions). Pack: episodes/queue/2026-12-22_ColourTruth03_SameBrown_DRAFT.md
 - Under-chin test (used in CT1) swapped for MAC's cheek test to avoid a repeat.
+- v2 (Divya at D): kept voice/motion; new ending: why knowing colours matters → colour season → Hue & Hem app + follow → send "to the friend who says 'same colour, it'll suit me too'". 62.7 s, pacing_qa 0/0. Learning: every Colour Truth should end with why it matters + the app/season call-out + a share reason tied to the myth.
