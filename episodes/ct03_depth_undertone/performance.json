@@ -1,0 +1,119 @@
+{
+ "title": "Colour Truth #3: Two numbers",
+ "lang": "en-us",
+ "engine": "kokoro",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "format": "short",
+ "lead": 0.1,
+ "tail": 0.5,
+ "lines": [
+  {
+   "id": "hook",
+   "job": "turn",
+   "text": "Same brown. Same mustard kurta. On me, it glows. On my cousin? She looks like she hasn't slept.",
+   "direction": "puzzled, playful; small beat before 'On my cousin?'",
+   "spoken": "Same brown. Same mustard kurta. On me, it glows. [0.2] On my cousin? She looks like she hasn't slept.",
+   "speed": 1.02,
+   "emphasis": [
+    "glows"
+   ],
+   "pause": 0.3
+  },
+  {
+   "id": "one",
+   "job": "build",
+   "text": "Because in India, we rate skin on one number. Fair... to dark.",
+   "direction": "knowing, slow on 'fair to dark'",
+   "spoken": "Because in India, we rate skin on one number. [0.15] Fair... to dark.",
+   "speed": 0.98,
+   "emphasis": [
+    "one"
+   ],
+   "pause": 0.25
+  },
+  {
+   "id": "pantone",
+   "job": "build",
+   "text": "But when Pantone measured over a thousand real skin tones, one number wasn't enough.",
+   "direction": "brisk, building",
+   "speed": 1.04,
+   "pause": 0.85
+  },
+  {
+   "id": "two",
+   "job": "reveal",
+   "text": "Every face needed two. How deep... and which way it leans. Yellow, or red.",
+   "direction": "reveal: slow, each idea its own beat",
+   "spoken": "Every face needed two. [0.3] How deep... and which way it leans. [0.2] Yellow, or red.",
+   "speed": 0.92,
+   "emphasis": [
+    "two",
+    "leans"
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "row",
+   "job": "land",
+   "text": "We're on the same row. Opposite ends.",
+   "direction": "dry, let it sit",
+   "speed": 0.92,
+   "pause": 0.75
+  },
+  {
+   "id": "brands",
+   "job": "turn",
+   "text": "And even brands can't agree what to call it. MAC calls golden skin cool. Most brands call it warm.",
+   "direction": "amused disbelief",
+   "speed": 1.02,
+   "emphasis": [
+    "cool",
+    "warm"
+   ],
+   "pause": 0.3
+  },
+  {
+   "id": "check",
+   "job": "build",
+   "text": "So forget the label. Check your cheeks, in daylight, no make-up.",
+   "direction": "practical, warm",
+   "speed": 0.98,
+   "pause": 0.22
+  },
+  {
+   "id": "golden",
+   "job": "build",
+   "text": "Golden? Mustard, olive and rust are yours.",
+   "speed": 0.96,
+   "pause": 0.18
+  },
+  {
+   "id": "rosy",
+   "job": "build",
+   "text": "Rosy? Go berry, emerald and navy.",
+   "speed": 0.94,
+   "pause": 0.4
+  },
+  {
+   "id": "send",
+   "job": "build",
+   "text": "Send this to the cousin who borrows your clothes.",
+   "direction": "cheeky",
+   "speed": 0.96,
+   "pause": 0.45
+  },
+  {
+   "id": "last",
+   "job": "land",
+   "text": "Your whole life, people asked how dark you are. Nobody asked which way.",
+   "direction": "quiet, sincere; land 'which way'",
+   "spoken": "Your whole life, people asked how dark you are. [0.35] Nobody asked which way.",
+   "speed": 0.9,
+   "emphasis": [
+    "which"
+   ],
+   "pause": 0.2
+  }
+ ]
+}
