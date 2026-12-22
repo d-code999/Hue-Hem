@@ -1,0 +1,5 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920},deviceScaleFactor:1});
+await p.goto('file://'+__dirname+'/frames.html');const R=__dirname+'/../../../../brand/characters/v2/tia_';
+const s={};for(const e of['sceptical','shocked','smug'])s[e]=fs.readFileSync(R+e+'.svg','utf8').replace('viewBox="0 0 600 900"','viewBox="0 0 600 1700"').replace('</svg>','<path d="M150,896H450C462,1100 480,1400 486,1700H114C120,1400 138,1100 150,896Z" fill="#A88BD8"/><path d="M206,800 C196,950 190,1300 176,1700 M394,800 C404,950 410,1300 424,1700" stroke="#8467B8" stroke-width="7" fill="none"/></svg>').replace(/clip([LR])/g,'clip$1'+e);
+await p.evaluate(s=>document.querySelectorAll('[data-t]').forEach(d=>d.innerHTML=s[d.dataset.t]),s);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(500);
+for(const[i,n]of[['hook','frame1_hook'],['turn','frame2_turn'],['last','frame3_last']])await (await p.$('#'+i)).screenshot({path:__dirname+'/'+n+'.jpg',quality:92});await b.close()})()
