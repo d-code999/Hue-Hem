@@ -33,3 +33,4 @@ Followers 152. Only one new post since 17 Dec.
 | 14 Dec 19:14 | Free palette offer | 350 | 275 | 1 | 3 | 55% | KEEP (most views and saves) |
 | 2026-12-22 | flex slot | DRAFT IG Reel "Colour Truth #2: the cream that never promised fair skin" (22-3, 52.8 s, cast v2 Tia) | awaiting Divya's approval; if approved, 6:37 pm IST | /home/user/hueandhem/HueHem_ColourTruth02_AfghanSnow_DRAFT.mp4 · pack episodes/queue/2026-12-22_ColourTruth02_AfghanSnow_DRAFT.md |
 | 2026-12-22 | on request | DRAFT IG Reel + YT Short "Tia's Case Files #2: the ₹30 crore ad" (Zara, 53.5 s) | awaiting Divya's approval | pack episodes/queue/2026-12-22_CaseFile02_Zara_DRAFT.md · film pipelines/hemhouse/case02_zara |
+| 2026-12-22 | on request | Zara Case File #2, draft v2: livelier gestures, earlier stamps, background 9 dB lower | awaiting Divya's approval | HueHem_CaseFile02_Zara_v2.mp4 |

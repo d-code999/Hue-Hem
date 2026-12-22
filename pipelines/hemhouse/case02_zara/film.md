@@ -32,7 +32,8 @@
 | A concept and hook | 3 concepts, 3 hooks, 22 Dec | concept 1, hook A; Divya, 22 Dec |
 | B script and sources | script.md v1, 22 Dec | approved; Divya, 22 Dec |
 | C look and voice | style/ 3 frames, 3 voices, 22 Dec | approved, Bella voice; Divya, 22 Dec |
-| D draft | out/ draft, 53.5 s, 22 Dec | waiting for Divya |
+| D draft | v1, 22 Dec | polish pass and quieter background; Divya, 22 Dec |
+| D draft v2 | HueHem_CaseFile02_Zara_v2.mp4, 22 Dec | waiting for Divya |
 
 ## Decision log
 | When | Decision | Why |

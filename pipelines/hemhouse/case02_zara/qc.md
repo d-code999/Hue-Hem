@@ -1,4 +1,4 @@
-# QC, final draft file, 22 Dec. Score 8/10
+# QC, draft v2, 22 Dec. Score 9/10 (v1 was 8)
 | Check | Verdict | Evidence |
 |---|---|---|
 | Opening | pass | frame 0 shows ₹30 crore on a Zara door; tag moving; voice 0.10 s |
@@ -12,5 +12,6 @@
 | Legibility | pass on stills | photo credits given a backing after the first render |
 | Facts | pass | all in facts.md; campaign page opened 22 Dec |
 | Rights | pass | assets_ledger.md |
-Under 9 because: Tia stands hands-on-hips between gestures in several shots, and the calendar is empty for 2.7 s.
+v2 fixes: gesture track with open hands and leans on key words; calendar months flick in and stamps run from 28.6 s to "seventeen"; music 9 dB and effects 6 dB lower (music 26 dB under the voice). All checks rerun on v2.
+Still true: the voice is brisk; Tia holds one pose under the question card so the card can be read.
 Not checked: how the voice sounds to a person, and playback on a phone.

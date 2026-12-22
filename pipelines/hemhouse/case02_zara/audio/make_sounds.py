@@ -11,7 +11,7 @@ def hanger():
     x=noise(.32,.5); t=np.arange(len(x))/SR; y=x*np.sin(np.pi*t/.32)*.5
     return mix([(0,y,1),(.27,sum(np.sin(2*np.pi*f*np.arange(int(.3*SR))/SR) for f in(3100,4270,5230))*env(int(.3*SR),.001,.05)*.2,1)],.62)
 def stamp(): return mix([(0,tom(170,70,.14),.9),(0,noise(.06,.015,False),.5)],.2)
-def stamps(n=17,d=.055): return mix([(k*d,stamp(),.55+.45*k/n) for k in range(n)],n*d+.25)
+def stamps(n=17,d=.105): return mix([(k*d,stamp(),.55+.45*k/n) for k in range(n)],n*d+.25)
 def shutter(): return mix([(k*.05,noise(.06,.018,False),.35) for k in range(12)]+[(.6,tom(110,45,.35),1),(.6,noise(.25,.06,False),.5)],1.1)
 def lamp(): return mix([(0,noise(.03,.006),.5),(.02,tom(140,60,.35),.9)],.45)
 for n,f in dict(tag=s.hit,ticks=ticks,marker=marker,lamp=lamp,hanger=hanger,stamps=stamps,shutter=shutter,chime=s.shimmer,whoosh=s.whoosh,pop=s.pop).items():

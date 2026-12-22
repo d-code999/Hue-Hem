@@ -1,5 +1,5 @@
 # Tia's Case Files #2: The ₹30 crore ad (DRAFT, waiting for Divya's approval)
-- Video: `HueHem_CaseFile02_Zara_DRAFT.mp4` (1080x1920, 53.5 s; sent in chat, not in git). Cover: `pipelines/hemhouse/case02_zara/out/cover.jpg`
+- Video: `HueHem_CaseFile02_Zara_v2.mp4` (1080x1920, 53.5 s; sent in chat, not in git). Cover: `pipelines/hemhouse/case02_zara/out/cover.jpg`
 - Suggested time after approval: Instagram Reel 8:07 pm IST, YouTube Short 5:37 pm IST
 
 ## Instagram caption (copy all)
@@ -25,4 +25,4 @@ Pinned comment: `Sources: rent, FashionUnited 2016 and Free Press Journal 2025 (
 - Tags: why zara doesn't advertise, zara marketing strategy, zara mumbai flagship, fast fashion explained, impulse shopping
 
 ## Gate (playbook section 9)
-1 yes, ₹30 crore + door. 2 yes, tag swings from frame 0, voice at 0.1 s. 3 yes. 4 yes, "Not an ad?" by about 4 s. 5 yes, last line answers it; no fade. 6 yes, except the calendar stays empty for about 2.7 s while Tia talks. 7 yes, 53.5 s. 8 yes on the frames (tag tail and Tia's hair start left of x110; no words do); **phone check in both apps still to do**. 9 surprise + a test for this week. 10 yes, sister + Send this to ___. 11 ₹8 lakh a day card with source. 12 yes. 13 yes. 14 sources on screen, fair beat included. 15 original; new door/price-tag look, not case 01's opening (65% skipped). 16 yes. 17 **topic named by Divya, not a line in TOPIC_PLAN** (nearest: D10); pillar: shopping psychology; proof: reported rent and dated studies.
+1 yes, ₹30 crore + door. 2 yes, tag swings from frame 0, voice at 0.1 s. 3 yes. 4 yes, "Not an ad?" by about 4 s. 5 yes, last line answers it; no fade. 6 yes; the calendar now builds as Tia talks. 7 yes, 53.5 s. 8 yes on the frames (tag tail and Tia's hair start left of x110; no words do); **phone check in both apps still to do**. 9 surprise + a test for this week. 10 yes, sister + Send this to ___. 11 ₹8 lakh a day card with source. 12 yes. 13 yes. 14 sources on screen, fair beat included. 15 original; new door/price-tag look, not case 01's opening (65% skipped). 16 yes. 17 **topic named by Divya, not a line in TOPIC_PLAN** (nearest: D10); pillar: shopping psychology; proof: reported rent and dated studies.
