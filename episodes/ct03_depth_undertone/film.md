@@ -16,8 +16,8 @@
 |---|---|---|
 | A concept and hook | 3 concepts, recommended #1 | "Two numbers", Divya, 22 Dec |
 | B script and sources | script.md, 11 lines | approved with new cousin, Divya, 22 Dec |
-| C look and voice | | |
-| D draft | | |
+| C look and voice | style_frames.jpg + voice_sample.mp3 | approved + add real photos, Divya, 22 Dec |
+| D draft | HueHem_ColourTruth03_SameBrown.mp4 | pending |
 
 ## Decision log
 | When | Decision | Why |

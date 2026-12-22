@@ -32,3 +32,8 @@ Followers 152. Only one new post since 17 Dec.
 | 15 Dec 04:38 | Wardrobe Wrapped | 287 | 229 | 1 | 0 | 58% | KEEP |
 | 14 Dec 19:14 | Free palette offer | 350 | 275 | 1 | 3 | 55% | KEEP (most views and saves) |
 | 2026-12-22 | flex slot | DRAFT IG Reel "Colour Truth #2: the cream that never promised fair skin" (22-3, 52.8 s, cast v2 Tia) | awaiting Divya's approval; if approved, 6:37 pm IST | /home/user/hueandhem/HueHem_ColourTruth02_AfghanSnow_DRAFT.mp4 · pack episodes/queue/2026-12-22_ColourTruth02_AfghanSnow_DRAFT.md |
+
+## 22 Dec 2026: Colour Truth #3 "Same brown, opposite colours" (C2), DRAFT
+- Made with cinematic-storytelling-director (stops A, B, C approved by Divya in chat) + cinematic-audio-director. 48.4 s, -14.1 LUFS, pacing_qa 0 fail/0 warn.
+- New: Tia's same-depth rosy cousin; one real Library of Congress daylight photo (no known restrictions). Pack: episodes/queue/2026-12-22_ColourTruth03_SameBrown_DRAFT.md
+- Under-chin test (used in CT1) swapped for MAC's cheek test to avoid a repeat.
