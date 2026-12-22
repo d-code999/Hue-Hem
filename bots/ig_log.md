@@ -31,3 +31,4 @@ Followers 152. Only one new post since 17 Dec.
 | 16 Dec 14:37 | MYTH 01 ₹40,000 T-shirt | 156 | 131 | 0 | 0 | 75% | KILL (worst hold) |
 | 15 Dec 04:38 | Wardrobe Wrapped | 287 | 229 | 1 | 0 | 58% | KEEP |
 | 14 Dec 19:14 | Free palette offer | 350 | 275 | 1 | 3 | 55% | KEEP (most views and saves) |
+| 2026-12-22 | flex slot | DRAFT IG Reel "Colour Truth #2: the cream that never promised fair skin" (22-3, 52.8 s, cast v2 Tia) | awaiting Divya's approval; if approved, 6:37 pm IST | /home/user/hueandhem/HueHem_ColourTruth02_AfghanSnow_DRAFT.mp4 · pack episodes/queue/2026-12-22_ColourTruth02_AfghanSnow_DRAFT.md |
