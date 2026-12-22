@@ -1,4 +1,11 @@
-# QC, draft v2, 22 Dec. Score 9/10 (v1 was 8)
+# QC, draft v3, 22 Dec. Score 9/10
+v3: new script (script_v3.md), five new scenes, new recording. 53.3 s.
+- `feel-the-story` tests: mirror at 11 s of 53 pass; every neighbouring beat has a different feeling, pass; middle is one scene, not a list, pass; cut, swap, mute-the-numbers and fair, pass by reading.
+- pacing_qa: 0 fail, 2 warnings ("twice" and "look" are quick; "seventeen" transcribed as "17"). Pace 201 wpm, now inside the limit. -14.1 LUFS. Voice offset 0 ms. No frozen or black frames.
+- Checked: stills at each beat and strips of the six fast moves.
+- Not checked: whether the voice moves a listener, and playback on a phone.
+
+## Earlier table (v1 and v2)
 | Check | Verdict | Evidence |
 |---|---|---|
 | Opening | pass | frame 0 shows ₹30 crore on a Zara door; tag moving; voice 0.10 s |

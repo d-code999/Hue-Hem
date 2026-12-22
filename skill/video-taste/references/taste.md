@@ -86,6 +86,9 @@ seem to disagree, follow the quote.
 - Daily Hue & Hem routine: top viral Instagram trends (India and USA), then one animated-character reel on that trend.
 
 ## Feedback log (append new entries at the top)
+- 22 Dec 2026 (Zara Case File #2, script): "I love how it starts, but in the middle, somewhere it tends to lose the track, and it is not that compelling... make that story feel relatable, personal to a user... It should not be just plain words, it should be emotion." Rule: skill `feel-the-story` on every script. The gist they gave: you walk past, it's all new, you feel out of trend, you go in, the loop keeps going; call it a trap.
+- 22 Dec 2026: "save it so that every time you make a video you do follow all the instructions that I've ever given you and I keep on giving you." Rule: read this whole file before every video; log every new instruction here in the same session.
+- 22 Dec 2026 (Zara Case File #2): "the background sound volume is bit intense... bring it a little bit down so that the narration and the whole story is clearly audible." Rule: music about 26 dB under the voice with `duck_db` 5, so it stays about 20 dB under in the gaps; effects about 12 to 19 dB under.
 - 2026-12-16: Myth reel v1: "amazing aesthetics", but the study lacked context. Rule: before any result, build the
   experiment like you're telling a 5-year-old (the question, what they bought, what they did, how they judged), then
   reveal. Sound must make people feel it: drum-roll before reveals, ta-da and sparkle for good news, sad trombone,
@@ -132,5 +135,3 @@ seem to disagree, follow the quote.
 
 - 17 Dec 2026: "Whenever you are referring to any brand like Burberry, I would want to use their logo or a real reference picture… available on internet, stock image." Rule: every brand named on screen shows its real logo or a real photo (Wikimedia Commons / free stock with a licence that allows reuse; credit on screen and in the caption; label photos that are illustrative, e.g. "not Dior"). Never draw a fake logo.
 - 17 Dec 2026: new format "Tia's Case Files" (case studies), separate from the drama episodes: Tia alone at her desk in her small office, laptop open, talking to camera; wide shot; news-channel look (case number bug, lower third, ticker, fact cards, evidence photos); she is curious, then sad about the dark truths (labour, animal cruelty). Case #1 = Dior, 9 PM 17 Dec.
-
-- 22 Dec 2026 (Zara Case File #2): "the background sound volume is bit intense... bring it a little bit down so that the narration and the whole story is clearly audible." Rule: music about 26 dB under the voice with `duck_db` 5, so it stays about 20 dB under in the gaps; effects about 12 to 19 dB under.

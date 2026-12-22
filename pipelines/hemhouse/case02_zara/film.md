@@ -33,7 +33,8 @@
 | B script and sources | script.md v1, 22 Dec | approved; Divya, 22 Dec |
 | C look and voice | style/ 3 frames, 3 voices, 22 Dec | approved, Bella voice; Divya, 22 Dec |
 | D draft | v1, 22 Dec | polish pass and quieter background; Divya, 22 Dec |
-| D draft v2 | HueHem_CaseFile02_Zara_v2.mp4, 22 Dec | waiting for Divya |
+| D draft v2 | 22 Dec | start loved; middle loses the track, make it personal and emotional; Divya, 22 Dec |
+| D draft v3 | script_v3.md, HueHem_CaseFile02_Zara_v3.mp4, 22 Dec | waiting for Divya |
 
 ## Decision log
 | When | Decision | Why |

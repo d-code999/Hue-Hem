@@ -33,128 +33,139 @@
    "id": "barely",
    "job": "build",
    "text": "Zara barely buys ads.",
-   "speed": 0.997,
+   "speed": 0.978,
    "pitch": 0,
-   "pause": 0.16,
+   "pause": 0.62,
    "emphasis": [
     "barely"
    ],
    "direction": "matter of fact"
   },
   {
-   "id": "door",
-   "job": "build",
-   "text": "And it still got you through the door.",
-   "speed": 0.972,
-   "pitch": 0.3,
-   "pause": 0.32,
-   "emphasis": [
-    "you"
-   ],
-   "direction": "teasing, pointing"
-  },
-  {
-   "id": "flag",
-   "job": "setup",
-   "text": "This was its Mumbai flagship.",
-   "speed": 1.007,
-   "pitch": 0,
-   "pause": 0.16,
-   "emphasis": [
-    "Mumbai"
-   ],
-   "direction": "showing a friend the place"
-  },
-  {
-   "id": "rent",
-   "job": "build",
-   "text": "Reported rent, about eight lakh rupees a day.",
-   "speed": 0.988,
-   "pitch": 0,
-   "pause": 0.38,
-   "emphasis": [
-    "day"
-   ],
-   "direction": "the gasp lands on day"
-  },
-  {
-   "id": "report",
-   "job": "setup",
-   "text": "Its owner's report calls stores the main drivers of the brand's image.",
-   "speed": 1.064,
-   "pitch": 0,
-   "pause": 0.6,
-   "emphasis": [
-    "stores"
-   ],
-   "direction": "reading it out, slowing to a thought"
-  },
-  {
-   "id": "bill",
+   "id": "trap",
    "job": "reveal",
-   "text": "So I think the building is the billboard.",
-   "speed": 0.855,
+   "text": "It built a trap. And you've walked right into it.",
+   "speed": 0.874,
    "pitch": -0.5,
-   "pause": 0.62,
+   "pause": 0.55,
    "emphasis": [
-    "billboard"
+    "trap"
    ],
-   "direction": "slow realisation"
+   "direction": "low, close, a warning between friends"
   },
   {
-   "id": "inside",
-   "job": "turn",
-   "text": "But the sneakier ad is inside.",
-   "speed": 0.95,
-   "pitch": 0,
-   "pause": 0.18,
+   "id": "pass",
+   "job": "setup",
+   "text": "You know the feeling. You're just walking past.",
+   "speed": 0.931,
+   "pitch": 0.2,
+   "pause": 0.22,
    "emphasis": [
-    "inside"
+    "feeling"
    ],
-   "direction": "conspiratorial"
+   "direction": "light, easy, off guard"
+  },
+  {
+   "id": "window",
+   "job": "build",
+   "text": "And everything in the window is new. Again.",
+   "speed": 0.969,
+   "pitch": 0.3,
+   "pause": 0.4,
+   "emphasis": [
+    "new"
+   ],
+   "direction": "sparkle, then a drop on Again"
+  },
+  {
+   "id": "old",
+   "job": "turn",
+   "text": "And suddenly, the top you're wearing feels old.",
+   "speed": 0.855,
+   "pitch": -0.4,
+   "pause": 0.5,
+   "emphasis": [
+    "old"
+   ],
+   "direction": "small, deflated, looking down at herself"
+  },
+  {
+   "id": "month",
+   "job": "land",
+   "text": "You bought it last month.",
+   "speed": 0.741,
+   "pitch": -0.7,
+   "pause": 0.7,
+   "emphasis": [
+    "last"
+   ],
+   "direction": "deadpan, a little hurt"
+  },
+  {
+   "id": "bait",
+   "job": "reveal",
+   "text": "The shop is the ad. The clothes are the bait.",
+   "speed": 0.893,
+   "pitch": -0.2,
+   "pause": 0.45,
+   "emphasis": [
+    "bait"
+   ],
+   "direction": "it clicks; quiet anger"
   },
   {
    "id": "twice",
    "job": "build",
    "text": "New styles came in twice a week.",
-   "speed": 1.045,
-   "pitch": 0,
-   "pause": 0.16,
+   "speed": 0.931,
+   "pitch": 0.1,
+   "pause": 0.18,
    "emphasis": [
     "twice"
    ],
-   "direction": "quick"
+   "direction": "quicker, wound up"
   },
   {
-   "id": "gone",
-   "job": "build",
-   "text": "That top you liked might be gone by Friday.",
-   "speed": 1.026,
-   "pitch": 0.3,
-   "pause": 0.36,
+   "id": "behind",
+   "job": "land",
+   "text": "So you always feel one step behind.",
+   "speed": 0.893,
+   "pitch": -0.3,
+   "pause": 0.4,
    "emphasis": [
-    "gone"
+    "behind"
    ],
-   "direction": "mild panic"
+   "direction": "tired, honest"
+  },
+  {
+   "id": "loop",
+   "job": "build",
+   "text": "You buy. It changes. You go back.",
+   "speed": 0.912,
+   "pitch": 0,
+   "pause": 0.4,
+   "emphasis": [
+    "back"
+   ],
+   "direction": "three beats, like a wheel turning"
   },
   {
    "id": "visits",
-   "job": "setup",
-   "text": "Back in 2009, Zara shoppers visited seventeen times a year.",
-   "speed": 1.064,
+   "job": "reveal",
+   "text": "One report counted. Seventeen visits a year.",
+   "speed": 0.95,
    "pitch": 0,
-   "pause": 0.16,
+   "pause": 0.22,
    "emphasis": [
-    "seventeen"
+    "Seventeen"
    ],
-   "direction": "impressed",
-   "spoken": "Back in two thousand nine, Zara shoppers visited seventeen times a year."
+   "direction": "can't believe it"
   },
   {
    "id": "avg",
    "job": "build",
    "text": "The average shop got three or four.",
-   "speed": 1.012,
+   "speed": 0.92,
    "pitch": 0,
    "pause": 0.34,
    "emphasis": [
@@ -166,9 +177,9 @@
    "id": "look",
    "job": "setup",
    "text": "I was just looking.",
-   "speed": 1.083,
+   "speed": 1.026,
    "pitch": 0.6,
-   "pause": 0.66,
+   "pause": 0.62,
    "emphasis": [],
    "direction": "too quick, fake innocent"
   },
@@ -178,43 +189,18 @@
    "text": "Seventeen times.",
    "speed": 0.836,
    "pitch": -0.6,
-   "pause": 0.55,
+   "pause": 0.5,
    "emphasis": [],
    "direction": "deadpan, caught",
    "gain": -0.8
   },
   {
-   "id": "fair",
-   "job": "setup",
-   "text": "To be fair, Zara does shoot campaigns.",
-   "speed": 1.083,
-   "pitch": 0,
-   "pause": 0.14,
-   "emphasis": [
-    "does"
-   ],
-   "direction": "straight"
-  },
-  {
-   "id": "closed",
-   "job": "setup",
-   "text": "And this store closed in 2025.",
-   "speed": 1.045,
-   "pitch": 0,
-   "pause": 0.42,
-   "emphasis": [
-    "closed"
-   ],
-   "direction": "straight, calm",
-   "spoken": "And this store closed in twenty twenty-five."
-  },
-  {
    "id": "ask",
    "job": "turn",
    "text": "So before you pay, ask.",
-   "speed": 0.938,
+   "speed": 0.883,
    "pitch": 0,
-   "pause": 0.4,
+   "pause": 0.62,
    "emphasis": [
     "ask"
    ],
@@ -223,12 +209,12 @@
   {
    "id": "card",
    "job": "reveal",
-   "text": "Would I still want this if it were here next month?",
-   "speed": 0.845,
+   "text": "Do I love it? Or do I just feel behind?",
+   "speed": 0.792,
    "pitch": -0.3,
    "pause": 0.55,
    "emphasis": [
-    "want"
+    "love"
    ],
    "direction": "asking herself, really"
   },
@@ -236,9 +222,9 @@
    "id": "send",
    "job": "build",
    "text": "I'm sending that to my sister. She's just looking right now.",
-   "speed": 1.106,
+   "speed": 1.048,
    "pitch": 0.3,
-   "pause": 0.34,
+   "pause": 0.32,
    "emphasis": [
     "sister"
    ],
@@ -248,9 +234,9 @@
    "id": "hardly",
    "job": "setup",
    "text": "Zara hardly shows you ads.",
-   "speed": 0.969,
+   "speed": 0.95,
    "pitch": 0,
-   "pause": 0.3,
+   "pause": 0.28,
    "emphasis": [
     "hardly"
    ],
@@ -260,7 +246,7 @@
    "id": "walk",
    "job": "land",
    "text": "You walk into one.",
-   "speed": 0.81,
+   "speed": 0.792,
    "pitch": -0.4,
    "pause": 0.1,
    "emphasis": [
