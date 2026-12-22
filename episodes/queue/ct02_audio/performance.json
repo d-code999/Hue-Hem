@@ -1,0 +1,165 @@
+{
+ "title": "Colour Truth #2: the cream that never promised fair skin",
+ "lang": "en-us",
+ "engine": "kokoro",
+ "voice": "af_heart",
+ "speed": 1.04,
+ "format": "short",
+ "lead": 0.1,
+ "tail": 0.6,
+ "lines": [
+  {
+   "id": "hook",
+   "job": "turn",
+   "text": "One of India's first beauty creams never promised fair skin. So who did?",
+   "direction": "a secret, brisk, then a pointed question",
+   "emphasis": [
+    "never",
+    "who"
+   ],
+   "pause": 0.3
+  },
+  {
+   "id": "why",
+   "job": "build",
+   "text": "Wear this, you'll look fairer. Who taught us that?",
+   "direction": "mimic the aunty, then drop to sincere",
+   "speed": 0.9,
+   "pause": 0.4
+  },
+  {
+   "id": "y1919",
+   "job": "setup",
+   "text": "1919. Bombay.",
+   "spoken": "Nineteen nineteen. [0.25] Bombay.",
+   "direction": "storyteller, slow",
+   "speed": 0.92,
+   "pause": 0.3
+  },
+  {
+   "id": "gift",
+   "job": "build",
+   "text": "A perfume-maker, Patanwala, gives Afghanistan's visiting king a jar of white cream.",
+   "direction": "brisk build",
+   "speed": 1.08,
+   "pause": 0.65
+  },
+  {
+   "id": "snow",
+   "job": "reveal",
+   "text": "The king says it looks like Afghan snow. That became its name.",
+   "direction": "smile in the voice, land 'Afghan snow'",
+   "speed": 0.98,
+   "emphasis": [
+    "snow"
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "ads",
+   "job": "build",
+   "text": "Its old ads sold a moisturiser and make-up base.",
+   "speed": 1.06,
+   "pause": 0.25
+  },
+  {
+   "id": "hardly",
+   "job": "land",
+   "text": "They hardly talked about skin colour.",
+   "direction": "dry, let it sit",
+   "speed": 0.95,
+   "emphasis": [
+    "hardly"
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "y1975",
+   "job": "turn",
+   "text": "Then, 1975. Fair and Lovely launches.",
+   "spoken": "Then, [0.3] nineteen seventy-five. Fair and Lovely launches.",
+   "direction": "darker, slower",
+   "speed": 0.92,
+   "pitch": -0.5,
+   "pause": 0.4
+  },
+  {
+   "id": "decades",
+   "job": "build",
+   "text": "For decades, ads showed darker women losing the job, or the match, until a cream fixed them.",
+   "direction": "quiet anger, quicken to 'fixed'",
+   "speed": 1.06,
+   "emphasis": [
+    "fixed"
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "y2014",
+   "job": "build",
+   "text": "2014. India's ad watchdog says: stop showing dark skin as inferior.",
+   "spoken": "Twenty fourteen. India's ad watchdog says: stop showing dark skin as inferior.",
+   "speed": 1.05,
+   "pause": 0.65
+  },
+  {
+   "id": "y2020",
+   "job": "reveal",
+   "text": "2020. Fair becomes Glow.",
+   "spoken": "Twenty twenty. [0.2] Fair becomes Glow.",
+   "direction": "slow, a small win",
+   "speed": 0.92,
+   "emphasis": [
+    "Glow"
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "change",
+   "job": "turn",
+   "text": "The cream changed its name. Change the sentence too.",
+   "direction": "warm challenge",
+   "speed": 0.98,
+   "emphasis": [
+    "sentence"
+   ],
+   "pause": 0.35
+  },
+  {
+   "id": "ask1",
+   "job": "build",
+   "text": "Don't ask, does it make me look fair?",
+   "speed": 0.88,
+   "pause": 0.25
+  },
+  {
+   "id": "ask2",
+   "job": "land",
+   "text": "Ask, does it make my skin look clear, bright, even?",
+   "direction": "bright, each word lifted",
+   "speed": 0.95,
+   "emphasis": [
+    "clear",
+    "bright",
+    "even"
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "send",
+   "job": "build",
+   "text": "Send this to whoever still says, you'll look fairer in this.",
+   "direction": "playful call-out",
+   "speed": 0.94,
+   "pause": 0.25
+  },
+  {
+   "id": "q",
+   "job": "land",
+   "text": "What were you told about your colour?",
+   "direction": "intimate, open",
+   "speed": 0.86,
+   "pause": 0.2
+  }
+ ]
+}

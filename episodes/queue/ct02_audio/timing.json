@@ -1,0 +1,976 @@
+{
+ "duration": 56.995,
+ "format": "short",
+ "lang": "en-us",
+ "target_seconds": null,
+ "aligned": true,
+ "lines": [
+  {
+   "id": "hook",
+   "job": "turn",
+   "text": "One of India's first beauty creams never promised fair skin. So who did?",
+   "start": 0.1,
+   "end": 4.19,
+   "pause_after": 0.3,
+   "direction": "a secret, brisk, then a pointed question",
+   "heard": "One of India's first beauty creams never promised fair skin, so who did?",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "One",
+     "start": 0.1,
+     "end": 0.2
+    },
+    {
+     "w": "of",
+     "start": 0.2,
+     "end": 0.3
+    },
+    {
+     "w": "India's",
+     "start": 0.3,
+     "end": 0.78
+    },
+    {
+     "w": "first",
+     "start": 0.78,
+     "end": 1.04
+    },
+    {
+     "w": "beauty",
+     "start": 1.04,
+     "end": 1.38
+    },
+    {
+     "w": "creams",
+     "start": 1.38,
+     "end": 1.78
+    },
+    {
+     "w": "never",
+     "start": 1.78,
+     "end": 2.08
+    },
+    {
+     "w": "promised",
+     "start": 2.08,
+     "end": 2.52
+    },
+    {
+     "w": "fair",
+     "start": 2.52,
+     "end": 2.76
+    },
+    {
+     "w": "skin.",
+     "start": 2.76,
+     "end": 3.04
+    },
+    {
+     "w": "So",
+     "start": 3.56,
+     "end": 3.68
+    },
+    {
+     "w": "who",
+     "start": 3.68,
+     "end": 3.82
+    },
+    {
+     "w": "did?",
+     "start": 3.82,
+     "end": 4.02
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "job": "build",
+   "text": "Wear this, you'll look fairer. Who taught us that?",
+   "start": 4.49,
+   "end": 6.855,
+   "pause_after": 0.4,
+   "direction": "mimic the aunty, then drop to sincere",
+   "heard": "Wear this, you'll look fairer. Who taught us that?",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Wear",
+     "start": 4.49,
+     "end": 4.67
+    },
+    {
+     "w": "this,",
+     "start": 4.67,
+     "end": 4.91
+    },
+    {
+     "w": "you'll",
+     "start": 5.03,
+     "end": 5.17
+    },
+    {
+     "w": "look",
+     "start": 5.17,
+     "end": 5.29
+    },
+    {
+     "w": "fairer.",
+     "start": 5.29,
+     "end": 5.75
+    },
+    {
+     "w": "Who",
+     "start": 5.93,
+     "end": 6.09
+    },
+    {
+     "w": "taught",
+     "start": 6.09,
+     "end": 6.27
+    },
+    {
+     "w": "us",
+     "start": 6.27,
+     "end": 6.45
+    },
+    {
+     "w": "that?",
+     "start": 6.45,
+     "end": 6.65
+    }
+   ]
+  },
+  {
+   "id": "y1919",
+   "job": "setup",
+   "text": "1919. Bombay.",
+   "start": 7.255,
+   "end": 9.345,
+   "pause_after": 0.3,
+   "direction": "storyteller, slow",
+   "heard": "1919, Bombay.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Nineteen",
+     "start": 7.255,
+     "end": 7.899,
+     "est": true
+    },
+    {
+     "w": "nineteen.",
+     "start": 7.899,
+     "end": 8.615,
+     "est": true
+    },
+    {
+     "w": "Bombay.",
+     "start": 8.615,
+     "end": 9.235
+    }
+   ]
+  },
+  {
+   "id": "gift",
+   "job": "build",
+   "text": "A perfume-maker, Patanwala, gives Afghanistan's visiting king a jar of white cream.",
+   "start": 9.645,
+   "end": 14.575,
+   "pause_after": 0.65,
+   "direction": "brisk build",
+   "heard": "A perfume maker, Patanwala, gives Afghanistan's visiting king a jar of white cream.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "A",
+     "start": 9.645,
+     "end": 9.725
+    },
+    {
+     "w": "perfume-maker,",
+     "start": 9.725,
+     "end": 10.665,
+     "est": true
+    },
+    {
+     "w": "Patanwala,",
+     "start": 10.665,
+     "end": 11.305
+    },
+    {
+     "w": "gives",
+     "start": 11.685,
+     "end": 11.845
+    },
+    {
+     "w": "Afghanistan's",
+     "start": 11.845,
+     "end": 12.665
+    },
+    {
+     "w": "visiting",
+     "start": 12.665,
+     "end": 12.905
+    },
+    {
+     "w": "king",
+     "start": 12.905,
+     "end": 13.225
+    },
+    {
+     "w": "a",
+     "start": 13.225,
+     "end": 13.405
+    },
+    {
+     "w": "jar",
+     "start": 13.405,
+     "end": 13.645
+    },
+    {
+     "w": "of",
+     "start": 13.645,
+     "end": 13.865
+    },
+    {
+     "w": "white",
+     "start": 13.865,
+     "end": 14.085
+    },
+    {
+     "w": "cream.",
+     "start": 14.085,
+     "end": 14.405
+    }
+   ]
+  },
+  {
+   "id": "snow",
+   "job": "reveal",
+   "text": "The king says it looks like Afghan snow. That became its name.",
+   "start": 15.225,
+   "end": 18.715,
+   "pause_after": 0.45,
+   "direction": "smile in the voice, land 'Afghan snow'",
+   "heard": "The king says it looks like Afghan snow. That became its name.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "The",
+     "start": 15.225,
+     "end": 15.305
+    },
+    {
+     "w": "king",
+     "start": 15.305,
+     "end": 15.545
+    },
+    {
+     "w": "says",
+     "start": 15.545,
+     "end": 15.765
+    },
+    {
+     "w": "it",
+     "start": 15.765,
+     "end": 15.925
+    },
+    {
+     "w": "looks",
+     "start": 15.925,
+     "end": 16.085
+    },
+    {
+     "w": "like",
+     "start": 16.085,
+     "end": 16.305
+    },
+    {
+     "w": "Afghan",
+     "start": 16.305,
+     "end": 16.705
+    },
+    {
+     "w": "snow.",
+     "start": 16.705,
+     "end": 17.005
+    },
+    {
+     "w": "That",
+     "start": 17.545,
+     "end": 17.745
+    },
+    {
+     "w": "became",
+     "start": 17.745,
+     "end": 18.025
+    },
+    {
+     "w": "its",
+     "start": 18.025,
+     "end": 18.265
+    },
+    {
+     "w": "name.",
+     "start": 18.265,
+     "end": 18.525
+    }
+   ]
+  },
+  {
+   "id": "ads",
+   "job": "build",
+   "text": "Its old ads sold a moisturiser and make-up base.",
+   "start": 19.165,
+   "end": 22.07,
+   "pause_after": 0.25,
+   "direction": "",
+   "heard": "Its old ads sold a moisturizer and makeup base.",
+   "match": 0.974,
+   "words": [
+    {
+     "w": "Its",
+     "start": 19.165,
+     "end": 19.265
+    },
+    {
+     "w": "old",
+     "start": 19.265,
+     "end": 19.465
+    },
+    {
+     "w": "ads",
+     "start": 19.465,
+     "end": 19.785
+    },
+    {
+     "w": "sold",
+     "start": 19.785,
+     "end": 20.045
+    },
+    {
+     "w": "a",
+     "start": 20.045,
+     "end": 20.205
+    },
+    {
+     "w": "moisturiser",
+     "start": 20.205,
+     "end": 20.805
+    },
+    {
+     "w": "and",
+     "start": 20.805,
+     "end": 21.305
+    },
+    {
+     "w": "make-up",
+     "start": 21.305,
+     "end": 21.565
+    },
+    {
+     "w": "base.",
+     "start": 21.565,
+     "end": 21.885
+    }
+   ]
+  },
+  {
+   "id": "hardly",
+   "job": "land",
+   "text": "They hardly talked about skin colour.",
+   "start": 22.32,
+   "end": 24.085,
+   "pause_after": 0.7,
+   "direction": "dry, let it sit",
+   "heard": "They hardly talked about skin color.",
+   "match": 0.984,
+   "words": [
+    {
+     "w": "They",
+     "start": 22.32,
+     "end": 22.4
+    },
+    {
+     "w": "hardly",
+     "start": 22.4,
+     "end": 22.7
+    },
+    {
+     "w": "talked",
+     "start": 22.7,
+     "end": 23.02
+    },
+    {
+     "w": "about",
+     "start": 23.02,
+     "end": 23.26
+    },
+    {
+     "w": "skin",
+     "start": 23.26,
+     "end": 23.54
+    },
+    {
+     "w": "colour.",
+     "start": 23.54,
+     "end": 23.9
+    }
+   ]
+  },
+  {
+   "id": "y1975",
+   "job": "turn",
+   "text": "Then, 1975. Fair and Lovely launches.",
+   "start": 24.785,
+   "end": 28.615,
+   "pause_after": 0.4,
+   "direction": "darker, slower",
+   "heard": "Then, 1975, Fair and Lovely launches.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Then,",
+     "start": 24.785,
+     "end": 25.085
+    },
+    {
+     "w": "nineteen",
+     "start": 25.085,
+     "end": 25.868,
+     "est": true
+    },
+    {
+     "w": "seventy-five.",
+     "start": 25.868,
+     "end": 27.085,
+     "est": true
+    },
+    {
+     "w": "Fair",
+     "start": 27.085,
+     "end": 27.385
+    },
+    {
+     "w": "and",
+     "start": 27.385,
+     "end": 27.645
+    },
+    {
+     "w": "Lovely",
+     "start": 27.645,
+     "end": 27.905
+    },
+    {
+     "w": "launches.",
+     "start": 27.905,
+     "end": 28.285
+    }
+   ]
+  },
+  {
+   "id": "decades",
+   "job": "build",
+   "text": "For decades, ads showed darker women losing the job, or the match, until a cream fixed them.",
+   "start": 29.015,
+   "end": 34.32,
+   "pause_after": 0.45,
+   "direction": "quiet anger, quicken to 'fixed'",
+   "heard": "For decades, ads showed darker women losing the job or the match until a cream fixed them.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "For",
+     "start": 29.015,
+     "end": 29.115
+    },
+    {
+     "w": "decades,",
+     "start": 29.115,
+     "end": 29.535
+    },
+    {
+     "w": "ads",
+     "start": 29.935,
+     "end": 30.175
+    },
+    {
+     "w": "showed",
+     "start": 30.175,
+     "end": 30.435
+    },
+    {
+     "w": "darker",
+     "start": 30.435,
+     "end": 30.755
+    },
+    {
+     "w": "women",
+     "start": 30.755,
+     "end": 31.055
+    },
+    {
+     "w": "losing",
+     "start": 31.055,
+     "end": 31.395
+    },
+    {
+     "w": "the",
+     "start": 31.395,
+     "end": 31.575
+    },
+    {
+     "w": "job,",
+     "start": 31.575,
+     "end": 31.915
+    },
+    {
+     "w": "or",
+     "start": 31.915,
+     "end": 32.235
+    },
+    {
+     "w": "the",
+     "start": 32.235,
+     "end": 32.335
+    },
+    {
+     "w": "match,",
+     "start": 32.335,
+     "end": 32.695
+    },
+    {
+     "w": "until",
+     "start": 32.695,
+     "end": 33.255
+    },
+    {
+     "w": "a",
+     "start": 33.255,
+     "end": 33.415
+    },
+    {
+     "w": "cream",
+     "start": 33.415,
+     "end": 33.695
+    },
+    {
+     "w": "fixed",
+     "start": 33.695,
+     "end": 33.975
+    },
+    {
+     "w": "them.",
+     "start": 33.975,
+     "end": 34.235
+    }
+   ]
+  },
+  {
+   "id": "y2014",
+   "job": "build",
+   "text": "2014. India's ad watchdog says: stop showing dark skin as inferior.",
+   "start": 34.77,
+   "end": 39.745,
+   "pause_after": 0.65,
+   "direction": "",
+   "heard": "2014, India's ad watchdog says, stop showing dark skin as inferior.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Twenty",
+     "start": 34.77,
+     "end": 35.206,
+     "est": true
+    },
+    {
+     "w": "fourteen.",
+     "start": 35.206,
+     "end": 35.83,
+     "est": true
+    },
+    {
+     "w": "India's",
+     "start": 35.83,
+     "end": 36.29
+    },
+    {
+     "w": "ad",
+     "start": 36.29,
+     "end": 36.49
+    },
+    {
+     "w": "watchdog",
+     "start": 36.49,
+     "end": 36.97
+    },
+    {
+     "w": "says:",
+     "start": 36.97,
+     "end": 37.27
+    },
+    {
+     "w": "stop",
+     "start": 37.61,
+     "end": 37.87
+    },
+    {
+     "w": "showing",
+     "start": 37.87,
+     "end": 38.21
+    },
+    {
+     "w": "dark",
+     "start": 38.21,
+     "end": 38.49
+    },
+    {
+     "w": "skin",
+     "start": 38.49,
+     "end": 38.81
+    },
+    {
+     "w": "as",
+     "start": 38.81,
+     "end": 39.11
+    },
+    {
+     "w": "inferior.",
+     "start": 39.11,
+     "end": 39.45
+    }
+   ]
+  },
+  {
+   "id": "y2020",
+   "job": "reveal",
+   "text": "2020. Fair becomes Glow.",
+   "start": 40.395,
+   "end": 42.64,
+   "pause_after": 0.6,
+   "direction": "slow, a small win",
+   "heard": "2020. Fair Becomes Glow.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Twenty",
+     "start": 40.395,
+     "end": 40.88,
+     "est": true
+    },
+    {
+     "w": "twenty.",
+     "start": 40.88,
+     "end": 41.435,
+     "est": true
+    },
+    {
+     "w": "Fair",
+     "start": 41.435,
+     "end": 41.735
+    },
+    {
+     "w": "becomes",
+     "start": 41.735,
+     "end": 42.075
+    },
+    {
+     "w": "Glow.",
+     "start": 42.075,
+     "end": 42.495
+    }
+   ]
+  },
+  {
+   "id": "change",
+   "job": "turn",
+   "text": "The cream changed its name. Change the sentence too.",
+   "start": 43.24,
+   "end": 46.035,
+   "pause_after": 0.35,
+   "direction": "warm challenge",
+   "heard": "The cream changed its name, changed the sentence, too.",
+   "match": 0.988,
+   "words": [
+    {
+     "w": "The",
+     "start": 43.24,
+     "end": 43.32
+    },
+    {
+     "w": "cream",
+     "start": 43.32,
+     "end": 43.54
+    },
+    {
+     "w": "changed",
+     "start": 43.54,
+     "end": 43.92
+    },
+    {
+     "w": "its",
+     "start": 43.92,
+     "end": 44.1
+    },
+    {
+     "w": "name.",
+     "start": 44.1,
+     "end": 44.36
+    },
+    {
+     "w": "Change",
+     "start": 44.72,
+     "end": 45.02
+    },
+    {
+     "w": "the",
+     "start": 45.02,
+     "end": 45.18
+    },
+    {
+     "w": "sentence",
+     "start": 45.18,
+     "end": 45.46
+    },
+    {
+     "w": "too.",
+     "start": 45.68,
+     "end": 45.8
+    }
+   ]
+  },
+  {
+   "id": "ask1",
+   "job": "build",
+   "text": "Don't ask, does it make me look fair?",
+   "start": 46.385,
+   "end": 48.27,
+   "pause_after": 0.25,
+   "direction": "",
+   "heard": "Don't ask, does it make me look fair?",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Don't",
+     "start": 46.385,
+     "end": 46.665
+    },
+    {
+     "w": "ask,",
+     "start": 46.665,
+     "end": 46.945
+    },
+    {
+     "w": "does",
+     "start": 47.125,
+     "end": 47.285
+    },
+    {
+     "w": "it",
+     "start": 47.285,
+     "end": 47.385
+    },
+    {
+     "w": "make",
+     "start": 47.385,
+     "end": 47.525
+    },
+    {
+     "w": "me",
+     "start": 47.525,
+     "end": 47.625
+    },
+    {
+     "w": "look",
+     "start": 47.625,
+     "end": 47.805
+    },
+    {
+     "w": "fair?",
+     "start": 47.805,
+     "end": 48.045
+    }
+   ]
+  },
+  {
+   "id": "ask2",
+   "job": "land",
+   "text": "Ask, does it make my skin look clear, bright, even?",
+   "start": 48.52,
+   "end": 51.325,
+   "pause_after": 0.45,
+   "direction": "bright, each word lifted",
+   "heard": "Ask, does it make my skin look clear, bright even?",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Ask,",
+     "start": 48.52,
+     "end": 48.82
+    },
+    {
+     "w": "does",
+     "start": 49.0,
+     "end": 49.1
+    },
+    {
+     "w": "it",
+     "start": 49.1,
+     "end": 49.2
+    },
+    {
+     "w": "make",
+     "start": 49.2,
+     "end": 49.34
+    },
+    {
+     "w": "my",
+     "start": 49.34,
+     "end": 49.46
+    },
+    {
+     "w": "skin",
+     "start": 49.46,
+     "end": 49.72
+    },
+    {
+     "w": "look",
+     "start": 49.72,
+     "end": 49.94
+    },
+    {
+     "w": "clear,",
+     "start": 49.94,
+     "end": 50.26
+    },
+    {
+     "w": "bright,",
+     "start": 50.48,
+     "end": 50.68
+    },
+    {
+     "w": "even?",
+     "start": 50.68,
+     "end": 51.1
+    }
+   ]
+  },
+  {
+   "id": "send",
+   "job": "build",
+   "text": "Send this to whoever still says, you'll look fairer in this.",
+   "start": 51.775,
+   "end": 54.64,
+   "pause_after": 0.25,
+   "direction": "playful call-out",
+   "heard": "Send this to whoever still says, you'll look fairer in this.",
+   "match": 1.0,
+   "words": [
+    {
+     "w": "Send",
+     "start": 51.775,
+     "end": 51.975
+    },
+    {
+     "w": "this",
+     "start": 51.975,
+     "end": 52.175
+    },
+    {
+     "w": "to",
+     "start": 52.175,
+     "end": 52.335
+    },
+    {
+     "w": "whoever",
+     "start": 52.335,
+     "end": 52.515
+    },
+    {
+     "w": "still",
+     "start": 52.515,
+     "end": 52.815
+    },
+    {
+     "w": "says,",
+     "start": 52.815,
+     "end": 53.155
+    },
+    {
+     "w": "you'll",
+     "start": 53.455,
+     "end": 53.715
+    },
+    {
+     "w": "look",
+     "start": 53.715,
+     "end": 53.835
+    },
+    {
+     "w": "fairer",
+     "start": 53.835,
+     "end": 54.235
+    },
+    {
+     "w": "in",
+     "start": 54.235,
+     "end": 54.315
+    },
+    {
+     "w": "this.",
+     "start": 54.315,
+     "end": 54.495
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "job": "land",
+   "text": "What were you told about your colour?",
+   "start": 54.89,
+   "end": 56.395,
+   "pause_after": 0.6,
+   "direction": "intimate, open",
+   "heard": "What were you told about your color?",
+   "match": 0.983,
+   "words": [
+    {
+     "w": "What",
+     "start": 54.89,
+     "end": 55.03
+    },
+    {
+     "w": "were",
+     "start": 55.03,
+     "end": 55.13
+    },
+    {
+     "w": "you",
+     "start": 55.13,
+     "end": 55.23
+    },
+    {
+     "w": "told",
+     "start": 55.23,
+     "end": 55.45
+    },
+    {
+     "w": "about",
+     "start": 55.45,
+     "end": 55.69
+    },
+    {
+     "w": "your",
+     "start": 55.69,
+     "end": 55.87
+    },
+    {
+     "w": "colour?",
+     "start": 55.87,
+     "end": 56.15
+    }
+   ]
+  }
+ ]
+}

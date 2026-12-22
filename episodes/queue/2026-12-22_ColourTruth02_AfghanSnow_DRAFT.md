@@ -1,7 +1,7 @@
 # Colour Truth #2 (22-3): "The cream that never promised fair skin": DRAFT for Divya's approval
 Status: DRAFT. Topic not yet approved on the review board; built per the 22 Dec plan (flex slot) so she can judge the real thing.
-Files (not in git): /home/user/hueandhem/HueHem_ColourTruth02_AfghanSnow_DRAFT.mp4 (52.8 s, 1080x1920, -14 LUFS), cover /home/user/hueandhem/HueHem_ColourTruth02_Cover.jpg
-Cast v2 Tia (8 expressions), Kokoro af_heart voice (free), no third-party images.
+Files (not in git): v2 /home/user/hueandhem/HueHem_ColourTruth02_AfghanSnow_v2.mp4 (57.0 s, 1080x1920, -14.2 LUFS); v1 _DRAFT.mp4 superseded, cover /home/user/hueandhem/HueHem_ColourTruth02_Cover.jpg
+Cast v2 Tia (8 expressions), Kokoro af_heart voice (free). v2 (Divya, 22 Dec: add real reference images): two Library of Congress photos, both "no known restrictions on publication": Bombay street c. 1915-22 (Bain News Service, loc.gov/pictures/item/2014680360) and real cream jars, 1921 (C.L. Hamilton Co., loc.gov/pictures/item/90707501). Credits on screen; add to caption. Wikimedia/Openverse were rate-limiting (429). Amanullah photo skipped (rights not evaluated).
 Shape: hook → why care → 1919 root story → 1975 turn → 2014/2020 re-hook → payoff sentence swap → send line → comment question.
 
 ## Copy-paste caption
@@ -9,7 +9,8 @@ One of India's first beauty creams never promised fair skin. So who did? 🤔
 1919, Bombay: Afghan Snow, named after a remark by Afghanistan's visiting king, sold as a moisturiser and make-up base. Its old ads hardly talked about skin colour.
 1975: Fair & Lovely launches, and for decades ads show darker women losing the job or the match until a cream "fixes" them. 2014: ASCI says ads must not show dark skin as inferior. 2020: Fair becomes Glow.
 The cream changed its name. Change the sentence too: don't ask "does it make me look fair?" Ask "does it make my skin look clear, bright, even?"
-Send this to the person who still says "you'll look fairer in this" 👀 What were YOU told about your colour?
+Send this to whoever still says "you'll look fairer in this" 👀 What were YOU told about your colour?
+Photos: Library of Congress (Bain News Service; C.L. Hamilton Co., 1921)
 #colourism #darkisbeautiful #indianskintone #colouranalysis #huehem
 
 ## Gate (§9)
@@ -22,3 +23,8 @@ Send this to the person who still says "you'll look fairer in this" 👀 What we
 - ASCI 2014 guidelines: no ads showing darker skin as inferior: Business Standard; indiantelevision.com.
 - Rename to Glow & Lovely announced 25 Jun 2020: NPR, Fortune (25 Jun 2020).
 - Market size dropped: sources range ₹3,000-10,000 crore by definition and year.
+
+## Audio director (v2, cinematic-audio-director)
+Directed performance.json (job, speed, emphasis, pause per line) → narrate.py (Kokoro af_heart, Whisper-aligned) → pacing_qa before picture → every shot and beat driven by timing.json → mix.py cue sheet (music drops out on "hardly" and "ask2"; stamps, whooshes, sparkles on words).
+Final check: 0 FAIL, 1 WARN. WARN "rushed lines" (why, ask1, send, q): short call-out/mimic lines, quick on purpose; slowing them pushes past 57 s. Measured: 194 wpm, pace variation 23%, pause variation 35%, voice 16 dB over music, -14.2 LUFS, -1.7 dBTP, sync +0 ms. Needs one listen on a phone.
+Length 57 s (playbook case file 35-55): 2 s over.
