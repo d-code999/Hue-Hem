@@ -17,7 +17,8 @@ Runs nightly at 11:13 pm IST and prepares TOMORROW's posts. Divya approves in th
 0. Run `bash tools/setup_free_tools.sh` (free tools: `tools/CATALOG.md`). Publishing and timing rules: `brief/PUBLISHING.md`. If vidIQ fails or the daily cap is hit, deliver the manual publish pack described there.
 1. Load the skill `video-taste` first and follow it. It holds the brand, taste log, quality bar and caption rule.
 2. Third-party skills to use: ig-reel (hooks + hookscore.py), ig-caption, ig-carousel, ig-viral, ig-human (de-slop every caption), marketing-psychology.
-3. Read `bots/ig_calendar.md` and `bots/ig_log.md`. Pick tomorrow's row; skip topics already in the log.
+3. Make every reel with `cinematic-storytelling-director` (installed by step 0). It keeps the Pinny pipeline below as its engine. Voice pacing and sound go through `cinematic-audio-director`; put its pacing report in the pack. Nobody is there at night, so decide its stops B and C yourself and log why.
+4. Read `bots/ig_calendar.md` and `bots/ig_log.md`. Pick tomorrow's row; skip topics already in the log.
 
 ## Make the reel (Pinny pipeline, `pipelines/pinny_reel/`)
 1. Script 70-90 s: a hook that challenges, context explained simply (like to a 5-year-old), a real source, a pause, then the punchline.

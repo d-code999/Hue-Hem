@@ -14,7 +14,8 @@
 ## Skills already available
 - **In this repo:**
   - `skill/video-taste`, `skill/youtube-showrunner`, `skill/studio-head`
-  - about 80 third-party skills in `skill/third_party/`: hyperframes, framejam, remocn, ffmpeg-skill, media-use, reverse-any-video, ig-*, marketing.
+  - `skill/cinematic-storytelling-director` and `skill/cinematic-audio-director` (22 Dec): used for every video
+  - about 90 third-party skills in `skill/third_party/`: hyperframes, framejam, remocn, ffmpeg-skill, media-use, reverse-any-video, ig-*, marketing.
 - **Installed in Claude:**
   - remotion-*, gsap-*, cinematic-film, video-taste
   - social-media-skills (youtube-long-form, youtube-shorts, thumbnail-design, viral-reverse-engineering, trend-jacking, hook-writer and more)

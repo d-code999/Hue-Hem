@@ -1,0 +1,18 @@
+{
+ "music": {"file": "sounds/bed.wav", "under_voice_db": 16, "duck_db": 8, "fade_in": 2.0, "fade_out": 2.5,
+  "cues": [
+   {"at": "l05.end+0.1", "do": "out", "fade": 0.12},
+   {"at": "l07.start-0.5", "do": "in", "fade": 1.2},
+   {"at": "l09.start", "do": "level", "db": -4, "fade": 0.8},
+   {"at": "l10.end-0.2", "do": "out", "fade": 0.4},
+   {"at": "l11:That-0.5", "do": "in", "fade": 1.0}
+  ]},
+ "sfx": [
+  {"file": "sounds/tick.wav", "at": "l02.end+0.45", "under_voice_db": 8},
+  {"file": "sounds/tick.wav", "at": "l05.end+0.45", "under_voice_db": 6},
+  {"file": "sounds/thud.wav", "at": "l06:no", "under_voice_db": 7},
+  {"file": "sounds/tick.wav", "at": "l06.end+0.6", "under_voice_db": 10},
+  {"file": "sounds/bell.wav", "at": "l11:grudge+0.35", "under_voice_db": 9}
+ ],
+ "target_lufs": -14, "true_peak": -1.5
+}

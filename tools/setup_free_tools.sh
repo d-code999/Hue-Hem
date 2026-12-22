@@ -24,5 +24,7 @@ fi
 if [ "${WITH_HEAVY:-0}" = "1" ]; then
   pip install -q whisperx demucs >/dev/null 2>&1 && log "whisperx+demucs ok" || log "whisperx/demucs FAILED"
 fi
+bash "$(dirname "$0")/install_studio_skills.sh" || log "studio skills FAILED"
+bash "$(dirname "$0")/../skill/cinematic-audio-director/scripts/setup.sh" >/dev/null 2>&1 && log "✓ narration voice (Kokoro, offline)" || log "✗ narration voice: run skill/cinematic-audio-director/scripts/setup.sh to see why"
 for c in yt-dlp scenedetect auto-editor youtube-comment-downloader manim; do command -v $c >/dev/null && log "✓ $c" || log "✗ $c"; done
 python3 -c "import trendspyg, faster_whisper, rembg" 2>/dev/null && log "✓ trendspyg faster_whisper rembg" || log "✗ a python import failed"

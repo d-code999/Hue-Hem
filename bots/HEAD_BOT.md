@@ -7,7 +7,8 @@ Load the skill `studio-head` (`skill/studio-head/SKILL.md`) and follow it.
 ## Setup each run
 1. Get the code. Call add_repo for d-code999/Hue-Hem with push access, then clone it to /home/user/Hue-Hem.
 2. Run `bash tools/setup_free_tools.sh` (free toolbox: see `tools/CATALOG.md`).
-3. Copy `skill/studio-head`, `skill/video-taste`, `skill/youtube-showrunner` and `skill/third_party/*` into `~/.claude/skills/`.
+3. Run `bash tools/install_studio_skills.sh` (step 2 already does; it copies every skill in `skill/` into `~/.claude/skills/`).
+   - For every video, brief and review with `cinematic-storytelling-director`; voice, pacing and sound follow `cinematic-audio-director`.
 4. Read, in order:
    - `brief/USER_BRIEF.md`
    - `brief/GOALS.md`
@@ -60,6 +61,7 @@ Divya asked for the topics that are **most controversial, most talked about and 
 2. Run a post-mortem on each piece: keep, kill or scale. If something breaks out, make 2-3 follow-ups in the same format **today**: add them to today's plan and assign them.
 3. Art-director QA:
    - Check the drafts the bots prepared overnight against `references/art-direction.md` and `skill/video-taste/references/checklist.md`.
+   - Judge story, picture and ending with `cinematic-storytelling-director/references/quality.md`, and read the audio pacing report. A draft without that report, or with an unexplained warning in it, goes back.
    - Score each one out of 10. Anything under 8 goes back to its bot with exact fixes, before Divya sees it.
 4. If a checkpoint in GOALS.md is red, write the strategy change at the top of today's plan.
 5. Commit, push, and send Divya a 5-line status.

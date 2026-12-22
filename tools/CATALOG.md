@@ -16,6 +16,8 @@ Every bot runs it at the start of its session. Checked 16-17 Dec 2026 (versions 
 | demucs (heavy) | MIT | 4.1.0 | Separates voice from music and noise to clean recordings. | YT bot |
 | **Manim Community** | MIT | 0.22.1, Oct 2026 | Precise animated diagrams, maps, counters and data for documentary explainers. Installed in a venv at /opt/manim. | Both bots |
 | Kokoro / Chatterbox / Piper | Apache / MIT / MIT | already in pipelines | Free AI voices (Hindi via Kokoro). | Both bots |
+| **cinematic-audio-director** (ours) | free parts only | 22 Dec 2026 | Directed narration, pauses, word timings, music ducking, mastering and the audio pacing check. | Both bots |
+| edge-tts | LGPL-3.0 | 7.4.2 | Optional extra voices. Free, but unofficial, and sends the script to Microsoft; Kokoro comes first. | Optional |
 | Remotion | Free for individuals and small teams (own licence) | 4.0.550 | Code-driven motion graphics; Remotion skills are installed. | Both bots |
 | Motion Canvas | MIT | 3.17 (Dec 2024, slower updates) | Alternative code animation engine. Use only if Remotion can't do a shot. | Optional |
 

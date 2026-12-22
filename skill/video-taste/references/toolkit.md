@@ -23,7 +23,7 @@ core tools. Otherwise reinstall with the command given.
 - **Chatterbox** (`~/.bkp/tts`, py3.11): `ChatterboxTTS.from_pretrained(device="cpu").generate(txt, exaggeration=, cfg_weight=)`.
   Pinny uses the default male voice, which she approved. Shape emotion with exaggeration (0.3 calm to 0.8 big), plus
   rubberband pitch and tempo per character, EQ, and a short echo for a "voice from above".
-- **Kokoro** (`~/.bkp/py`): quick, light English voices.
+- **Kokoro** (`~/.bkp/py`): quick, light English and Hindi voices. Drive it with `cinematic-audio-director/scripts/narrate.py` for directed pauses and word timings.
 - **Seed-VC** (`~/.bkp/vc`, `~/.bkp/seed-vc`): converts *her acted Hindi recording* into each character's voice while
   keeping her emotion and timing. This is the best route for parenting dialogue.
 - **Indic Parler-TTS** (`~/.bkp/parler`): good Hindi TTS, but gated. It needs her Hugging Face account and a token (ask with

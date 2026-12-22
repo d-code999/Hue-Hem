@@ -1,0 +1,113 @@
+{
+ "title": "The city that refused the time",
+ "lang": "en-gb",
+ "engine": "kokoro",
+ "voice": "bm_george",
+ "speed": 0.96,
+ "format": "long",
+ "target_seconds": 46,
+ "lead": 0.6,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "l01",
+   "job": "turn",
+   "text": "For more than forty years, Bombay was 39 minutes late.",
+   "direction": "matter of fact, a secret being shared",
+   "speed": 0.95,
+   "emphasis": [
+    "thirty-nine"
+   ],
+   "spoken": "For more than forty years, Bombay was thirty-nine minutes late.",
+   "pause": 1.0
+  },
+  {
+   "id": "l02",
+   "job": "reveal",
+   "text": "On purpose.",
+   "direction": "dry, lower, let it sit",
+   "speed": 0.85,
+   "pitch": -0.6,
+   "pause": 1.3
+  },
+  {
+   "id": "l03",
+   "job": "setup",
+   "text": "On the first of January, 1906, British India got one official time.",
+   "spoken": "On the first of January, nineteen oh six, British India got one official time.",
+   "direction": "plain, storytelling",
+   "speed": 1.0
+  },
+  {
+   "id": "l04",
+   "job": "build",
+   "text": "One clock for the trains, the telegraph, the whole country.",
+   "direction": "quicker, tidy, almost cheerful",
+   "speed": 1.1,
+   "pause": 0.25
+  },
+  {
+   "id": "l05",
+   "job": "turn",
+   "text": "Bombay looked at that clock...",
+   "direction": "slow down, eyebrow up",
+   "speed": 0.92,
+   "pause": 0.95
+  },
+  {
+   "id": "l06",
+   "job": "reveal",
+   "text": "and said no.",
+   "direction": "quiet, flat, no music",
+   "speed": 0.82,
+   "pitch": -0.8,
+   "gain": -0.5,
+   "pause": 1.2
+  },
+  {
+   "id": "l07",
+   "job": "build",
+   "text": "Its leaders argued that nobody had asked the people.",
+   "direction": "building, forward",
+   "speed": 1.06
+  },
+  {
+   "id": "l08",
+   "job": "build",
+   "text": "So the old time stayed.",
+   "direction": "steady",
+   "speed": 1.0,
+   "pause": 0.35
+  },
+  {
+   "id": "l09",
+   "job": "turn",
+   "text": "The British left. The clocks still disagreed.",
+   "spoken": "The British left. [0.45] The clocks still disagreed.",
+   "direction": "slower, weight on left",
+   "speed": 0.92,
+   "emphasis": [
+    "left"
+   ],
+   "pause": 1.0
+  },
+  {
+   "id": "l10",
+   "job": "reveal",
+   "text": "Bombay Time lasted into the 1950s.",
+   "spoken": "Bombay Time lasted into the nineteen fifties.",
+   "direction": "clear, unhurried",
+   "speed": 0.9,
+   "pause": 1.1
+  },
+  {
+   "id": "l11",
+   "job": "land",
+   "text": "39 minutes. That is how long a city can hold a grudge.",
+   "spoken": "Thirty-nine minutes. [0.6] That is how long a city can hold a grudge.",
+   "direction": "warm, amused, settle on the last word",
+   "speed": 0.9,
+   "pitch": -0.4
+  }
+ ]
+}

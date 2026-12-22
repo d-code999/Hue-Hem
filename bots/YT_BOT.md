@@ -20,6 +20,7 @@ Runs nightly at 11:41 pm IST and prepares TOMORROW's two uploads. Divya approves
 0. Run `bash tools/setup_free_tools.sh` (free tools: `tools/CATALOG.md`). Publishing and timing rules: `brief/PUBLISHING.md`. If vidIQ fails or the daily cap is hit, deliver the manual publish pack described there.
 1. Load the skill `video-taste` (brands.md: tone, cast, Hindi rules). Also use the cinematic-film skill and youtube-shorts / youtube-long-form if available.
 2. Read `bots/yt_calendar.md` and `bots/yt_log.md`. Pick the next unmade episode.
+3. Make every film with `cinematic-storytelling-director` (installed by step 0). It keeps the pipelines below as its engines. Voice, pacing and sound go through `cinematic-audio-director`; put its pacing report in the pack. Nobody is there at night, so decide its stops B and C yourself and log why.
 
 ## Long episode (3-6 min, Hindi, 16:9)
 1. Use the finished episode in `episodes/queue/` if one is there.

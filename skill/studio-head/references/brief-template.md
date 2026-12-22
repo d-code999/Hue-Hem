@@ -8,6 +8,8 @@
 - Audience and the named "send to" person:
 - Hooks (3, scored; ★ marks the pick):
 - Structure: hook → context → turn/pause → payoff → CTA (timings in seconds)
+- Story (cinematic-storytelling-director): "It's about ___, but ___, so ___"; the question; the turn; the last line; the one visual idea
+- Voice direction and where the silence falls (cinematic-audio-director):
 - Look (from art-direction.md) + references:
 - Music/sound:
 - Packaging:

@@ -44,6 +44,8 @@ Read before you plan:
 
 ## Workflow (gates in bold need her yes)
 
+For any full video, `cinematic-storytelling-director` runs this workflow in detail and `cinematic-audio-director` runs steps 3 and 5. The rules on this page still win.
+
 1. Brief: the channel, the format (Reel ≤90 s, Short ≤60 s, long-form), the goal and the one feeling the viewer should leave with.
 2. Script with a beat table: line, speaker, emotion, face, gesture, pause before and after, sound cue, on-screen text.
    **Show it to her** when the piece is new; reuse the format for daily series without asking.

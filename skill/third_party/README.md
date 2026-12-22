@@ -3,3 +3,14 @@ Third-party Claude skills (MIT licensed), reviewed and installed 16 Dec 2026:
 - coreyhaines31/marketingskills: 53 marketing skills (social, content-strategy, copywriting, marketing-psychology, influencer-marketing, launch ...)
 - Remocn/remocn plugin skills, renamed remocn, remocn-add, remocn-setup, remocn-video, remocn-changelog to avoid name clashes
 Install: cp -r skill/third_party/* ~/.claude/skills/
+
+Added 22 Dec 2026 for the two director skills. Each was read in full (instructions, scripts, network calls, hidden characters) before copying; no install script was run. SkillSpector has not been run on them.
+| Skill | From (commit) | Licence | Changed here |
+|---|---|---|---|
+| video-director, scriptwriting, voice-direction, sound-design | salomonMuriel/media-production-skills (6ba4284) | MIT | description narrowed, studio note added |
+| storyboard | Chefy3x/storyboard-skill (b99722c) | MIT | same |
+| brainkit-story, brainkit-voice | novincode/brainkit (f5e6a4b) | MIT | same |
+| audio-ducking | vidmoat/skills (ec2c2a9), Buzz Innovations Ltd and Vidmoat Skills contributors | text CC BY 4.0, scripts Apache 2.0 | studio note added |
+
+`voice-direction`'s recording scripts and `video-director/scripts/media_judge.py` call paid services. They do nothing without a key; don't run them without Divya's yes.
+Left out: image-generation (paid only), the rest of Vidmoat (needs its editor), Motion Studio (duplicates Remotion, its installer deletes an existing copy, prefers ElevenLabs), Video Gaga (ideas used, nothing copied), Piper (Kokoro already covers offline voices).

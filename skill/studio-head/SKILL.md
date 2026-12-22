@@ -15,6 +15,7 @@ Read `brief/USER_BRIEF.md` and `brief/GOALS.md` first, every time.
 3. **Platform-native.** YouTube and Instagram reward different things (`references/platform-playbook.md`). Adapt every idea for each platform; never cross-post as-is.
 4. **Scale winners fast, kill losers fast.** A piece at 3x our median in 24 h gets 2-3 follow-ups within 24 h. A format that misses twice is paused.
 5. **Taste is a gate.** Nothing ships below 8/10 on the art-direction checklist. Divya's taste rules (`skill/video-taste`) beat generic advice.
+6. **Every video goes through the directors.** Brief, make and review with `cinematic-storytelling-director`; voice, pacing and sound with `cinematic-audio-director`.
 
 ## References
 | File | Use it for |
