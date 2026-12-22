@@ -30,7 +30,9 @@ If 1 or 2 is missing, don't write yet.
 | Proof | the number, now that they want one | "I'm not the only one." |
 | Laugh | the character is caught too | relief |
 | Way out | the question to ask | control again |
-| Last line | makes the first line mean something new | sends it |
+| Send | name a type of person and what they do, not "she's also looking" | "I know exactly who" |
+| Last line | makes the first line mean something new | "Oh." |
+| Dare | challenge them, and build them up ("You don't follow the trend. You are the trend.") | walks taller, sends it |
 
 **Feeling first, number second.** A statistic before the sting is homework; after it, it's evidence.
 
@@ -42,6 +44,9 @@ If 1 or 2 is missing, don't write yet.
 - **Say loaded words once, at the right moment.** Trap, bait, behind. Used twice they turn into noise.
 - **Give the hard line silence**, about 0.6 s after it, with the music out.
 - **Every "and then" is a hole.** Join beats with "but" or "so". If a beat only adds information, cut it or make it an on-screen label. That is what kills the middle.
+
+## Give the big number a bridge
+One number per film gets this; the rest are labels. Say, in order: **who** ("Zara shoppers walked in"), **the number**, a one-word **gasp** and silence, **the comparison** ("the average shop got three or four"), **what it means in a normal week** ("a trip every three weeks"), **why it's alarming** ("nobody runs out of clothes every three weeks"). Only then the joke. Test: a viewer who heard only this part can explain the number to a friend.
 
 ## Make it seen and heard
 - The face changes on the feeling word, not after it.

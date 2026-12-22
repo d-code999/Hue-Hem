@@ -152,14 +152,25 @@
   {
    "id": "visits",
    "job": "reveal",
-   "text": "One report counted. Seventeen visits a year.",
-   "speed": 0.95,
-   "pitch": 0,
-   "pause": 0.22,
+   "text": "One report found Zara shoppers walked in seventeen times a year.",
+   "speed": 0.931,
+   "pitch": -0.1,
+   "pause": 0.45,
    "emphasis": [
-    "Seventeen"
+    "seventeen"
    ],
-   "direction": "can't believe it"
+   "direction": "reading it, slowing down, eyes widening on seventeen"
+  },
+  {
+   "id": "seventeen",
+   "job": "reveal",
+   "text": "Seventeen!",
+   "speed": 0.817,
+   "pitch": 0.5,
+   "pause": 0.55,
+   "emphasis": [],
+   "direction": "the gasp: oh my god",
+   "gain": -0.8
   },
   {
    "id": "avg",
@@ -167,32 +178,35 @@
    "text": "The average shop got three or four.",
    "speed": 0.92,
    "pitch": 0,
-   "pause": 0.34,
+   "pause": 0.38,
    "emphasis": [
     "average"
    ],
    "direction": "flat comparison"
   },
   {
-   "id": "look",
-   "job": "setup",
-   "text": "I was just looking.",
-   "speed": 1.026,
-   "pitch": 0.6,
-   "pause": 0.62,
-   "emphasis": [],
-   "direction": "too quick, fake innocent"
+   "id": "nobody",
+   "job": "reveal",
+   "text": "That's every three weeks. Nobody runs out of clothes that fast.",
+   "speed": 0.902,
+   "pitch": -0.3,
+   "pause": 0.5,
+   "emphasis": [
+    "Nobody"
+   ],
+   "direction": "doing the sum out loud, then the penny drops"
   },
   {
-   "id": "seventeen",
-   "job": "land",
-   "text": "Seventeen times.",
-   "speed": 0.836,
-   "pitch": -0.6,
-   "pause": 0.5,
-   "emphasis": [],
-   "direction": "deadpan, caught",
-   "gain": -0.8
+   "id": "look",
+   "job": "setup",
+   "text": "And every time, I was just looking.",
+   "speed": 0.931,
+   "pitch": 0.3,
+   "pause": 0.62,
+   "emphasis": [
+    "just"
+   ],
+   "direction": "small guilty voice"
   },
   {
    "id": "ask",
@@ -221,14 +235,14 @@
   {
    "id": "send",
    "job": "build",
-   "text": "I'm sending that to my sister. She's just looking right now.",
-   "speed": 1.048,
+   "text": "I'm sending this to my sister. She's crazy about Zara.",
+   "speed": 1.009,
    "pitch": 0.3,
-   "pause": 0.32,
+   "pause": 0.36,
    "emphasis": [
-    "sister"
+    "crazy"
    ],
-   "direction": "mock worry"
+   "direction": "fond, worried"
   },
   {
    "id": "hardly",
@@ -248,11 +262,47 @@
    "text": "You walk into one.",
    "speed": 0.792,
    "pitch": -0.4,
-   "pause": 0.1,
+   "pause": 0.5,
    "emphasis": [
     "into"
    ],
    "direction": "dry, settles"
+  },
+  {
+   "id": "next",
+   "job": "turn",
+   "text": "Next time, don't let Zara outsmart you.",
+   "speed": 0.931,
+   "pitch": 0,
+   "pause": 0.32,
+   "emphasis": [
+    "outsmart"
+   ],
+   "direction": "chin up, a dare"
+  },
+  {
+   "id": "follow",
+   "job": "build",
+   "text": "You don't follow the trend.",
+   "speed": 0.836,
+   "pitch": 0.1,
+   "pause": 0.28,
+   "emphasis": [
+    "follow"
+   ],
+   "direction": "steady, proud"
+  },
+  {
+   "id": "are",
+   "job": "land",
+   "text": "You are the trend.",
+   "speed": 0.76,
+   "pitch": -0.2,
+   "pause": 0.1,
+   "emphasis": [
+    "are"
+   ],
+   "direction": "slow, certain, a smile"
   }
  ]
 }

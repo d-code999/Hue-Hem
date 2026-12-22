@@ -86,6 +86,9 @@ seem to disagree, follow the quote.
 - Daily Hue & Hem routine: top viral Instagram trends (India and USA), then one animated-character reel on that trend.
 
 ## Feedback log (append new entries at the top)
+- 22 Dec 2026 (Zara v3): "What 17 times? Who is going 17 times? What this data means? And why is it alarming?... users should feel... Oh my god, 17 times, my goodness." Rule: the key number gets a bridge: who does it, what it is, how it compares, what it means in daily life, why it should worry you, with a gasp and silence. A joke never carries the number alone.
+- 22 Dec 2026 (Zara v3): "She's also looking... is little vague... It's not relating to the user." Rule: a "send this to" line names a type of person and what they do ("she goes crazy for every Zara collection").
+- 22 Dec 2026 (Zara v3): "it should challenge the viewer, like, do not let Zara outsmart you next time... don't follow the trend, you are the trend." Rule: end on a dare that also builds the viewer up.
 - 22 Dec 2026 (Zara Case File #2, script): "I love how it starts, but in the middle, somewhere it tends to lose the track, and it is not that compelling... make that story feel relatable, personal to a user... It should not be just plain words, it should be emotion." Rule: skill `feel-the-story` on every script. The gist they gave: you walk past, it's all new, you feel out of trend, you go in, the loop keeps going; call it a trap.
 - 22 Dec 2026: "save it so that every time you make a video you do follow all the instructions that I've ever given you and I keep on giving you." Rule: read this whole file before every video; log every new instruction here in the same session.
 - 22 Dec 2026 (Zara Case File #2): "the background sound volume is bit intense... bring it a little bit down so that the narration and the whole story is clearly audible." Rule: music about 26 dB under the voice with `duck_db` 5, so it stays about 20 dB under in the gaps; effects about 12 to 19 dB under.

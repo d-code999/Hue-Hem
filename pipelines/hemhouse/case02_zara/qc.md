@@ -1,4 +1,11 @@
-# QC, draft v3, 22 Dec. Score 9/10
+# QC, draft v4, 22 Dec. Score 9/10
+v4: 17 explained in five steps, new sister line, challenge ending. 66.0 s.
+- pacing_qa: 0 fail, 2 warnings ("twice" is quick; short pause before "That's every three weeks"). 197 wpm, 25/25 lines heard as written, -14.1 LUFS, voice offset 0 ms. No frozen or black frames.
+- Checked: stills at each new beat and strips of the four fast moves.
+- Trade-off: 13 s longer than v3, over the 60 s Short target.
+- Not checked: playback on a phone.
+
+## Draft v3, 22 Dec. Score 9/10
 v3: new script (script_v3.md), five new scenes, new recording. 53.3 s.
 - `feel-the-story` tests: mirror at 11 s of 53 pass; every neighbouring beat has a different feeling, pass; middle is one scene, not a list, pass; cut, swap, mute-the-numbers and fair, pass by reading.
 - pacing_qa: 0 fail, 2 warnings ("twice" and "look" are quick; "seventeen" transcribed as "17"). Pace 201 wpm, now inside the limit. -14.1 LUFS. Voice offset 0 ms. No frozen or black frames.

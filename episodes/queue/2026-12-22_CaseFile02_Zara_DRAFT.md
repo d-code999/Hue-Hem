@@ -1,5 +1,5 @@
 # Tia's Case Files #2: The ₹30 crore ad (DRAFT, waiting for Divya's approval)
-- Video: `HueHem_CaseFile02_Zara_v3.mp4` (1080x1920, 53.3 s; sent in chat, not in git). Cover: `pipelines/hemhouse/case02_zara/out/cover.jpg`
+- Video: `HueHem_CaseFile02_Zara_v4.mp4` (1080x1920, 66 s; sent in chat, not in git). Cover: `pipelines/hemhouse/case02_zara/out/cover.jpg`
 - Suggested time after approval: Instagram Reel 8:07 pm IST, YouTube Short 5:37 pm IST
 
 ## Instagram caption (copy all)
@@ -8,10 +8,13 @@ You bought that top last month. So why does it already feel old?
 
 Zara barely buys ads. The shop is the ad, and the clothes are the bait.
 New styles came in twice a week. You buy, it changes, you go back.
-One report counted 17 visits a year for a Zara shopper. The average shop got 3 or 4.
+One report found Zara shoppers walked in 17 times a year. The average shop got 3 or 4.
+That's every three weeks. Nobody runs out of clothes that fast.
 Before you pay, ask: do I love it, or do I just feel behind?
 
-Send this to the friend who's "just looking".
+Next time, don't let Zara outsmart you. You don't follow the trend. You are the trend.
+
+Send this to the friend who's crazy about Zara.
 What did you go in "just to look" for, and what did you walk out with?
 
 #Zara #FastFashion #FashionPsychology #ImpulseBuying #MindfulShopping
@@ -26,4 +29,4 @@ Pinned comment: `Sources: rent, FashionUnited 2016 and Free Press Journal 2025 (
 - Tags: why zara doesn't advertise, zara marketing strategy, zara mumbai flagship, fast fashion explained, impulse shopping
 
 ## Gate (playbook section 9)
-1 yes, ₹30 crore + door. 2 yes, tag moves at once, voice at 0.1 s. 3 yes. 4 yes, "Or is it?" at 4.3 s, trap named at 8 s. 5 yes. 6 yes, a new picture or feeling every 1.5 to 3.5 s. 7 yes, 53.3 s. 8 yes on stills for words and faces, apart from Tia walking in from the edge; **phone check still to do**. 9 the sting of feeling behind, with a fix. 10 yes, sister + Send this to ___. 11 ₹30 crore tag with "Reported rent"; the question card is the one to screenshot. 12 yes. 13 yes. 14 numbers sourced on screen; campaigns and closure labelled. 15 yes. 16 yes. 17 **topic named by Divya, not a line in TOPIC_PLAN**.
+1 yes, ₹30 crore + door. 2 yes, tag moves at once, voice at 0.1 s. 3 yes. 4 yes, "Or is it?" at 4.3 s, trap named at 8 s. 5 yes. 6 yes, a new picture or feeling every 1.5 to 3.5 s. 7 yes, 66 s. 8 yes on stills for words and faces, apart from Tia walking in from the edge; **phone check still to do**. 9 the sting of feeling behind, with a fix. 10 yes, sister + Send this to ___. 11 ₹30 crore tag with "Reported rent"; the question card is the one to screenshot. 12 yes. 13 yes. 14 numbers sourced on screen; campaigns and closure labelled. 15 yes. 16 yes. 17 **topic named by Divya, not a line in TOPIC_PLAN**.

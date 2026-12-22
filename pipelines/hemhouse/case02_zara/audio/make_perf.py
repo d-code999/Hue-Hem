@@ -12,15 +12,19 @@ L=[ # id job text spoken speed pitch pause emphasis direction
 ("twice","build","New styles came in twice a week.",None,.98,.1,.18,["twice"],"quicker, wound up"),
 ("behind","land","So you always feel one step behind.",None,.94,-.3,.40,["behind"],"tired, honest"),
 ("loop","build","You buy. It changes. You go back.",None,.96,0,.40,["back"],"three beats, like a wheel turning"),
-("visits","reveal","One report counted. Seventeen visits a year.",None,1.0,0,.22,["Seventeen"],"can't believe it"),
-("avg","build","The average shop got three or four.",None,1.0,0,.34,["average"],"flat comparison"),
-("look","setup","I was just looking.",None,1.08,.6,.62,[],"too quick, fake innocent"),
-("seventeen","land","Seventeen times.",None,.88,-.6,.50,[],"deadpan, caught"),
+("visits","reveal","One report found Zara shoppers walked in seventeen times a year.",None,.98,-.1,.45,["seventeen"],"reading it, slowing down, eyes widening on seventeen"),
+("seventeen","reveal","Seventeen!",None,.86,.5,.55,[],"the gasp: oh my god"),
+("avg","build","The average shop got three or four.",None,1.0,0,.38,["average"],"flat comparison"),
+("nobody","reveal","That's every three weeks. Nobody runs out of clothes that fast.",None,.95,-.3,.50,["Nobody"],"doing the sum out loud, then the penny drops"),
+("look","setup","And every time, I was just looking.",None,.98,.3,.62,["just"],"small guilty voice"),
 ("ask","turn","So before you pay, ask.",None,.96,0,.62,["ask"],"warm, direct"),
 ("card","reveal","Do I love it? Or do I just feel behind?",None,.90,-.3,.55,["love"],"asking herself, really"),
-("send","build","I'm sending that to my sister. She's just looking right now.",None,1.08,.3,.32,["sister"],"mock worry"),
+("send","build","I'm sending this to my sister. She's crazy about Zara.",None,1.04,.3,.36,["crazy"],"fond, worried"),
 ("hardly","setup","Zara hardly shows you ads.",None,1.0,0,.28,["hardly"],"to camera, quiet"),
-("walk","land","You walk into one.",None,.88,-.4,.10,["into"],"dry, settles"),]
+("walk","land","You walk into one.",None,.88,-.4,.50,["into"],"dry, settles"),
+("next","turn","Next time, don't let Zara outsmart you.",None,.98,0,.32,["outsmart"],"chin up, a dare"),
+("follow","build","You don't follow the trend.",None,.88,.1,.28,["follow"],"steady, proud"),
+("are","land","You are the trend.",None,.80,-.2,.10,["are"],"slow, certain, a smile"),]
 o=[]
 for i,j,t,s,sp,pi,pa,em,d in L:
     K=dict(hook=.90,door=.90,bill=.90,card=.88,walk=.90,ask=.92,gone=.90,avg=.92,look=.95,send=.97)

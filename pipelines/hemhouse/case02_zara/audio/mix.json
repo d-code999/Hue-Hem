@@ -37,7 +37,17 @@
     "fade": 0.5
    },
    {
-    "at": "look.end",
+    "at": "visits:walked",
+    "do": "out",
+    "fade": 0.4
+   },
+   {
+    "at": "avg.start",
+    "do": "in",
+    "fade": 0.5
+   },
+   {
+    "at": "look:looking-0.05",
     "do": "out",
     "fade": 0.08
    },
@@ -50,6 +60,11 @@
     "at": "walk.start-0.25",
     "do": "out",
     "fade": 0.15
+   },
+   {
+    "at": "next:outsmart",
+    "do": "in",
+    "fade": 0.3
    }
   ]
  },
@@ -138,6 +153,31 @@
    "file": "sounds/whoosh.wav",
    "at": "send:sister-0.2",
    "under_voice_db": 19
+  },
+  {
+   "file": "sounds/tag.wav",
+   "at": "seventeen.start-0.02",
+   "under_voice_db": 9
+  },
+  {
+   "file": "sounds/shutter.wav",
+   "at": "nobody:clothes-0.6",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": "look:looking",
+   "under_voice_db": 16
+  },
+  {
+   "file": "sounds/lamp.wav",
+   "at": "next:outsmart",
+   "under_voice_db": 12
+  },
+  {
+   "file": "sounds/chime.wav",
+   "at": "are:trend",
+   "under_voice_db": 15
   }
  ],
  "target_lufs": -14,

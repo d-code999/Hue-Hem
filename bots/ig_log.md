@@ -35,3 +35,4 @@ Followers 152. Only one new post since 17 Dec.
 | 2026-12-22 | on request | DRAFT IG Reel + YT Short "Tia's Case Files #2: the ₹30 crore ad" (Zara, 53.5 s) | awaiting Divya's approval | pack episodes/queue/2026-12-22_CaseFile02_Zara_DRAFT.md · film pipelines/hemhouse/case02_zara |
 | 2026-12-22 | on request | Zara Case File #2, draft v2: livelier gestures, earlier stamps, background 9 dB lower | awaiting Divya's approval | HueHem_CaseFile02_Zara_v2.mp4 |
 | 2026-12-22 | on request | Zara Case File #2, draft v3: new emotional script ("the trap"), new scenes; new skill feel-the-story | awaiting Divya's approval | HueHem_CaseFile02_Zara_v3.mp4 |
+| 2026-12-22 | on request | Zara Case File #2, draft v4: the 17 explained, clearer sister line, challenge ending | awaiting Divya's approval | HueHem_CaseFile02_Zara_v4.mp4 |
