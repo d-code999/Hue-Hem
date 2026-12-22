@@ -132,3 +132,5 @@ seem to disagree, follow the quote.
 
 - 17 Dec 2026: "Whenever you are referring to any brand like Burberry, I would want to use their logo or a real reference picture… available on internet, stock image." Rule: every brand named on screen shows its real logo or a real photo (Wikimedia Commons / free stock with a licence that allows reuse; credit on screen and in the caption; label photos that are illustrative, e.g. "not Dior"). Never draw a fake logo.
 - 17 Dec 2026: new format "Tia's Case Files" (case studies), separate from the drama episodes: Tia alone at her desk in her small office, laptop open, talking to camera; wide shot; news-channel look (case number bug, lower third, ticker, fact cards, evidence photos); she is curious, then sad about the dark truths (labour, animal cruelty). Case #1 = Dior, 9 PM 17 Dec.
+
+- 22 Dec 2026 (Zara Case File #2): "the background sound volume is bit intense... bring it a little bit down so that the narration and the whole story is clearly audible." Rule: music about 26 dB under the voice with `duck_db` 5, so it stays about 20 dB under in the gaps; effects about 12 to 19 dB under.
