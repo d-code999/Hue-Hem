@@ -20,4 +20,4 @@ Append every new piece here the day it is made.
 - C3 Dusky girls & yellow / haldi (Colour Truth #1, IG Reel, 18 Dec 2026): posted on IG 19 Dec
 | 22 Dec | Tia's Case Files #2 Zara: ₹30 crore Mumbai rent, under 0.5% of sales on ads vs H&M 4%, store as billboard, twice-weekly stock, 17 visits vs 3.5, "top feels old" trap and bait test | POSTED by Divya (told us 22 Dec; platform not stated) |
 - C2 Depth ≠ undertone (Colour Truth #3 "Same brown, opposite colours", IG Reel + YT Short, made 22 Dec 2026): draft, awaiting Divya
-| 22 Dec | Tia's Case Files #3 The snub: rude luxury staff make aspiring buyers want it more, Prof. Dahl and the Hermès cologne, fades in two weeks, "Want to try them on?" | DRAFT, awaiting Divya |
+| 22 Dec | Tia's Case Files #3 The snub: rude luxury staff make aspiring buyers want it more, Prof. Dahl and the Hermès cologne, fades in two weeks, "Want to try them on?" | APPROVED by Divya 22 Dec (v3), ready to post |

@@ -5,3 +5,4 @@ Build: audio/make_perf.py → narrate.py → make_sounds.py → mix.py (audio/mi
 
 | Stop D | 22 Dec | v1: build-up missing, shoes in a circle; Divya directed the new opening. v2 sent |
 | Stop D | 22 Dec | v2: last line not landing; v3 ends on "Want to try them on?" |
+| Stop D | 22 Dec | v3 APPROVED: "Works great" |
