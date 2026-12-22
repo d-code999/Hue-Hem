@@ -5,7 +5,7 @@
  "speed": 1.0,
  "format": "short",
  "lead": 0.1,
- "tail": 0.3,
+ "tail": 1.0,
  "lines": [
   {
    "id": "hook",
@@ -214,28 +214,28 @@
   {
    "id": "let",
    "job": "turn",
-   "text": "Next time they look at your shoes,",
-   "spoken": "Next time they look at your shoes,",
-   "speed": 0.893,
+   "text": "Next time they stare at your shoes, ask:",
+   "spoken": "Next time they stare at your shoes, ask:",
+   "speed": 0.912,
    "pitch": 0,
-   "pause": 0.3,
+   "pause": 0.34,
    "emphasis": [
     "shoes"
    ],
-   "direction": "chin up"
+   "direction": "chin up, leaning in with a plan"
   },
   {
-   "id": "slow",
+   "id": "try",
    "job": "land",
-   "text": "walk slower.",
-   "spoken": "walk slower.",
-   "speed": 0.768,
-   "pitch": -0.3,
-   "pause": 0.1,
+   "text": "Want to try them on?",
+   "spoken": "Want to try them on?",
+   "speed": 0.845,
+   "pitch": 0.35,
+   "pause": 0.05,
    "emphasis": [
-    "slower"
+    "try"
    ],
-   "direction": "a dare, a smile, all the time in the world"
+   "direction": "sweet as a shop assistant, straight face; the laugh lands in the silence after"
   }
  ]
 }

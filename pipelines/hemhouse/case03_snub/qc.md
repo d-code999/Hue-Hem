@@ -1,4 +1,8 @@
-# QC, v2, 22 Dec 2026
+# QC, v3, 22 Dec 2026
+- Divya on v2: "walk slower" isn't landing; asked for a comeback that gets a laugh or satisfaction. New ending: "Next time they stare at your shoes, ask: Want to try them on?", offered shoe, silence, jaw and bag drop. Everything before 54 s is unchanged.
+- 59.0 s (4 s over the 55 s Gate limit), -14.2 LUFS, sync 0 ms, no black or frozen spans, 18/18 lines recognised, pacing_qa 0 fail, 4 warn (210 wpm; rushed: hook, why, leave, bought, try). Not yet played on a phone.
+
+## v2, 22 Dec 2026
 - Divya on v1: loves the emotions, delivery and narration; "the build up is again missing". v2 plays the whole scene before the outburst.
 - 57.6 s (2.6 s over the 55 s Gate limit, for the build-up), -14.1 LUFS, -1.7 dBTP, sync 0 ms, no black or frozen spans, 18/18 lines recognised, pacing_qa 0 fail, 4 warn (209 wpm; pauses filled by the eye roll and the scream).
 - Dropped to make room: "Suddenly, you're wearing the wrong shoes." The new opening shows it.

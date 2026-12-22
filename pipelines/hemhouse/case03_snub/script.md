@@ -1,4 +1,4 @@
-# Script v2 (as recorded, 57.6 s)
+# Script v3 (as recorded, 59.0 s)
 
 Feelings: friendly → watched → scanned → insulted → invisible → annoyed → fake calm → **scream** → embarrassed → defiant → gossip → surprise → "so that's why" → left out → relief → quiet truth → in control → fond → proud
 
@@ -22,5 +22,7 @@ Opening, played out: Tia walks in (bell); the saleswoman is fixing a bag; "Hi!";
 | 43.4 | You never wanted the bag. You wanted her to be wrong. |
 | 47.2 | So wait two weeks. Still love it? Then buy it. |
 | 50.4 | I'm sending this to my cousin. She shops when she's angry. |
-| 54.3 | Next time they look at your shoes, |
-| 56.2 | walk slower. |
+| 54.3 | Next time they stare at your shoes, ask: |
+| 56.9 | Want to try them on? |
+
+Ending, played out: she stops in front of the saleswoman and offers her own shoe on an open palm, like a shop assistant. Silence. The saleswoman's jaw drops, then the bag.

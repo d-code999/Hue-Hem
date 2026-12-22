@@ -7,7 +7,7 @@ const LIN=(t,a,b)=>cl((t-a)/(b-a));
 let C=[],F1=0;
 function init(tm,vs,scr){tm.lines.forEach(l=>T[l.id]=l);V=vs;ENV=scr;END=tm.duration;
  TS=e('fine')+1.12;F1=e('fine')+.2;const c=(i,o=.16)=>s(i)-o;
- C=[0,c('why'),c('fine'),F1,TS-.02,TS+1.2,c('leave'),c('leave'),c('prof'),c('bought'),c('tested'),c('school'),c('weeks'),c('bag',.3),c('wait'),c('send'),c('let'),c('slow',.1),999];
+ C=[0,c('why'),c('fine'),F1,TS-.02,TS+1.2,c('leave'),c('leave'),c('prof'),c('bought'),c('tested'),c('school'),c('weeks'),c('bag',.3),c('wait'),c('send'),c('let'),c('try',.1),999];
  const up=[540,640],lo=[70,790],ro=[530,790];
  GK=[[0,RL,RR],[C[1],RL,up,-3],[W('why','want'),[210,800],[390,800],3],[W('why','more')-.05,[128,470],[472,470],0],
  [C[2],RL,RR,0],[W('fine','fine'),lo,ro,3],[W('fine','totally'),[128,560],[472,560],-4],[e('fine'),[90,900],[510,900],0],
@@ -20,14 +20,14 @@ function init(tm,vs,scr){tm.lines.forEach(l=>T[l.id]=l);V=vs;ENV=scr;END=tm.dura
  [C[13],RL,RR,4],[W('bag','her')-.05,RL,RR,-3],[W('bag','wrong'),[262,820],[350,850],6],
  [C[14],RL,[545,600],-3],[W('wait','still'),lo,[545,640],3],[W('wait','then'),RL,[540,600],-3],
  [C[15],RL,RR,-3],[W('send','cousin'),RL,RR,3],[W('send','angry'),RL,RR,-4],
- [C[17],RL,RR,0],[C[17]+.35,RL,[545,600],-5]];
+ [C[17],RL,[470,760],0],[C[17]+.02,RL,[560,690],3,3]];
  KEY=[[0,'worried'],[C[1],'sceptical'],[W('why','want'),'worried'],[W('why','more'),'shocked'],
  [C[2],'happy'],[W('fine','totally'),'strain'],[C[3],'strain'],[C[3]+.45,'frozen'],[C[4]-.066,'scream'],[C[5]-.066,'frozen'],[C[5]+.42,'embarrassed'],
  [C[7],'embarrassed'],[W('leave','home'),'down'],[W('leave','but'),'sceptical'],[W('leave','just'),'smug'],
  [C[8],'neutral'],[C[9],'neutral'],[W('bought','bought'),'shocked'],[C[10],'neutral'],[W('tested','rude'),'sceptical'],[W('tested','dreamed'),'happy'],[W('tested','more'),'shocked'],
  [C[11],'happy'],[W('school','ignore'),'down'],[W('school','so'),'worried'],[C[12],'sceptical'],[W('weeks','later'),'worried'],[W('weeks','faded'),'shocked'],
  [C[13],'down'],[W('bag','you',2),'neutral'],[W('bag','her'),'worried'],[W('bag','wrong'),'down'],[C[14],'neutral'],[W('wait','love'),'happy'],[W('wait','buy'),'smug'],
- [C[15],'happy'],[W('send','angry'),'smug'],[C[16],'neutral'],[C[17],'smug'],[W('slow','slower')+.25,'happy']]}
+ [C[15],'happy'],[W('send','angry'),'smug'],[C[16],'neutral'],[C[17],'smug'],[e('try')+.45,'happy']]}
 const rays=(t,c,a=.5,cx=540,cy=1000)=>`<svg class=i width=1080 height=1920><g transform="translate(${cx},${cy}) rotate(${t*9})" fill="${c}" opacity="${a}">${Array.from({length:14},(_,i)=>`<path transform="rotate(${i*360/14})" d="M0,0L-150,-1700H150Z"/>`).join('')}</g></svg>`;
 /* Tia's sneaker, the same one all film: scuffs, a patch, one loose lace */
 const shoe=(x,y,k,r=0,fl=1)=>`<g transform="translate(${x},${y}) rotate(${r}) scale(${k*fl},${k})"><path d="M-92,-92Q-60,-78 -22,-96Q0,-56 58,-42Q112,-32 118,2V14H-104V-20Q-104,-60 -92,-92Z" fill="#E9B949" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/><path d="M60,-42Q112,-32 118,2H56Q44,-22 60,-42Z" fill="#F6EFE2" stroke="${INK}" stroke-width="5"/><path d="M-110,2H120Q128,22 116,30H-104Q-116,22 -110,2Z" fill="#F6EFE2" stroke="${INK}" stroke-width="6"/><path d="M-104,16H120" stroke="#8A1024" stroke-width="5"/><path d="M-30,-74L4,-58M-14,-86L20,-46M-2,-46L34,-46M8,-66L40,-34" stroke="#F6EFE2" stroke-width="8" stroke-linecap="round"/><path d="M-18,-80q-40,-26 -52,6q-6,26 14,38" stroke="#F6EFE2" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M78,-20l18,10M84,-6l20,4M-80,-30l22,8M-84,-16l16,8" stroke="#8b6a45" stroke-width="5" stroke-linecap="round" opacity=".75"/><path d="M-66,-50h30v26h-30z" fill="#C99435" stroke="${INK}" stroke-width="3" stroke-dasharray="6 4"/></g>`;
@@ -127,11 +127,19 @@ function render(t){let n=0;while(n<C.length-2&&C[n+1]<=t)n++;const a=C[n],z=C[n+
   fg+=`<div class=d style="left:110px;top:284px;font-size:104px;color:${DEEP};line-height:.95">${T.send.words.slice(0,6).map(w=>`<span style="opacity:${P(t,w.start-.06,.08)};${/cousin/.test(w.w)?`color:${CH}`:''}">${w.w}</span>`).join(' ').replace('to</span>','to</span><br>')}</div>`;
   fg+=pop(t,W('send','she')-.06,`She shops when she's <span style="color:${GO}">angry.</span>`,`left:150px;top:560px;background:${CH};color:${IV};font:800 62px Bri;font-stretch:78%;padding:24px 34px;border-radius:34px 34px 34px 6px;white-space:nowrap`,'0% 100%')+pop(t,W('send','angry')+.05,'Send this to your angry shopper','left:150px;top:712px;font:800 38px Man;color:#2A3F33;white-space:nowrap','0 50%');
   fg+=tia(t,{x:300,y:800,w:440,fist:1,l:[210,770+ty],r:[390,770-ty]})+`<svg style="left:0;top:0" width=1080 height=1920><g transform="translate(520,1364) rotate(-4)"><rect x=-58 y=-95 width=116 height=200 rx=18 fill="#1d1a17"/><circle cy=-66 r=9 fill="#555"/></g></svg>`}
- if(n==16){/* the first shot again, but now she takes her time */const X=lerp(20,318,io(u*.9)),G=1250;shop(lerp(-820,-990,u),0,1.06,1.06,'saturate(1.1) brightness(.72) blur(3px)');mid=dk(.45,.7)+floor(1195);
-  fg+=snob({x:596,y:G-1776*.46,w:276,turn:lerp(-.7,-.35,u),tilt:-3,l:[150,985],r:[450,985],key:[[0,'snob']]})+strut(t,{X,G,k:.47,ph:(t-a)*5.1})+bug();
-  fg+=txt(t,T.let.words,100,276,100,IV,{k:['shoes'],kc:GO,st:'white-space:normal;width:800px'})}
- if(n==17){shop(-1000,0,1.04,1.1,'saturate(1.2) brightness(.8) blur(4px)');const q=LIN(t,a,END);mid=`<div class=i style="background:linear-gradient(#1b2621dd 0,#1b262133 36%,#1b262100)"></div>`+rays(t,'#FFE39A',.22,560,1000);
-  fg+=snob({x:600,y:760,w:290,l:[150,985],r:[450,985],turn:-.4,key:[[0,'stunned']]});
-  fg+=tia(t,{x:lerp(110,190,q),y:640-Math.abs(Math.sin((t-a)*4.2))*12,w:540,tilt:Math.sin((t-a)*4.2)*2.5});
-  const w=T.slow.words;fg+=`<div style="left:100px;top:262px;font:170px/1 Ser;color:${GO};text-shadow:${DS};white-space:nowrap;transform:scale(${lerp(.94,1.02,q)});transform-origin:0 50%">${w.map(z=>`<span style="opacity:${P(t,z.start-.05,.12)}">${z.w}</span>`).join(' ')}</div>`+bug()}
+ $('bagd').style.zIndex='';
+ if(n==16){/* the first shot again: the same look, but this time she stops and turns to her */const stop=W('let','ask')-.12,q=io(LIN(t,a,stop)),am=1-io(P(t,stop-.2,.3)),X=lerp(20,300,q),G=1250,lk=io(P(t,W('let','stare')-.1,.4)),tn=io(P(t,stop,.3));shop(lerp(-820,-990,u),0,1.06,1.06,'saturate(1.1) brightness(.72) blur(3px)');mid=dk(.45,.7)+floor(1195);
+  bagAt(800,945,150);$('bagd').style.zIndex=5;
+  fg+=snob({x:596,y:G-1776*.46,w:276,turn:-.6,tilt:-3-3*lk,l:[150,985],r:[445,900],look:[-34,lerp(4,40,lk),lerp(.4,.5,lk)],brow:14})+strut(t,{X,G,k:.47,ph:(t-a)*5.1,amp:am,turn:lerp(.42,.75,tn)})+bug();
+  fg+=txt(t,T.let.words,100,262,88,IV,{k:['shoes'],kc:GO,st:'white-space:normal;width:800px'})}
+ if(n==17){/* the turn: Tia is the shop assistant now. Offer, silence, jaw and bag drop */
+  const w=T.try.words,E=e('try'),of=back(P(t,a,.34)),hit=P(t,E+.16,.14),fall=Math.max(0,t-E-.3),q=LIN(t,a,END),by=1235+Math.min(520,2600*fall*fall);
+  shop(-1000,0,1.04,1.08,'saturate(1.15) brightness(.72) blur(5px)');mid=dk(.4,.6)+glow(545,1050,330,.45*of);
+  bagAt(850,by,250,{r:Math.min(16,fall*60)});$('bagd').style.zIndex=5;
+  const lk=io(P(t,a+.3,.3));
+  fg+=snob({x:572,y:640-16*hit,w:430,turn:-.5,tilt:lerp(-3,5,hit),l:[150,985],r:hit>.1?[590,700]:[395,860],key:[[0,'snob'],[E+.16,'stunned']],look:hit>0?[-26,lerp(38,14,P(t,E+.62,.2)),0]:[lerp(-30,-34,lk),lerp(0,42,lk),lerp(.45,.3,lk)]});
+  fg+=tia(t,{x:lerp(20,34,q),y:612,w:500,turn:.55,tilt:2,seed:5.3});
+  const sx=lerp(420,548,of),sy=lerp(1190,1132,of)+Math.sin(t*3)*3;
+  fg+=`<svg class=i width=1080 height=1920>${shoe(sx,sy,.98,lerp(-24,-6,of))}</svg>`;
+  fg+=`<div style="left:110px;top:276px;background:#F3EBDC;color:#2A3F33;font:800 122px/.95 Bri;font-stretch:78%;padding:26px 44px 34px;border-radius:52px 52px 52px 10px;white-space:nowrap;transform:scale(${lerp(.7,1,back(P(t,w[0].start-.08,.24)))});transform-origin:20% 100%;opacity:${P(t,w[0].start-.08,.08)}">${w.map((z,i)=>`<span style="opacity:${P(t,z.start-.06,.08)};${z.w=='try'?'color:#8A1024':''}">${z.w}</span>${i==2?'<br>':' '}`).join('')}</div>`+bug()}
  $('bg').style.background=bg||'#1b2621';$('mid').innerHTML=mid;$('fg').innerHTML=fg}

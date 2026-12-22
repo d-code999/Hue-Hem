@@ -1,5 +1,5 @@
 {
- "duration": 57.5948,
+ "duration": 58.9948,
  "format": "short",
  "lang": "en-us",
  "target_seconds": null,
@@ -926,37 +926,37 @@
   {
    "id": "let",
    "job": "turn",
-   "text": "Next time they look at your shoes,",
+   "text": "Next time they stare at your shoes, ask:",
    "start": 54.2698,
-   "end": 55.9098,
-   "pause_after": 0.3,
-   "direction": "chin up",
-   "heard": "Next time they look at your shoes",
+   "end": 56.5248,
+   "pause_after": 0.34,
+   "direction": "chin up, leaning in with a plan",
+   "heard": "Next time they stare at your shoes ask",
    "match": 1.0,
    "words": [
     {
      "w": "Next",
      "start": 54.27,
-     "end": 54.53
+     "end": 54.51
     },
     {
      "w": "time",
-     "start": 54.53,
-     "end": 54.81
+     "start": 54.51,
+     "end": 54.75
     },
     {
      "w": "they",
-     "start": 54.81,
-     "end": 54.97
+     "start": 54.75,
+     "end": 54.89
     },
     {
-     "w": "look",
-     "start": 54.97,
-     "end": 55.13
+     "w": "stare",
+     "start": 54.89,
+     "end": 55.09
     },
     {
      "w": "at",
-     "start": 55.13,
+     "start": 55.09,
      "end": 55.23
     },
     {
@@ -967,30 +967,50 @@
     {
      "w": "shoes,",
      "start": 55.33,
-     "end": 55.61
+     "end": 55.67
+    },
+    {
+     "w": "ask:",
+     "start": 55.67,
+     "end": 56.23
     }
    ]
   },
   {
-   "id": "slow",
+   "id": "try",
    "job": "land",
-   "text": "walk slower.",
-   "start": 56.2098,
-   "end": 57.2948,
-   "pause_after": 0.3,
-   "direction": "a dare, a smile, all the time in the world",
-   "heard": "Walk slower",
+   "text": "Want to try them on?",
+   "start": 56.8648,
+   "end": 57.9948,
+   "pause_after": 1.0,
+   "direction": "sweet as a shop assistant, straight face; the laugh lands in the silence after",
+   "heard": "Want to try them on?",
    "match": 1.0,
    "words": [
     {
-     "w": "walk",
-     "start": 56.21,
-     "end": 56.55
+     "w": "Want",
+     "start": 56.865,
+     "end": 57.065
     },
     {
-     "w": "slower.",
-     "start": 56.55,
-     "end": 56.97
+     "w": "to",
+     "start": 57.065,
+     "end": 57.205
+    },
+    {
+     "w": "try",
+     "start": 57.205,
+     "end": 57.405
+    },
+    {
+     "w": "them",
+     "start": 57.405,
+     "end": 57.565
+    },
+    {
+     "w": "on?",
+     "start": 57.565,
+     "end": 57.785
     }
    ]
   }

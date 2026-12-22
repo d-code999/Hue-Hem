@@ -16,6 +16,6 @@ L=[
 ("bag","land","You never wanted the bag. You wanted her to be wrong.",.88,-.4,.70,["her"],"quiet truth"),
 ("wait","build","So wait two weeks. Still love it? Then buy it.",.96,.1,.40,["two"],"warm, practical"),
 ("send","build","I'm sending this to my cousin. She shops when she's angry.",.99,.2,.50,["angry"],"fond, wry"),
-("let","turn","Next time they look at your shoes,",.93,0,.30,["shoes"],"chin up"),
-("slow","land","walk slower.",.80,-.3,.10,["slower"],"a dare, a smile, all the time in the world")]
-json.dump(dict(lang="en-us",engine="kokoro",voice="af_bella",speed=1.0,format="short",lead=.1,tail=.3,lines=[dict(id=i,job=j,text=__import__('re').sub(r' ?\[[\d.]+\]','',t),spoken=t.replace('Hermès','air-mez'),speed=round(sp*.96,3),pitch=pi,pause=pa,emphasis=em,direction=d) for i,j,t,sp,pi,pa,em,d in L]),open("audio/performance.json","w"),indent=1)
+("let","turn","Next time they stare at your shoes, ask:",.95,0,.34,["shoes"],"chin up, leaning in with a plan"),
+("try","land","Want to try them on?",.88,.35,.05,["try"],"sweet as a shop assistant, straight face; the laugh lands in the silence after")]
+json.dump(dict(lang="en-us",engine="kokoro",voice="af_bella",speed=1.0,format="short",lead=.1,tail=1.0,lines=[dict(id=i,job=j,text=__import__('re').sub(r' ?\[[\d.]+\]','',t),spoken=t.replace('Hermès','air-mez'),speed=round(sp*.96,3),pitch=pi,pause=pa,emphasis=em,direction=d) for i,j,t,sp,pi,pa,em,d in L]),open("audio/performance.json","w"),indent=1)

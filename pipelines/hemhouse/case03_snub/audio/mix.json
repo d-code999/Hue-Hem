@@ -72,9 +72,9 @@
     "fade": 0.3
    },
    {
-    "at": "slow:slower",
+    "at": "try.end+0.7",
     "do": "in",
-    "fade": 0.2
+    "fade": 0.05
    }
   ]
  },
@@ -281,14 +281,19 @@
    "under_voice_db": 13
   },
   {
-   "file": "sounds/step.wav",
-   "at": 55.65,
-   "under_voice_db": 13
+   "file": "sounds/pop.wav",
+   "at": "try.start-0.05",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/thud.wav",
+   "at": "try.end+0.72",
+   "under_voice_db": 9
   },
   {
    "file": "sounds/chime.wav",
-   "at": "slow:slower",
-   "under_voice_db": 14
+   "at": "try.end+0.78",
+   "under_voice_db": 16
   }
  ],
  "ambience": {

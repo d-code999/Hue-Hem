@@ -25,7 +25,9 @@ def air():
     y=np.random.default_rng(3).normal(size=8*SR);return np.convolve(y,np.ones(60)/60,'same')
 def eye():
     n=int(.4*SR);x=np.arange(n)/SR;f=310-170*(x/.4);return np.sin(2*np.pi*np.cumsum(f)/SR)*np.sin(np.pi*x/.4)**.7
-for n,f in dict(air=air,eye=eye,bell=bell,look1=lambda:note(523),look2=lambda:note(415),look3=lambda:note(262),roll=roll,tag=s.hit,pages=pages,printer=printer,stamp=stamp,door=door,kettle=kettle,wings=wings,step=steps,deflate=deflate,lamp=lamp,chime=s.shimmer,whoosh=s.whoosh,pop=s.pop).items():
+def thud():
+    n=int(.35*SR);x=np.arange(n)/SR;return np.sin(2*np.pi*(95*x-60*x*x))*np.exp(-14*x)+.25*np.random.default_rng(5).normal(size=n)*np.exp(-60*x)
+for n,f in dict(thud=thud,air=air,eye=eye,bell=bell,look1=lambda:note(523),look2=lambda:note(415),look3=lambda:note(262),roll=roll,tag=s.hit,pages=pages,printer=printer,stamp=stamp,door=door,kettle=kettle,wings=wings,step=steps,deflate=deflate,lamp=lamp,chime=s.shimmer,whoosh=s.whoosh,pop=s.pop).items():
     y=f(); sf.write(f'{H}/sounds/{n}.wav',(y/np.abs(y).max()*.8).astype('float32'),SR)
 y,r=sf.read(H+'/sounds/scream.wav');n=int(1.2*r);z=np.pad(y,(0,n))
 for d,g in((.27,.20),(.52,.09),(.78,.04)): k=int(d*r);z[k:k+len(y)]+=y*g

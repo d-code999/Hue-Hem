@@ -33,6 +33,7 @@ If 1 or 2 is missing, don't write yet.
 | Send | name a type of person and what they do, not "she's also looking" | "I know exactly who" |
 | Last line | makes the first line mean something new | "Oh." |
 | Dare | challenge them, and build them up ("You don't follow the trend. You are the trend.") | walks taller, sends it |
+| Comeback (often the best dare) | a line the viewer could really say, that flips who has the power ("Want to try them on?"); hold on the other person's face after it | laughs, or feels satisfied |
 
 **Feeling first, number second.** A statistic before the sting is homework; after it, it's evidence.
 

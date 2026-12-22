@@ -48,3 +48,4 @@ Followers 152. Only one new post since 17 Dec.
 - New skills: character-acting (ours), character-body-animation and motion-design (MIT). Details in tools-catalog.md.
 - Lesson: mix.py aligns effects by peak; use "align": "start" for screams, sighs and risers.
 - v2, 57.6 s: new acted opening (enters, side eye, once-over, eye roll) after Divya's "build up is again missing". Rule saved in taste.md, feel-the-story, character-acting, video-taste and the playbook Gate.
+- v3, 59.0 s: new last line "Want to try them on?" after Divya's note on "walk slower". Rule saved in taste.md and feel-the-story.
