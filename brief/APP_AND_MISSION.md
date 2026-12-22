@@ -33,5 +33,5 @@ Every bot reads this before planning or writing. The content exists to grow the 
 
 ## How a piece connects to the app (soft, never a hard sell)
 - The value lands first and stands on its own. The app appears as **the natural next step**, in one line or one frame at most, e.g. "Not sure your shirt is real linen? Scan it on Hue & Hem."
-- About 1 in 3 pieces carries an app line. Every carousel's last slide may carry one.
+- **Every video story carries one app moment, inside the plot** (Divya, 22 Dec 2026; replaces "1 in 3" for videos). Other posts: about 1 in 3. Every carousel's last slide may carry one.
 - The link goes in the bio or the YT description. Never promise what the app doesn't do.

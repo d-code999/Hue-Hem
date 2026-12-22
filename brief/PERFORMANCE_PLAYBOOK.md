@@ -84,6 +84,7 @@ Topic selection lives in `brief/TOPIC_PLAN.md`.
 - **End abruptly on the payoff.** No outro, end card, or "like and subscribe, see you next time".
 - **Loop:** write the last line so it runs into the first frame ("…and that's why Dior paid…" → "€53 for a €2,600 bag."). Rewatches count.
 - **Follow/subscribe CTA mid-video at peak action**, one short line, in character: Tia: "Follow, Ms. Hem has 40 more of these."
+- Every script has the follow line, the share line, one Hue & Hem moment inside the plot and a payoff that changes the character's luck (Divya, 22 Dec 2026). Missing one: not ready.
 - **Series promise:** "Sale Trick #2 tomorrow". Numbered episodes make following worth it.
 - On YouTube, link each Short to the related Short or long video (related-video link).
 
