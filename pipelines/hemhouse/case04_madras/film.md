@@ -11,3 +11,4 @@ Format: Tia's Case Files, same as Zara v4 and The snub v3. 35 to 55 s.
 | D | 23 Dec | v1: loves emotions and animation; delivery must sound like a friend telling a story, no needless breaks. Script retold in one breath; two voices sent (A new Qwen voice, B Bella acted), about 60 s. Animation waits for the pick |
 | D | 23 Dec | voice B Bella chosen; wants concern at the washing machine and more emotion in the narration. Voice v3 sent (63.5 s), each moment acted separately |
 | D | 23 Dec | voice v3 approved ("Yeah, great. Go ahead and make the video"). Film v2 sent |
+| D | 23 Dec | film v2: Divya wants the ad turnaround told properly (the flaw became the tagline and made buyers want it more). New middle written and recorded, voice v4 sent; film waits for the yes |

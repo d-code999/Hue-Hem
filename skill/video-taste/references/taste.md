@@ -149,3 +149,6 @@ seem to disagree, follow the quote.
   Rules: every script is told in one breath like a friend, joined with and / so / then, with reactions inside the sentences. Record whole passages, never line by line. Only two or three earned pauses a film. Send the voice alone for approval before animating. Full method: skill `tell-it-like-a-friend`.
 - 23 Dec 2026, Madras voice pick: "I love voice B Bella, but a small variation in her voice. Like when I open the washing machine, everything is gone pink... It should show some concern in her voice... the one who narrating the entire act needs more emotions into her voice."
   Rules: Bella (acted) is Tia's voice. The narrator's feeling changes with the story: each moment gets its own acting direction (cheerful, worried, outraged, tender, teasing), never one mood for the whole recording. She sounds worried when something goes wrong, before anyone screams.
+
+- 23 Dec 2026, Madras v2: "The whole ads part where the seller turns the very disadvantage into an ads tagline or turned it into a marketing strategy which made the buyers want the shirt even more. This is how I want the script to change."
+  Rule: the clever turn is the heart of a case file. Give it room: how bad it got, what anyone else would do, what they did instead, the line itself, then how people reacted. Never one sentence.

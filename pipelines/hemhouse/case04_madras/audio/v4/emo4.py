@@ -1,0 +1,5 @@
+V="A lively American woman in her mid twenties with a warm, bright, natural voice, talking to her best friend. Not a narrator, not reading. "
+P=[("1fury","So now the customers are furious, their clothes are ruined, and the lawyers are threatening to sue the seller!","Rising alarm and outrage, words tumbling faster and faster, peaking on sue."),
+("2turn","And anyone else would just say sorry, right? Nope! Hit follow, because this is genius. They take the one thing that's wrong with the shirt, and they put it in the ad.","Conspiratorial and playful, a cheeky pop on Nope, then leaning in, slower and delighted, savouring the last words like a delicious secret."),
+("3ad","Guaranteed to bleed! Like, yeah, it bleeds. That's what makes it special!","First a grand, proud, showy advertising announcer impression, then bursting into laughing disbelief."),
+("4want","And now people can't wait for theirs to bleed! The shop gets thousands of requests, in days! Same shirt. Same problem. It just became the reason to buy it.","Astonished, giddy and fast, then dropping quieter and slower, impressed, as the clever idea sinks in.")]

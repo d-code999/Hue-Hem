@@ -15,3 +15,12 @@ Pages opened and read unless marked. The 1958 story comes mostly from ONE root: 
 | Colour-fast dyes ended the craze in the 1970s | Caravan | good |
 
 Cut: "a million yards" (one source), the Yale story (Caravan calls it apocryphal), "sold out in a week" (biography only).
+
+## Added 23 Dec 2026 for the longer "flaw into an ad" section
+| Claim | Source | Confidence |
+|---|---|---|
+| "Customers were furious"; clothes ruined | Gentleman's Gazette (opened) | good |
+| The importer's attorneys threatened to sue Nair. No source says buyers sued him | Gentleman's Gazette (opened) | medium: say "lawyers are threatening to sue" |
+| "Instead of fighting each other they came up with a solution that was sheer marketing genius": the Seventeen interview, photos captioned "guaranteed to bleed" | Gentleman's Gazette | medium; Wikipedia credits Ogilvy. Say "they", name no one |
+| 1966 ad: "guaranteed to bleed", colours "blend together into distinctively muted and subdued colorings" | John Plain ad, quoted on Wikipedia | strong |
+| "customers couldn't wait to see their Madras shirts fade fast enough"; "within days... thousands of requests" | Gentleman's Gazette | medium, one source |
