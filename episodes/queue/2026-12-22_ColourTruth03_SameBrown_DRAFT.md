@@ -1,5 +1,5 @@
 # Colour Truth #3 (C2): "Same brown, opposite colours": DRAFT for Divya (stop D)
-Files (not in git): v2 /home/user/hueandhem/HueHem_ColourTruth03_SameBrown_v2.mp4 (62.7 s, 1080x1920, -14.1 LUFS; v1 48.4 s superseded), cover /home/user/hueandhem/HueHem_ColourTruth03_Cover.jpg
+Files (not in git): v3 /home/user/hueandhem/HueHem_ColourTruth03_SameBrown_v3.mp4 (63.2 s, 1080x1920, -14.1 LUFS; v1, v2 superseded), cover /home/user/hueandhem/HueHem_ColourTruth03_Cover.jpg
 Film folder: episodes/ct03_depth_undertone/ (film.md, facts.md, beats.md, script.md, performance.json, timing.json, mix.json, scene.html, assets_ledger.md, qc.md). Approvals: A concept, B script, C look+voice by Divya, 22 Dec.
 
 ## Copy-paste caption
@@ -7,7 +7,7 @@ Same brown. Same mustard kurta. Why does it only work on one of us? 🤔
 In India we rate skin on one number: fair to dark. But when Pantone measured 1,000+ real skin tones, every face needed TWO: how deep, and which way it leans (yellow or red).
 Even brands can't agree on the label: MAC calls golden skin "cool", most brands call it "warm". So forget the label.
 The test: your cheeks in daylight, no make-up. Golden → mustard, olive, rust. Rosy → berry, emerald, navy.
-Know your colours and your clothes start working for you: brighter skin, fewer returns. Depth + lean get you halfway to your colour season; find the full answer on the Hue & Hem app (link in bio) and follow for more Colour Truths.
+Know your colours and your clothes start working for you: your face looks fresher, and you make fewer returns. Depth + lean get you halfway to your colour season; find the full answer on the Hue & Hem app (link in bio) and follow for more Colour Truths.
 Send this to the friend who says "same colour, so it'll suit me too" 👀
 Photo: Library of Congress (Sikkim, 1965–79). Sources: Pantone SkinTone Guide; MAC shade finder.
 Golden or rosy: which are you? Tell me below 👇
@@ -31,3 +31,7 @@ performance.json (directed: jobs, speeds, emphasis, pauses) → Kokoro af_heart 
 
 ## v2 (Divya at D, 22 Dec)
 Kept: narration, delivery, motion. Changed: ending = why it matters (brighter skin, fewer returns) → colour season → Hue & Hem app call-out + follow → new send line tied to the myth. pacing_qa: 0 fail, 0 warn.
+
+## v3 (23 Dec, scheduled run, head QA of 23 Dec)
+Done: "Brighter skin" → "Your face looks fresher" (voice, chip, caption) so it can't be heard as "fairer"; hook faces 1.15x and level; Tia reacting (shocked) fills the brand-card shot; cousin's skin set to Tia's exact lightness (CIELAB L 43.2, rosy lean). pacing_qa 0 fail / 0 warn, 63.2 s.
+Not done: trimming to 55 s by cutting the colour-season line. Divya asked for that line on 22 Dec ("the importance of knowing your skin tone, your color season"); her words outrank the plan.

@@ -98,9 +98,9 @@
   {
    "id": "matter",
    "job": "build",
-   "text": "Get it right, and your clothes start working for you. Brighter skin. Fewer returns.",
+   "text": "Get it right, and your clothes start working for you. Your face looks fresher. Fewer returns.",
    "direction": "warm, convinced; each benefit its own beat",
-   "spoken": "Get it right, and your clothes start working for you. [0.2] Brighter skin. [0.15] Fewer returns.",
+   "spoken": "Get it right, and your clothes start working for you. [0.2] Your face looks fresher. [0.15] Fewer returns.",
    "speed": 0.98,
    "emphasis": [
     "working"

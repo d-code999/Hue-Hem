@@ -17,7 +17,7 @@
 | A concept and hook | 3 concepts, recommended #1 | "Two numbers", Divya, 22 Dec |
 | B script and sources | script.md, 11 lines | approved with new cousin, Divya, 22 Dec |
 | C look and voice | style_frames.jpg + voice_sample.mp3 | approved + add real photos, Divya, 22 Dec |
-| D draft | v1 48 s; v2 62.7 s | v1: "script direction not right": add app call-out, follow, why colours matter, better send reason. v2 pending |
+| D draft | v1 48 s; v2 62.7 s; v3 63.2 s (head QA fixes, 23 Dec) | v1: "script direction not right": add app call-out, follow, why colours matter, better send reason. v2 pending |
 
 ## Decision log
 | When | Decision | Why |

@@ -25,10 +25,10 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F4EFE6;font-fam
 <!-- s1 hook: same brown, same kurta -->
 <div class="shot paper" id="s1">
  <div class="t w" style="top:270px;font-size:96px">Same brown.<br>Same kurta.<br><span class="r">Why?</span></div>
- <div id="glow" style="position:absolute;left:30px;top:960px;width:500px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,214,90,.55),rgba(255,214,90,0) 65%);z-index:-0"></div>
- <div class="fig" id="f1a" style="left:20px;top:1010px"><img src="tia_mustard_happy.svg"></div>
- <div class="fig" id="f1b" style="left:540px;top:1010px"><img id="cz1" src="cousin_mustard_neutral.svg"></div>
- <div class="tag" style="left:200px;top:950px">ME</div><div class="tag" style="left:640px;top:950px">MY COUSIN</div>
+ <div id="glow" style="position:absolute;left:0px;top:800px;width:560px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(255,214,90,.55),rgba(255,214,90,0) 65%);z-index:-0"></div>
+ <div class="fig" id="f1a" style="left:-10px;top:880px;width:600px;height:900px"><img src="tia_mustard_happy.svg"></div>
+ <div class="fig" id="f1b" style="left:490px;top:880px;width:600px;height:900px"><img id="cz1" src="cousin_mustard_neutral.svg"></div>
+ <div class="tag" style="left:230px;top:840px">ME</div><div class="tag" style="left:670px;top:840px">MY COUSIN</div>
 </div>
 
 <!-- s2 one number -->
@@ -69,6 +69,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F4EFE6;font-fam
  <div class="card" id="cA" style="top:470px;background:#F4EFE6;color:#2a1a10"><div style="font:600 34px P;color:#6B1E2E">MAC</div>golden skin = <span style="color:#1f5fa8">“COOL”</span></div>
  <div class="card" id="cB" style="top:720px;background:#F4EFE6;color:#2a1a10"><div style="font:600 34px P;color:#6B1E2E">most brands</div>golden skin = <span style="color:#c0392b">“WARM”</span></div>
  <div class="t y" id="cQ" style="top:990px;font-size:64px">So… forget the label.</div>
+ <div class="fig" id="f5" style="left:280px;top:1310px"><img src="tia_lilac_shocked.svg"></div>
  <div style="position:absolute;left:110px;top:1080px;font:600 22px P;color:#f4efe6cc" id="cS">Source: MAC shade finder (maccosmetics.co.uk) · Project Vanity</div>
 </div>
 
@@ -102,7 +103,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F4EFE6;font-fam
 <!-- s9a why it matters -->
 <div class="shot cream" id="s9a">
  <div class="t w" style="top:270px;font-size:76px">Your clothes start<br><span class="r">working for you.</span></div>
- <div class="tag" id="k1" style="left:110px;top:510px;font-size:46px;padding:14px 30px;background:#FFD23F;color:#2a1a10">✓ Brighter skin</div>
+ <div class="tag" id="k1" style="left:110px;top:510px;font-size:46px;padding:14px 30px;background:#FFD23F;color:#2a1a10">✓ Your face looks fresher</div>
  <div class="tag" id="k2" style="left:110px;top:610px;font-size:46px;padding:14px 30px;background:#FFD23F;color:#2a1a10">✓ Fewer returns</div>
  <div class="fig" style="left:280px;top:960px"><img src="tia_mustard_happy.svg"></div>
 </div>
@@ -187,7 +188,7 @@ window.render=function(t){
  A.style.left=ax+'px';B.style.left=bx+'px';A.style.top=B.style.top=(ry-300*(1-qr))+'px';A.style.opacity=B.style.opacity=qr;
  pop('rowtxt',W('row','opposite')-0.1,1.15);
  // s5 cards
- pop('cA',W('brands','mac')-0.15,1.15);pop('cB',W('brands','most')-0.15,1.15);
+ pop('cA',W('brands','mac')-0.15,1.15);{const q=E((t-W('brands','mac'))/0.35);const f5=document.getElementById('f5');f5.style.opacity=q;f5.style.transform=`translateY(${(1-q)*160}px)`;}pop('cB',W('brands','most')-0.15,1.15);
  const cq=pop('cQ',S('check'),1.15);document.getElementById('cS').style.opacity=E((t-W('brands','mac'))/0.3);
  // swatches
  [['g1','mustard'],['g2','olive'],['g3','rust']].forEach(([i,w],k)=>{pop(i,W('golden',w)-0.15,1.2);document.getElementById('lg'+(k+1)).style.opacity=E((t-W('golden',w)+0.15)/0.28)});
@@ -195,7 +196,7 @@ window.render=function(t){
  // photo push-in
  {const ph=document.getElementById('ph');const q=E((t-W('check','check'))/0.4);ph.style.opacity=q;ph.style.transform=`scale(${0.94+0.06*q})`;}
  // s9a/b/c
- pop('k1',W('matter','brighter')-0.1,1.2);pop('k2',W('matter','fewer')-0.1,1.2);
+ pop('k1',W('matter','face')-0.1,1.2);pop('k2',W('matter','fewer')-0.1,1.2);
  pop('half',W('season','halfway')-0.1,1.1);
  [...document.getElementById('ring').children].forEach(d=>{const i=+d.dataset.i;const q=E((t-S('season')-0.2-i*0.06)/0.25);d.style.opacity=(i<6?1:0.28)*q;d.style.transform=`scale(${0.6+0.4*q})`});
  document.getElementById('ringtxt').style.opacity=E((t-W('season','season'))/0.3);
@@ -205,7 +206,7 @@ window.render=function(t){
  document.getElementById('bug').style.opacity=(t>S('one')&&cur&&cur[0]!=='s10')?1:0;
  // captions: below headline zones; position per shot
  const ln=T.lines.find(l=>t>=l.start-0.05&&t<l.end+0.15);const cap=document.getElementById('cap');
- const pos={s1:690,s2:900,s3:1370,s4:1500,s5:1150,s6:995,s7:790,s8:790,s9:1300,s9a:770,s9b:1200,s9c:1150,s10:1300};
+ const pos={s1:625,s2:900,s3:1370,s4:1500,s5:1110,s6:995,s7:790,s8:790,s9:1300,s9a:770,s9b:1200,s9c:1150,s10:1300};
  cap.style.top=(cur?pos[cur[0]]:900)+'px';cap.innerHTML=(ln&&cur&&cur[0]!=='s10')?'<span>'+ln.text+'</span>':'';
 };
 fetch('timing.json').then(r=>r.json()).then(j=>{T=j;j.lines.forEach(l=>T[l.id]=l);DUR=j.duration;build();document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.decode()))).then(()=>{window.READY=1})});
