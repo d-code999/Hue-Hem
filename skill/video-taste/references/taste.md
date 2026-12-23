@@ -152,3 +152,6 @@ seem to disagree, follow the quote.
 
 - 23 Dec 2026, Madras v2: "The whole ads part where the seller turns the very disadvantage into an ads tagline or turned it into a marketing strategy which made the buyers want the shirt even more. This is how I want the script to change."
   Rule: the clever turn is the heart of a case file. Give it room: how bad it got, what anyone else would do, what they did instead, the line itself, then how people reacted. Never one sentence.
+
+- 23 Dec 2026, Madras v3: Divya asked for the reason buyers went crazy ("every time... you will get a new pattern... people will think, oh, you have bought a new shirt").
+  Rule: when a crowd wants something, say why in one line, as a benefit the viewer would want too.

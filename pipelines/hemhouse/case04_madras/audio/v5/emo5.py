@@ -1,0 +1,3 @@
+V="A lively American woman in her mid twenties with a warm, bright, natural voice, talking to her best friend. Not a narrator, not reading. "
+P=[("5new","Because the seller goes, every time you wash it, you get a new pattern! So everyone thinks you bought a new shirt!","Gleeful, gossipy and quick, letting a friend in on a brilliant trick, impressed and laughing, voice rising to a delighted peak on new shirt."),
+("6new","Because the seller goes, every time you wash it, you get a new pattern! So everyone thinks you bought a new shirt!","Playful and conspiratorial, amazed at how clever it is, quick and flowing in one breath, with a cheeky laugh in the voice at the end.")]

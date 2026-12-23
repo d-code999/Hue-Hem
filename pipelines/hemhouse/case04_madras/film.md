@@ -13,3 +13,4 @@ Format: Tia's Case Files, same as Zara v4 and The snub v3. 35 to 55 s.
 | D | 23 Dec | voice v3 approved ("Yeah, great. Go ahead and make the video"). Film v2 sent |
 | D | 23 Dec | film v2: Divya wants the ad turnaround told properly (the flaw became the tagline and made buyers want it more). New middle written and recorded, voice v4 sent; film waits for the yes |
 | D | 23 Dec | voice v4 approved at 81 s. Film v3 sent |
+| D | 23 Dec | Divya asked for the "new pattern every wash" reason. Checked, added, film v4 sent |

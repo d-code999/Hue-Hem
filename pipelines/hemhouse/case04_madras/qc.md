@@ -1,4 +1,9 @@
-# QC, v3, 23 Dec 2026
+# QC, v4, 23 Dec 2026
+- Added at Divya's request: "Because the seller goes, every time you wash it, you get a new pattern! So everyone thinks you bought a new shirt!" (0:50 to 0:56, three new shots). The rest of the voice is the approved recording, untouched.
+- 87.4 s, -14.1 LUFS, true peak -1.4 dBTP, voice sync 0 ms, no black frames, no frozen spans over 1 s, 14/14 passages recognised in the finished mix ("Hem" is heard as "him").
+- pacing_qa: 0 fail, 2 warn (the scream pause; two lines rushed on purpose). Not yet played on a phone.
+
+## v3, 23 Dec 2026
 - New middle (0:32 to 0:59): the flaw becomes the ad. 13 new shots; voice v4 approved by Divya ("this one looks perfect. I mean, sounds perfect").
 - 81.3 s, -14.1 LUFS, true peak -1.6 dBTP, voice sync 0 ms, no black frames, no frozen spans over 1 s, 13/13 passages recognised in the finished mix ("Hem" is heard as "him").
 - pacing_qa: 0 fail, 2 warn (the scream pause; two lines rushed on purpose).

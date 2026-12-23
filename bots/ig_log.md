@@ -58,3 +58,4 @@ Followers 152. Only one new post since 17 Dec.
 - Divya chose Bella (acted), asked for concern at the washing machine and more emotion. Voice v3 sent, 63.5 s. New method: act in Qwen, convert to Bella (saved in tell-it-like-a-friend).
 - Voice v3 approved. Film v2: 63.5 s, -14.1 LUFS, 0 fail/3 warn, re-cut to the told story. Awaiting verdict; YouTube cut ("Hit subscribe") comes after.
 - Film v3: 81.3 s, new middle where the flaw becomes the ad, 0 fail/2 warn. Awaiting verdict.
+- Film v4: 87.4 s, added why buyers wanted it (new pattern every wash). 0 fail/2 warn. Awaiting verdict.

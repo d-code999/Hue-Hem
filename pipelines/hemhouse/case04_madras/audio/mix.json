@@ -47,7 +47,7 @@
     "fade": 0.2
    },
    {
-    "at": 55.088,
+    "at": 61.161,
     "do": "out",
     "fade": 0.1
    },
@@ -296,6 +296,28 @@
    "under_voice_db": 13
   },
   {
+   "file": "sounds/whoosh.wav",
+   "at": "why:every-0.1",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/splash.wav",
+   "at": "why:wash-0.05",
+   "under_voice_db": 16,
+   "align": "start"
+  },
+  {
+   "file": "sounds/splash.wav",
+   "at": "why:new-0.05",
+   "under_voice_db": 16,
+   "align": "start"
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": 55.218,
+   "under_voice_db": 14
+  },
+  {
    "file": "sounds/washer.wav",
    "at": "want.start",
    "under_voice_db": 18,
@@ -309,13 +331,13 @@
   },
   {
    "file": "sounds/pages.wav",
-   "at": 53.028,
+   "at": 59.101,
    "under_voice_db": 14,
    "align": "start"
   },
   {
    "file": "sounds/pages.wav",
-   "at": 53.748,
+   "at": 59.821,
    "under_voice_db": 14,
    "align": "start"
   },
@@ -327,12 +349,12 @@
   },
   {
    "file": "sounds/pop.wav",
-   "at": 55.308,
+   "at": 61.381,
    "under_voice_db": 15
   },
   {
    "file": "sounds/thud.wav",
-   "at": 55.968,
+   "at": 62.041,
    "under_voice_db": 15
   },
   {
@@ -415,17 +437,17 @@
   },
   {
    "file": "sounds/step.wav",
-   "at": 79.42,
+   "at": 85.493,
    "under_voice_db": 15
   },
   {
    "file": "sounds/step.wav",
-   "at": 79.62,
+   "at": 85.693,
    "under_voice_db": 15
   },
   {
    "file": "sounds/step.wav",
-   "at": 79.82,
+   "at": 85.893,
    "under_voice_db": 15
   },
   {

@@ -24,3 +24,4 @@ Cut: "a million yards" (one source), the Yale story (Caravan calls it apocryphal
 | "Instead of fighting each other they came up with a solution that was sheer marketing genius": the Seventeen interview, photos captioned "guaranteed to bleed" | Gentleman's Gazette | medium; Wikipedia credits Ogilvy. Say "they", name no one |
 | 1966 ad: "guaranteed to bleed", colours "blend together into distinctively muted and subdued colorings" | John Plain ad, quoted on Wikipedia | strong |
 | "customers couldn't wait to see their Madras shirts fade fast enough"; "within days... thousands of requests" | Gentleman's Gazette | medium, one source |
+| Seller's pitch: the cloth "would bleed with every wash, creating a new kind of check and a 'new' garment" | CNN via Yahoo, from Bachi Karkaria's biography of Nair (opened) | medium, one source, relayed. "Everyone thinks you bought a new shirt" is Tia's paraphrase, not a quote |
