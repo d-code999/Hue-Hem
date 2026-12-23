@@ -1,0 +1,9 @@
+V="A lively American woman in her mid twenties with a warm, bright, natural voice, talking to her best friend. Not a narrator, not reading. "
+P=[("1open","Okay, so you know what happened? My brother had this big interview, and he'd ironed his white shirt, like, twice. And I, being the helpful sister, washed it with my new red one.","Cheerful, gossipy and quick, pleased with herself, playful sarcasm on helpful sister."),
+("2pink","So I open the machine, and everything is pink. My towel's pink, my socks are pink, and then I pull out his shirt, and, oh my god.","Her stomach drops. Worried and guilty, voice trembling and getting quieter and higher with rising dread at each item, then a horrified, breathless whisper on oh my god. No smile at all."),
+("3ny","And the crazy thing is, this exact thing happened in New York, in nineteen fifty-eight! There was this Indian cotton, Madras, and the seller literally warned them the colour runs, and the importer just forgot to tell the shop!","Amazed gossip, wide-eyed, speeding up, then total disbelief and outrage on forgot."),
+("4sue","So now they're threatening to sue the seller! Hit follow, because this next bit is genius.","Angry at how unfair it is, indignant, then suddenly leaning in, mischievous and excited."),
+("5ads","The ads go, guaranteed to bleed! And suddenly, everybody wants one. Same shirt!","Delighted and astonished, laughing in disbelief."),
+("6bro","So I look at my brother, sitting there, so sad, and I'm like, wait, put it on. And I swear, pink lit up his whole face!","Soft, tender and sorry for him, almost teary, then hope arriving on wait, then wonder and joy, voice glowing."),
+("7hue","And he found his colour by accident! You can just find yours, on Hue and Hem.","Relieved, happy, proud of him, warm and friendly."),
+("8send","And we all have that one friend who looks amazing... sometimes. Send them this.","Fond and sincere, then dry teasing on sometimes, stifling a giggle.")]

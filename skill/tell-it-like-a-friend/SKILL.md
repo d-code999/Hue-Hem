@@ -36,6 +36,14 @@ A pause is allowed only when: something happens on screen that we need to watch 
 5. Other characters overlap or jump in on the last word. People interrupt.
 6. Tighten after recording: cut every silence that isn't earned down to about 0.15 s. Don't slow a voice to fill a picture; the picture follows the voice.
 
+### Tia's voice: act first, then Bella (chosen by Divya, 23 Dec 2026)
+One setting for a whole story gives one mood. Cut the passages at every **change of feeling** (about 5 to 10 s each) and give each its own direction: what just happened to her, how her body feels, which word it lands on, how it changes by the end. "Her stomach drops, voice getting quieter with each item, breathless whisper on oh my god", not "worried".
+1. Act each passage in Qwen3-TTS VoiceDesign, two seeds.
+2. Turn the take into Bella with Chatterbox voice conversion (it keeps the acting and changes only the voice). Bella likeness went from about 0.75 to 0.95. Synthetic voices only.
+3. Bad news is slower and quieter than the line before it. Tender lines too.
+Scripts and directions: `pipelines/hemhouse/case04_madras/audio/v3/`. Reference clip: `bella_reference.mp3` there.
+Words that blur when converted ("send them this") get rewritten ("send this to them"), then checked with speech recognition.
+
 ## 5. Check (`scripts/natural.py file.wav`)
 | Measure | Aim | Old film |
 |---|---|---|

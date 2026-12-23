@@ -55,3 +55,4 @@ Followers 152. Only one new post since 17 Dec.
 - 55.0 s, -14.2 LUFS, pacing_qa 0 fail/3 warn. First two-voice film (Tia and her brother). Pack: episodes/queue/2026-12-24_CaseFile04_Madras_DRAFT.md
 - Lesson: small full-body characters read as frozen when they stop walking; keep a bob or a prop moving, and run freezedetect on the hook.
 - Divya on v1: loves emotions and animation; delivery sounds read, not told. Cause: our own rules asked for short lines and gaps. Rules rewritten, skill `tell-it-like-a-friend` added, two retold voices sent for a pick.
+- Divya chose Bella (acted), asked for concern at the washing machine and more emotion. Voice v3 sent, 63.5 s. New method: act in Qwen, convert to Bella (saved in tell-it-like-a-friend).
