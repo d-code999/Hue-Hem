@@ -1,0 +1,266 @@
+{
+ "lang": "en-us",
+ "engine": "kokoro",
+ "voice": "af_bella",
+ "speed": 1.0,
+ "format": "short",
+ "lead": 0.1,
+ "tail": 0.5,
+ "lines": [
+  {
+   "id": "hook",
+   "job": "turn",
+   "text": "This shirt ruined people's laundry. Then everyone wanted one.",
+   "spoken": "This shirt ruined people's laundry. Then everyone wanted one.",
+   "speed": 0.989,
+   "pitch": 0.1,
+   "pause": 0.35,
+   "emphasis": [
+    "ruined",
+    "everyone"
+   ],
+   "direction": "leaning in, a friend starting a story"
+  },
+  {
+   "id": "new",
+   "job": "setup",
+   "text": "One new shirt. In with the whites.",
+   "spoken": "One new shirt. In with the whites.",
+   "speed": 0.96,
+   "pitch": 0.5,
+   "pause": 0.85,
+   "emphasis": [
+    "whites"
+   ],
+   "direction": "cheerful, busy; the washer runs and dings in the pause"
+  },
+  {
+   "id": "pink",
+   "job": "build",
+   "text": "My towel. My socks. My brother's... interview shirt.",
+   "spoken": "My towel. [0.16] My socks. [0.24] My brother's... interview shirt.",
+   "speed": 0.902,
+   "pitch": -0.2,
+   "pause": 0.5,
+   "emphasis": [
+    "interview"
+   ],
+   "direction": "smaller each time; the dread grows"
+  },
+  {
+   "id": "iron",
+   "job": "land",
+   "text": "He ironed it last night. Twice.",
+   "spoken": "He ironed it last night. [0.18] Twice.",
+   "speed": 0.864,
+   "pitch": -0.5,
+   "pause": 0.6,
+   "emphasis": [
+    "Twice"
+   ],
+   "direction": "barely a whisper, guilt"
+  },
+  {
+   "id": "b_hour",
+   "job": "turn",
+   "text": "My interview's in an hour!",
+   "spoken": "My interview's in an hour!",
+   "speed": 1.037,
+   "pitch": 0.8,
+   "pause": 1.35,
+   "emphasis": [
+    "hour"
+   ],
+   "direction": "panic; the real scream fills the pause",
+   "voice": "am_puck"
+  },
+  {
+   "id": "same",
+   "job": "setup",
+   "text": "1958, New York. Same disaster.",
+   "spoken": "Nineteen fifty-eight, New York. Same disaster.",
+   "speed": 0.96,
+   "pitch": 0.1,
+   "pause": 0.25,
+   "emphasis": [
+    "Same"
+   ],
+   "direction": "gossip"
+  },
+  {
+   "id": "warn",
+   "job": "build",
+   "text": "The Indian seller warned the importer. Who forgot to tell the shop!",
+   "spoken": "The Indian seller warned the importer. [0.10] Who forgot, to tell the shop!",
+   "speed": 0.95,
+   "pitch": 0.2,
+   "pause": 0.38,
+   "emphasis": [
+    "forgot"
+   ],
+   "direction": "outrage on forgot"
+  },
+  {
+   "id": "sue",
+   "job": "build",
+   "text": "They threatened to sue the seller.",
+   "spoken": "They threatened to sue the seller.",
+   "speed": 0.931,
+   "pitch": -0.2,
+   "pause": 0.32,
+   "emphasis": [
+    "sue"
+   ],
+   "direction": "tense"
+  },
+  {
+   "id": "follow",
+   "job": "build",
+   "text": "Hit follow while he fixes his tie.",
+   "spoken": "Hit follow while he fixes his tie.",
+   "speed": 0.96,
+   "pitch": 0.5,
+   "pause": 0.35,
+   "emphasis": [
+    "follow"
+   ],
+   "direction": "a wink, quick aside"
+  },
+  {
+   "id": "mir",
+   "job": "build",
+   "text": "He called it a miracle.",
+   "spoken": "He called it a miracle.",
+   "speed": 0.922,
+   "pitch": 0.2,
+   "pause": 0.28,
+   "emphasis": [
+    "miracle"
+   ],
+   "direction": "amused, impressed"
+  },
+  {
+   "id": "ads",
+   "job": "reveal",
+   "text": "The ads said: guaranteed to bleed.",
+   "spoken": "The ads said: [0.18] guaranteed, to bleed.",
+   "speed": 0.883,
+   "pitch": -0.4,
+   "pause": 0.6,
+   "emphasis": [
+    "guaranteed"
+   ],
+   "direction": "slow, delicious; then silence"
+  },
+  {
+   "id": "all",
+   "job": "land",
+   "text": "Everybody wanted one.",
+   "spoken": "Everybody wanted one.",
+   "speed": 0.95,
+   "pitch": 0.3,
+   "pause": 0.45,
+   "emphasis": [
+    "Everybody"
+   ],
+   "direction": "can you believe it"
+  },
+  {
+   "id": "saw",
+   "job": "turn",
+   "text": "They changed how people saw the shirt. So I looked at my brother again.",
+   "spoken": "They changed how people saw the shirt. [0.25] So I looked at my brother again.",
+   "speed": 0.902,
+   "pitch": -0.4,
+   "pause": 0.5,
+   "emphasis": [
+    "saw",
+    "again"
+   ],
+   "direction": "quiet, tender, an idea arriving"
+  },
+  {
+   "id": "lit",
+   "job": "reveal",
+   "text": "And pink... lit up his whole face.",
+   "spoken": "And pink... [0.35] lit up his whole face.",
+   "speed": 0.845,
+   "pitch": -0.3,
+   "pause": 0.62,
+   "emphasis": [
+    "pink",
+    "face"
+   ],
+   "direction": "wonder, soft smile"
+  },
+  {
+   "id": "b_job",
+   "job": "turn",
+   "text": "I got the job!",
+   "spoken": "I got the job!",
+   "speed": 0.96,
+   "pitch": 0.8,
+   "pause": 0.62,
+   "emphasis": [
+    "job"
+   ],
+   "direction": "bursting, joyful",
+   "voice": "am_puck"
+  },
+  {
+   "id": "acc",
+   "job": "land",
+   "text": "He found his colour by accident. Find yours on Hue and Hem.",
+   "spoken": "He found his colour by accident. [0.15] Find yours, on Hue and Hem.",
+   "speed": 0.931,
+   "pitch": 0,
+   "pause": 0.4,
+   "emphasis": [
+    "accident",
+    "yours"
+   ],
+   "direction": "warm, to the viewer"
+  },
+  {
+   "id": "send",
+   "job": "build",
+   "text": "We all have a friend who looks amazing. Sometimes.",
+   "spoken": "We all have a friend who looks amazing. [0.42] Sometimes.",
+   "speed": 0.941,
+   "pitch": 0.2,
+   "pause": 0.45,
+   "emphasis": [
+    "amazing",
+    "Sometimes"
+   ],
+   "direction": "fond, then deadpan"
+  },
+  {
+   "id": "make",
+   "job": "land",
+   "text": "Send this. Make it always.",
+   "spoken": "Send this. Make it always.",
+   "speed": 0.922,
+   "pitch": 0.1,
+   "pause": 0.45,
+   "emphasis": [
+    "always"
+   ],
+   "direction": "kind"
+  },
+  {
+   "id": "b_next",
+   "job": "land",
+   "text": "Do these next.",
+   "spoken": "Do these next.",
+   "speed": 0.902,
+   "pitch": 0.3,
+   "pause": 0.05,
+   "emphasis": [
+    "these"
+   ],
+   "direction": "proud, casual",
+   "voice": "am_puck"
+  }
+ ]
+}

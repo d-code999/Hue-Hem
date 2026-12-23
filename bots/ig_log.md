@@ -50,3 +50,7 @@ Followers 152. Only one new post since 17 Dec.
 - v2, 57.6 s: new acted opening (enters, side eye, once-over, eye roll) after Divya's "build up is again missing". Rule saved in taste.md, feel-the-story, character-acting, video-taste and the playbook Gate.
 - v3, 59.0 s: new last line "Want to try them on?" after Divya's note on "walk slower". Rule saved in taste.md and feel-the-story.
 - v3 APPROVED by Divya ("Works great"). Ready for Divya to post.
+
+## 23 Dec 2026: Tia's Case Files #4 "The shirt that ruined the laundry", DRAFT
+- 55.0 s, -14.2 LUFS, pacing_qa 0 fail/3 warn. First two-voice film (Tia and her brother). Pack: episodes/queue/2026-12-24_CaseFile04_Madras_DRAFT.md
+- Lesson: small full-body characters read as frozen when they stop walking; keep a bob or a prop moving, and run freezedetect on the hook.

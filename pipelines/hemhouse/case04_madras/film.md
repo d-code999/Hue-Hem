@@ -6,3 +6,5 @@ Format: Tia's Case Files, same as Zara v4 and The snub v3. 35 to 55 s.
 | B | 22 Dec | script draft 1 sent to Divya |
 | B | 22 Dec | draft 1: share line, payoff, follow line and app moment missing. Draft 2 sent |
 | B | 23 Dec | draft 2: ending must be about knowing your colours; share line too rare; shorten. Draft 3 sent |
+| B | 23 Dec | draft 3 approved: "yes, make the film with the "sometimes" share line" |
+| D | 23 Dec | v1 sent, waiting |

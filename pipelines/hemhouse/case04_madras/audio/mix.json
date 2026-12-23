@@ -1,0 +1,309 @@
+{
+ "music": {
+  "file": "sounds/bed.wav",
+  "under_voice_db": 26,
+  "duck_db": 5,
+  "fade_in": 0.2,
+  "fade_out": 0.2,
+  "cues": [
+   {
+    "at": "pink:socks",
+    "do": "out",
+    "fade": 0.3
+   },
+   {
+    "at": "same.start-0.1",
+    "do": "in",
+    "fade": 0.2
+   },
+   {
+    "at": "warn:forgot-0.1",
+    "do": "out",
+    "fade": 0.05
+   },
+   {
+    "at": "sue.start-0.1",
+    "do": "in",
+    "fade": 0.3
+   },
+   {
+    "at": "ads:guaranteed-0.1",
+    "do": "out",
+    "fade": 0.05
+   },
+   {
+    "at": "all.start-0.05",
+    "do": "in",
+    "fade": 0.1
+   },
+   {
+    "at": "saw.start-0.1",
+    "do": "out",
+    "fade": 0.4
+   },
+   {
+    "at": "lit:lit",
+    "do": "in",
+    "fade": 0.6
+   },
+   {
+    "at": "send:sometimes-0.1",
+    "do": "out",
+    "fade": 0.05
+   },
+   {
+    "at": "make.start-0.1",
+    "do": "in",
+    "fade": 0.3
+   },
+   {
+    "at": "b_next.start-0.3",
+    "do": "out",
+    "fade": 0.2
+   }
+  ]
+ },
+ "sfx": [
+  {
+   "file": "sounds/step.wav",
+   "at": 0.224,
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": 0.673,
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": 1.122,
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": 1.571,
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/whoosh.wav",
+   "at": "new:shirt-0.22",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/splash.wav",
+   "at": "new:shirt+0.22",
+   "under_voice_db": 17,
+   "align": "start"
+  },
+  {
+   "file": "sounds/door.wav",
+   "at": "new:whites+0.1",
+   "under_voice_db": 14
+  },
+  {
+   "file": "sounds/washer.wav",
+   "at": "new:whites+0.35",
+   "under_voice_db": 17,
+   "align": "start"
+  },
+  {
+   "file": "sounds/bell.wav",
+   "at": "pink.start-0.42",
+   "under_voice_db": 16,
+   "align": "start"
+  },
+  {
+   "file": "sounds/look1.wav",
+   "at": "pink:towel-0.05",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/look2.wav",
+   "at": "pink:socks-0.05",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/look3.wav",
+   "at": "pink:interview-0.05",
+   "under_voice_db": 15
+  },
+  {
+   "file": "sounds/steam.wav",
+   "at": "iron:ironed",
+   "under_voice_db": 18,
+   "align": "start"
+  },
+  {
+   "file": "sounds/steam.wav",
+   "at": "iron:twice-0.05",
+   "under_voice_db": 16,
+   "align": "start"
+  },
+  {
+   "file": "sounds/ticks.wav",
+   "at": "iron.end+0.14",
+   "under_voice_db": 15,
+   "align": "start"
+  },
+  {
+   "file": "sounds/scream.wav",
+   "at": "b_hour.end+0.06",
+   "under_voice_db": -6,
+   "align": "start"
+  },
+  {
+   "file": "sounds/stamp.wav",
+   "at": "same.start-0.05",
+   "under_voice_db": 15
+  },
+  {
+   "file": "sounds/deflate.wav",
+   "at": "same:disaster",
+   "under_voice_db": 17,
+   "align": "start"
+  },
+  {
+   "file": "sounds/look1.wav",
+   "at": "warn:warned-0.05",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/pages.wav",
+   "at": "warn:importer+0.3",
+   "under_voice_db": 18,
+   "align": "start"
+  },
+  {
+   "file": "sounds/thud.wav",
+   "at": "warn:forgot-0.02",
+   "under_voice_db": 10
+  },
+  {
+   "file": "sounds/pages.wav",
+   "at": "sue.start+0.1",
+   "under_voice_db": 15,
+   "align": "start"
+  },
+  {
+   "file": "sounds/pages.wav",
+   "at": "sue.start+0.75",
+   "under_voice_db": 15,
+   "align": "start"
+  },
+  {
+   "file": "sounds/whoosh.wav",
+   "at": "follow.start-0.12",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": "follow:follow",
+   "under_voice_db": 12
+  },
+  {
+   "file": "sounds/whoosh.wav",
+   "at": "mir.start-0.12",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/stamp.wav",
+   "at": "ads:guaranteed-0.02",
+   "under_voice_db": 7
+  },
+  {
+   "file": "sounds/stamp.wav",
+   "at": "ads:bleed-0.02",
+   "under_voice_db": 6
+  },
+  {
+   "file": "sounds/cheer.wav",
+   "at": "all.start-0.05",
+   "under_voice_db": 14,
+   "align": "start"
+  },
+  {
+   "file": "sounds/warm.wav",
+   "at": "lit:lit-0.05",
+   "under_voice_db": 12,
+   "align": "start"
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": "lit:whole",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/door.wav",
+   "at": "b_job.start-0.28",
+   "under_voice_db": 10
+  },
+  {
+   "file": "sounds/cheer.wav",
+   "at": "b_job.start",
+   "under_voice_db": 12,
+   "align": "start"
+  },
+  {
+   "file": "sounds/whoosh.wav",
+   "at": "acc:find-0.12",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/chime.wav",
+   "at": "acc:hue",
+   "under_voice_db": 14
+  },
+  {
+   "file": "sounds/flick.wav",
+   "at": "send:who",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/chime.wav",
+   "at": "send:amazing",
+   "under_voice_db": 16
+  },
+  {
+   "file": "sounds/deflate.wav",
+   "at": "send:sometimes-0.05",
+   "under_voice_db": 10,
+   "align": "start"
+  },
+  {
+   "file": "sounds/whoosh.wav",
+   "at": "make:this",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/chime.wav",
+   "at": "make:always",
+   "under_voice_db": 13
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": 53.06,
+   "under_voice_db": 14
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": 53.28,
+   "under_voice_db": 14
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": 53.5,
+   "under_voice_db": 14
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": "b_next.end+0.1",
+   "under_voice_db": 18
+  }
+ ],
+ "ambience": {
+  "file": "sounds/air.wav",
+  "under_voice_db": 42
+ },
+ "target_lufs": -14,
+ "true_peak": -1.5
+}
