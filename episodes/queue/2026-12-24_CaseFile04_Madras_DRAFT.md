@@ -7,7 +7,7 @@
 Send this to the friend who looks amazing... sometimes.
 
 In 1958, an Indian cotton called Madras went on sale in New York. The seller had warned the importer: cold water, gently, the colours run. Nobody told the shop. Laundry everywhere paid the price.
-Then came the twist. A magazine called it a miracle, and ads sold it as "guaranteed to bleed". Same shirt, seen differently.
+Then came the twist. Instead of hiding the flaw, they put it in the ad: "guaranteed to bleed". Same shirt, same problem. It just became the reason to buy it.
 
 Colour works like that on your face too. The right one makes people notice you. The wrong one makes them ask if you're tired.
 Stop finding yours by accident: colour analysis at huenhem.com.
@@ -16,7 +16,7 @@ Which colour gets you the most compliments?
 
 #ColourAnalysis #MadrasFabric #FashionHistory #IndianTextiles #WhatColoursSuitMe
 
-As told by Captain C.P. Krishnan Nair's biographer, via CNN. Fabric photo: MadrasFabricPreppy, Wikimedia Commons, CC BY-SA 4.0, cropped and darkened.
+As told by Captain C.P. Krishnan Nair's biographer (via CNN) and Gentleman's Gazette. Fabric photo: MadrasFabricPreppy, Wikimedia Commons, CC BY-SA 4.0, cropped and darkened.
 ```
 Pinned comment: `Sources: CNN on Bachi Karkaria's biography of Captain Nair; Gentleman's Gazette; Heddels; John Plain catalogue ad, 1966. Most of the 1958 story comes from Captain Nair's own account.`
 
