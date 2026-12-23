@@ -42,4 +42,4 @@ def cheer():
 def flick(): return mix([(0,tom(900,1500,.05),.6),(0,noise(.05,.012),.5)],.1)
 for n,f in dict(washer=washer,steam=steam,ticks=ticks,splash=splash,warm=warm,cheer=cheer,flick=flick,thud=thud,air=air,bell=bell,look1=lambda:note(523),look2=lambda:note(415),look3=lambda:note(262),pages=pages,stamp=stamp,door=door,step=steps,deflate=deflate,lamp=lamp,chime=s.shimmer,whoosh=s.whoosh,pop=s.pop).items():
     y=f(); sf.write(f'{H}/sounds/{n}.wav',(y/np.abs(y).max()*.8).astype('float32'),SR)
-y=s.music(66); sf.write(H+'/sounds/bed.wav',(y/np.abs(y).max()*.7).astype('float32'),SR)
+y=s.music(84); sf.write(H+'/sounds/bed.wav',(y/np.abs(y).max()*.7).astype('float32'),SR)

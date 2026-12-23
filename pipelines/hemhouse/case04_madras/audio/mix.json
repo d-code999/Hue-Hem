@@ -22,18 +22,33 @@
     "fade": 0.05
    },
    {
-    "at": "sue.start-0.1",
+    "at": "fury.start-0.1",
+    "do": "in",
+    "fade": 0.2
+   },
+   {
+    "at": "turn.start-0.05",
+    "do": "out",
+    "fade": 0.3
+   },
+   {
+    "at": "turn:hit-0.05",
     "do": "in",
     "fade": 0.3
    },
    {
-    "at": "ads:guaranteed-0.1",
+    "at": "ad:guaranteed-0.1",
     "do": "out",
     "fade": 0.05
    },
    {
-    "at": "ads:suddenly-0.05",
+    "at": "ad:like",
     "do": "in",
+    "fade": 0.2
+   },
+   {
+    "at": 55.088,
+    "do": "out",
     "fade": 0.1
    },
    {
@@ -183,47 +198,152 @@
    "under_voice_db": 11
   },
   {
-   "file": "sounds/pages.wav",
-   "at": "sue.start+0.1",
-   "under_voice_db": 16,
+   "file": "sounds/stamp.wav",
+   "at": "fury:furious-0.02",
+   "under_voice_db": 15
+  },
+  {
+   "file": "sounds/splash.wav",
+   "at": "fury:clothes",
+   "under_voice_db": 17,
    "align": "start"
   },
   {
+   "file": "sounds/step.wav",
+   "at": "fury:the+0.0",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": "fury:lawyers",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/step.wav",
+   "at": "fury:lawyers+0.22",
+   "under_voice_db": 17
+  },
+  {
    "file": "sounds/pages.wav",
-   "at": "sue:threatening",
-   "under_voice_db": 16,
+   "at": "fury:sue-0.1",
+   "under_voice_db": 14,
    "align": "start"
   },
   {
-   "file": "sounds/pop.wav",
-   "at": "sue:follow",
-   "under_voice_db": 12
+   "file": "sounds/thud.wav",
+   "at": "fury:sue",
+   "under_voice_db": 14
   },
   {
-   "file": "sounds/whoosh.wav",
-   "at": "sue:this-0.1",
-   "under_voice_db": 18
+   "file": "sounds/deflate.wav",
+   "at": "turn:sorry-0.05",
+   "under_voice_db": 15,
+   "align": "start"
   },
   {
    "file": "sounds/stamp.wav",
-   "at": "ads:guaranteed-0.02",
+   "at": "turn:nope-0.05",
+   "under_voice_db": 11
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": "turn:follow",
+   "under_voice_db": 12
+  },
+  {
+   "file": "sounds/chime.wav",
+   "at": "turn:genius-0.1",
+   "under_voice_db": 14
+  },
+  {
+   "file": "sounds/whoosh.wav",
+   "at": "turn:one-0.1",
+   "under_voice_db": 18
+  },
+  {
+   "file": "sounds/thud.wav",
+   "at": "turn:wrong",
+   "under_voice_db": 15
+  },
+  {
+   "file": "sounds/whoosh.wav",
+   "at": "turn:put-0.1",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/thud.wav",
+   "at": "turn:put+0.42",
+   "under_voice_db": 14
+  },
+  {
+   "file": "sounds/pop.wav",
+   "at": "turn:ad-0.04",
+   "under_voice_db": 15
+  },
+  {
+   "file": "sounds/stamp.wav",
+   "at": "ad:guaranteed-0.02",
    "under_voice_db": 9
   },
   {
    "file": "sounds/stamp.wav",
-   "at": "ads:bleed-0.02",
+   "at": "ad:bleed-0.02",
    "under_voice_db": 8
   },
   {
+   "file": "sounds/chime.wav",
+   "at": "ad:special-0.05",
+   "under_voice_db": 13
+  },
+  {
+   "file": "sounds/washer.wav",
+   "at": "want.start",
+   "under_voice_db": 18,
+   "align": "start"
+  },
+  {
+   "file": "sounds/splash.wav",
+   "at": "want:bleed",
+   "under_voice_db": 16,
+   "align": "start"
+  },
+  {
+   "file": "sounds/pages.wav",
+   "at": 53.028,
+   "under_voice_db": 14,
+   "align": "start"
+  },
+  {
+   "file": "sounds/pages.wav",
+   "at": 53.748,
+   "under_voice_db": 14,
+   "align": "start"
+  },
+  {
    "file": "sounds/cheer.wav",
-   "at": "ads:suddenly",
+   "at": "want:thousands",
    "under_voice_db": 15,
    "align": "start"
   },
   {
    "file": "sounds/pop.wav",
-   "at": 40.364,
+   "at": 55.308,
    "under_voice_db": 15
+  },
+  {
+   "file": "sounds/thud.wav",
+   "at": 55.968,
+   "under_voice_db": 15
+  },
+  {
+   "file": "sounds/flick.wav",
+   "at": "want:just",
+   "under_voice_db": 17
+  },
+  {
+   "file": "sounds/chime.wav",
+   "at": "want:reason",
+   "under_voice_db": 14
   },
   {
    "file": "sounds/look3.wav",
@@ -295,17 +415,17 @@
   },
   {
    "file": "sounds/step.wav",
-   "at": 61.594,
+   "at": 79.42,
    "under_voice_db": 15
   },
   {
    "file": "sounds/step.wav",
-   "at": 61.794,
+   "at": 79.62,
    "under_voice_db": 15
   },
   {
    "file": "sounds/step.wav",
-   "at": 61.994,
+   "at": 79.82,
    "under_voice_db": 15
   },
   {

@@ -1,4 +1,10 @@
-# QC, v2, 23 Dec 2026
+# QC, v3, 23 Dec 2026
+- New middle (0:32 to 0:59): the flaw becomes the ad. 13 new shots; voice v4 approved by Divya ("this one looks perfect. I mean, sounds perfect").
+- 81.3 s, -14.1 LUFS, true peak -1.6 dBTP, voice sync 0 ms, no black frames, no frozen spans over 1 s, 13/13 passages recognised in the finished mix ("Hem" is heard as "him").
+- pacing_qa: 0 fail, 2 warn (the scream pause; two lines rushed on purpose).
+- Not yet played on a phone.
+
+## v2, 23 Dec 2026
 - New voice (Bella, acted moment by moment, approved by Divya) and a full re-cut to it: 29 shots, five of them new (halo, opening the machine, "oh my god" close-up, aside to camera, ruined/wanted split).
 - 63.5 s (8.5 s over the 55 s Gate limit), -14.1 LUFS, true peak -1.6 dBTP, voice sync 0 ms, no black frames, no frozen spans over 1 s, 11/11 passages recognised in the finished mix ("Hem" is heard as "him").
 - pacing_qa: 0 fail, 3 warn. The 1.6 s pause is the scream; b_job is rushed on purpose; no added silence before the ads line, by the new story rule.

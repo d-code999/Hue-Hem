@@ -1,5 +1,5 @@
 {
- "duration": 63.494,
+ "duration": 81.32,
  "scream": 19.343,
  "lines": [
   {
@@ -561,314 +561,653 @@
     }
    ],
    "job": "build",
-   "pause_after": 0.1,
+   "pause_after": 0.08,
    "match": 1.0,
    "heard": "And the crazy thing is, this exact thing happened in New York, in 1958! There was this Indian cotton, Madras, and the seller literally warned them the colour runs, and the importer just forgot to tell the shop!"
   },
   {
-   "id": "sue",
-   "text": "So now they're threatening to sue the seller! Hit follow, because this next bit is genius.",
-   "start": 31.595,
-   "end": 36.004,
+   "id": "fury",
+   "text": "So now the customers are furious, their clothes are ruined, and the lawyers are threatening to sue the seller!",
+   "start": 31.575,
+   "end": 36.69,
    "words": [
     {
      "w": "So",
-     "start": 31.595,
-     "end": 31.855
+     "start": 31.575,
+     "end": 31.755
     },
     {
      "w": "now",
-     "start": 31.855,
-     "end": 32.095
-    },
-    {
-     "w": "they're",
-     "start": 32.095,
-     "end": 32.355
-    },
-    {
-     "w": "threatening",
-     "start": 32.355,
-     "end": 32.615
-    },
-    {
-     "w": "to",
-     "start": 32.615,
-     "end": 32.895
-    },
-    {
-     "w": "sue",
-     "start": 32.895,
-     "end": 33.055
+     "start": 31.755,
+     "end": 31.955
     },
     {
      "w": "the",
-     "start": 33.055,
-     "end": 33.195
+     "start": 31.955,
+     "end": 32.135
     },
     {
-     "w": "seller!",
-     "start": 33.195,
-     "end": 33.535
+     "w": "customers",
+     "start": 32.135,
+     "end": 32.515
     },
     {
-     "w": "Hit",
-     "start": 33.855,
-     "end": 33.955
+     "w": "are",
+     "start": 32.515,
+     "end": 32.815
     },
     {
-     "w": "follow,",
-     "start": 33.955,
-     "end": 34.295
+     "w": "furious,",
+     "start": 32.815,
+     "end": 33.275
     },
     {
-     "w": "because",
-     "start": 34.295,
-     "end": 34.635
+     "w": "their",
+     "start": 33.575,
+     "end": 33.735
     },
     {
-     "w": "this",
-     "start": 34.635,
+     "w": "clothes",
+     "start": 33.735,
+     "end": 34.035
+    },
+    {
+     "w": "are",
+     "start": 34.035,
+     "end": 34.215
+    },
+    {
+     "w": "ruined,",
+     "start": 34.215,
+     "end": 34.455
+    },
+    {
+     "w": "and",
+     "start": 34.455,
+     "end": 34.695
+    },
+    {
+     "w": "the",
+     "start": 34.695,
      "end": 34.815
     },
     {
-     "w": "next",
+     "w": "lawyers",
      "start": 34.815,
-     "end": 35.075
+     "end": 35.055
     },
     {
-     "w": "bit",
-     "start": 35.075,
-     "end": 35.275
+     "w": "are",
+     "start": 35.055,
+     "end": 35.295
     },
     {
-     "w": "is",
-     "start": 35.275,
-     "end": 35.475
-    },
-    {
-     "w": "genius.",
-     "start": 35.475,
-     "end": 35.775
-    }
-   ],
-   "job": "build",
-   "pause_after": 0.12,
-   "match": 1.0,
-   "heard": "So now they're threatening to sue the seller! Hit follow, because this next bit is genius."
-  },
-  {
-   "id": "ads",
-   "text": "The ads go, guaranteed to bleed! And suddenly, everybody wants one. Same shirt!",
-   "start": 36.124,
-   "end": 40.844,
-   "words": [
-    {
-     "w": "The",
-     "start": 36.124,
-     "end": 36.244
-    },
-    {
-     "w": "ads",
-     "start": 36.244,
-     "end": 36.484
-    },
-    {
-     "w": "go,",
-     "start": 36.484,
-     "end": 36.744
-    },
-    {
-     "w": "guaranteed",
-     "start": 36.744,
-     "end": 37.324
+     "w": "threatening",
+     "start": 35.295,
+     "end": 35.615
     },
     {
      "w": "to",
-     "start": 37.324,
-     "end": 37.604
+     "start": 35.615,
+     "end": 35.835
+    },
+    {
+     "w": "sue",
+     "start": 35.835,
+     "end": 36.075
+    },
+    {
+     "w": "the",
+     "start": 36.075,
+     "end": 36.255
+    },
+    {
+     "w": "seller!",
+     "start": 36.255,
+     "end": 36.515
+    }
+   ],
+   "job": "build",
+   "pause_after": 0.16,
+   "match": 1.0,
+   "heard": "So now the customers are furious, their clothes are ruined, and the lawyers are threatening to sue the seller!"
+  },
+  {
+   "id": "turn",
+   "text": "And anyone else would just say sorry, right? Nope! Hit follow, because this is genius. They take the one thing that's wrong with the shirt, and they put it in the ad.",
+   "start": 36.85,
+   "end": 45.185,
+   "words": [
+    {
+     "w": "And",
+     "start": 36.85,
+     "end": 37.01
+    },
+    {
+     "w": "anyone",
+     "start": 37.01,
+     "end": 37.35
+    },
+    {
+     "w": "else",
+     "start": 37.35,
+     "end": 37.59
+    },
+    {
+     "w": "would",
+     "start": 37.59,
+     "end": 37.77
+    },
+    {
+     "w": "just",
+     "start": 37.77,
+     "end": 37.91
+    },
+    {
+     "w": "say",
+     "start": 37.91,
+     "end": 38.11
+    },
+    {
+     "w": "sorry,",
+     "start": 38.11,
+     "end": 38.41
+    },
+    {
+     "w": "right?",
+     "start": 38.53,
+     "end": 38.73
+    },
+    {
+     "w": "Nope!",
+     "start": 39.19,
+     "end": 39.29
+    },
+    {
+     "w": "Hit",
+     "start": 39.47,
+     "end": 39.61
+    },
+    {
+     "w": "follow,",
+     "start": 39.61,
+     "end": 39.93
+    },
+    {
+     "w": "because",
+     "start": 40.23,
+     "end": 40.43
+    },
+    {
+     "w": "this",
+     "start": 40.43,
+     "end": 40.65
+    },
+    {
+     "w": "is",
+     "start": 40.65,
+     "end": 40.83
+    },
+    {
+     "w": "genius.",
+     "start": 40.83,
+     "end": 41.21
+    },
+    {
+     "w": "They",
+     "start": 41.61,
+     "end": 41.73
+    },
+    {
+     "w": "take",
+     "start": 41.73,
+     "end": 41.87
+    },
+    {
+     "w": "the",
+     "start": 41.87,
+     "end": 42.05
+    },
+    {
+     "w": "one",
+     "start": 42.05,
+     "end": 42.29
+    },
+    {
+     "w": "thing",
+     "start": 42.29,
+     "end": 42.57
+    },
+    {
+     "w": "that's",
+     "start": 42.57,
+     "end": 42.79
+    },
+    {
+     "w": "wrong",
+     "start": 42.79,
+     "end": 42.99
+    },
+    {
+     "w": "with",
+     "start": 42.99,
+     "end": 43.15
+    },
+    {
+     "w": "the",
+     "start": 43.15,
+     "end": 43.29
+    },
+    {
+     "w": "shirt,",
+     "start": 43.29,
+     "end": 43.55
+    },
+    {
+     "w": "and",
+     "start": 43.55,
+     "end": 44.09
+    },
+    {
+     "w": "they",
+     "start": 44.09,
+     "end": 44.25
+    },
+    {
+     "w": "put",
+     "start": 44.25,
+     "end": 44.41
+    },
+    {
+     "w": "it",
+     "start": 44.41,
+     "end": 44.53
+    },
+    {
+     "w": "in",
+     "start": 44.53,
+     "end": 44.65
+    },
+    {
+     "w": "the",
+     "start": 44.65,
+     "end": 44.75
+    },
+    {
+     "w": "ad.",
+     "start": 44.75,
+     "end": 45.03
+    }
+   ],
+   "job": "turn",
+   "pause_after": 0.22,
+   "match": 1.0,
+   "heard": "And anyone else would just say sorry, right? Nope! Hit follow, because this is genius. They take the one thing that's wrong with the shirt, and they put it in the ad."
+  },
+  {
+   "id": "ad",
+   "text": "Guaranteed to bleed! Like, yeah, it bleeds. That's what makes it special!",
+   "start": 45.405,
+   "end": 49.988,
+   "words": [
+    {
+     "w": "Guaranteed",
+     "start": 45.405,
+     "end": 45.965
+    },
+    {
+     "w": "to",
+     "start": 45.965,
+     "end": 46.085
     },
     {
      "w": "bleed!",
-     "start": 37.604,
-     "end": 37.904
+     "start": 46.085,
+     "end": 46.485
     },
     {
-     "w": "And",
-     "start": 37.904,
-     "end": 38.344
+     "w": "Like,",
+     "start": 46.485,
+     "end": 47.005
     },
     {
-     "w": "suddenly,",
-     "start": 38.344,
-     "end": 38.724
+     "w": "yeah,",
+     "start": 47.005,
+     "end": 47.505
     },
     {
-     "w": "everybody",
-     "start": 38.724,
-     "end": 39.244
+     "w": "it",
+     "start": 47.505,
+     "end": 47.825
     },
     {
-     "w": "wants",
-     "start": 39.244,
-     "end": 39.624
+     "w": "bleeds.",
+     "start": 47.825,
+     "end": 48.485
     },
     {
-     "w": "one.",
-     "start": 39.624,
-     "end": 40.244
+     "w": "That's",
+     "start": 48.485,
+     "end": 48.865
     },
     {
-     "w": "Same",
-     "start": 40.244,
-     "end": 40.364
+     "w": "what",
+     "start": 48.865,
+     "end": 48.945
     },
     {
-     "w": "shirt!",
-     "start": 40.364,
-     "end": 40.684
+     "w": "makes",
+     "start": 48.945,
+     "end": 49.105
+    },
+    {
+     "w": "it",
+     "start": 49.105,
+     "end": 49.265
+    },
+    {
+     "w": "special!",
+     "start": 49.265,
+     "end": 49.765
     }
    ],
    "job": "reveal",
+   "pause_after": 0.1,
+   "match": 1.0,
+   "heard": "Guaranteed to bleed! Like, yeah, it bleeds. That's what makes it special!"
+  },
+  {
+   "id": "want",
+   "text": "And now people can't wait for theirs to bleed! The shop gets thousands of requests, in days! Same shirt. Same problem. It just became the reason to buy it.",
+   "start": 50.088,
+   "end": 58.67,
+   "words": [
+    {
+     "w": "And",
+     "start": 50.088,
+     "end": 50.248
+    },
+    {
+     "w": "now",
+     "start": 50.248,
+     "end": 50.588
+    },
+    {
+     "w": "people",
+     "start": 50.588,
+     "end": 50.908
+    },
+    {
+     "w": "can't",
+     "start": 50.908,
+     "end": 51.388
+    },
+    {
+     "w": "wait",
+     "start": 51.388,
+     "end": 51.508
+    },
+    {
+     "w": "for",
+     "start": 51.508,
+     "end": 51.688
+    },
+    {
+     "w": "theirs",
+     "start": 51.688,
+     "end": 51.848
+    },
+    {
+     "w": "to",
+     "start": 51.848,
+     "end": 52.028
+    },
+    {
+     "w": "bleed!",
+     "start": 52.028,
+     "end": 52.308
+    },
+    {
+     "w": "The",
+     "start": 52.588,
+     "end": 52.628
+    },
+    {
+     "w": "shop",
+     "start": 52.628,
+     "end": 52.868
+    },
+    {
+     "w": "gets",
+     "start": 52.868,
+     "end": 53.128
+    },
+    {
+     "w": "thousands",
+     "start": 53.128,
+     "end": 53.448
+    },
+    {
+     "w": "of",
+     "start": 53.448,
+     "end": 53.748
+    },
+    {
+     "w": "requests,",
+     "start": 53.748,
+     "end": 54.068
+    },
+    {
+     "w": "in",
+     "start": 54.068,
+     "end": 54.388
+    },
+    {
+     "w": "days!",
+     "start": 54.388,
+     "end": 54.748
+    },
+    {
+     "w": "Same",
+     "start": 55.188,
+     "end": 55.368
+    },
+    {
+     "w": "shirt.",
+     "start": 55.368,
+     "end": 55.728
+    },
+    {
+     "w": "Same",
+     "start": 55.968,
+     "end": 56.128
+    },
+    {
+     "w": "problem.",
+     "start": 56.128,
+     "end": 56.648
+    },
+    {
+     "w": "It",
+     "start": 57.048,
+     "end": 57.128
+    },
+    {
+     "w": "just",
+     "start": 57.128,
+     "end": 57.268
+    },
+    {
+     "w": "became",
+     "start": 57.268,
+     "end": 57.548
+    },
+    {
+     "w": "the",
+     "start": 57.548,
+     "end": 57.708
+    },
+    {
+     "w": "reason",
+     "start": 57.708,
+     "end": 57.908
+    },
+    {
+     "w": "to",
+     "start": 57.908,
+     "end": 58.148
+    },
+    {
+     "w": "buy",
+     "start": 58.148,
+     "end": 58.308
+    },
+    {
+     "w": "it.",
+     "start": 58.308,
+     "end": 58.588
+    }
+   ],
+   "job": "land",
    "pause_after": 0.25,
    "match": 1.0,
-   "heard": "The ads go, guaranteed to bleed! And suddenly, everybody wants one. Same shirt!"
+   "heard": "And now people can't wait for theirs to bleed! The shop gets thousands of requests, in days! Same shirt. Same problem. It just became the reason to buy it."
   },
   {
    "id": "bro",
    "text": "So I look at my brother, sitting there, so sad, and I'm like, wait, put it on. And I swear, pink lit up his whole face!",
-   "start": 41.094,
-   "end": 49.575,
+   "start": 58.92,
+   "end": 67.401,
    "words": [
     {
      "w": "So",
-     "start": 41.094,
-     "end": 41.474
+     "start": 58.92,
+     "end": 59.3
     },
     {
      "w": "I",
-     "start": 41.474,
-     "end": 41.854
+     "start": 59.3,
+     "end": 59.68
     },
     {
      "w": "look",
-     "start": 41.854,
-     "end": 42.014
+     "start": 59.68,
+     "end": 59.84
     },
     {
      "w": "at",
-     "start": 42.014,
-     "end": 42.174
+     "start": 59.84,
+     "end": 60.0
     },
     {
      "w": "my",
-     "start": 42.174,
-     "end": 42.354
+     "start": 60.0,
+     "end": 60.18
     },
     {
      "w": "brother,",
-     "start": 42.354,
-     "end": 42.714
+     "start": 60.18,
+     "end": 60.52
     },
     {
      "w": "sitting",
-     "start": 42.974,
-     "end": 43.254
+     "start": 60.8,
+     "end": 61.08
     },
     {
      "w": "there,",
-     "start": 43.254,
-     "end": 43.674
+     "start": 61.08,
+     "end": 61.5
     },
     {
      "w": "so",
-     "start": 43.874,
-     "end": 44.274
+     "start": 61.7,
+     "end": 62.1
     },
     {
      "w": "sad,",
-     "start": 44.274,
-     "end": 44.754
+     "start": 62.1,
+     "end": 62.58
     },
     {
      "w": "and",
-     "start": 45.034,
-     "end": 45.034
+     "start": 62.84,
+     "end": 62.86
     },
     {
      "w": "I'm",
-     "start": 45.034,
-     "end": 45.214
+     "start": 62.86,
+     "end": 63.04
     },
     {
      "w": "like,",
-     "start": 45.214,
-     "end": 45.354
+     "start": 63.04,
+     "end": 63.18
     },
     {
      "w": "wait,",
-     "start": 45.514,
-     "end": 45.754
+     "start": 63.34,
+     "end": 63.58
     },
     {
      "w": "put",
-     "start": 46.054,
-     "end": 46.194
+     "start": 63.88,
+     "end": 64.02
     },
     {
      "w": "it",
-     "start": 46.194,
-     "end": 46.294
+     "start": 64.02,
+     "end": 64.12
     },
     {
      "w": "on.",
-     "start": 46.294,
-     "end": 46.574
+     "start": 64.12,
+     "end": 64.4
     },
     {
      "w": "And",
-     "start": 46.874,
-     "end": 46.974
+     "start": 64.7,
+     "end": 64.8
     },
     {
      "w": "I",
-     "start": 46.974,
-     "end": 47.114
+     "start": 64.8,
+     "end": 64.94
     },
     {
      "w": "swear,",
-     "start": 47.114,
-     "end": 47.594
+     "start": 64.94,
+     "end": 65.42
     },
     {
      "w": "pink",
-     "start": 47.594,
-     "end": 47.904
+     "start": 65.42,
+     "end": 65.73
     },
     {
      "w": "lit",
-     "start": 47.904,
-     "end": 48.214
+     "start": 65.73,
+     "end": 66.04
     },
     {
      "w": "up",
-     "start": 48.214,
-     "end": 48.374
+     "start": 66.04,
+     "end": 66.2
     },
     {
      "w": "his",
-     "start": 48.374,
-     "end": 48.554
+     "start": 66.2,
+     "end": 66.38
     },
     {
      "w": "whole",
-     "start": 48.554,
-     "end": 48.854
+     "start": 66.38,
+     "end": 66.68
     },
     {
      "w": "face!",
-     "start": 48.854,
-     "end": 49.274
+     "start": 66.68,
+     "end": 67.1
     }
    ],
    "job": "turn",
@@ -879,48 +1218,48 @@
   {
    "id": "b_job",
    "text": "I got the job! I got the job!",
-   "start": 49.675,
-   "end": 51.675,
+   "start": 67.501,
+   "end": 69.501,
    "words": [
     {
      "w": "I",
-     "start": 49.675,
-     "end": 49.835
+     "start": 67.501,
+     "end": 67.661
     },
     {
      "w": "got",
-     "start": 49.835,
-     "end": 49.955
+     "start": 67.661,
+     "end": 67.781
     },
     {
      "w": "the",
-     "start": 49.955,
-     "end": 50.175
+     "start": 67.781,
+     "end": 68.001
     },
     {
      "w": "job!",
-     "start": 50.175,
-     "end": 50.455
+     "start": 68.001,
+     "end": 68.281
     },
     {
      "w": "I",
-     "start": 50.595,
-     "end": 50.615
+     "start": 68.421,
+     "end": 68.441
     },
     {
      "w": "got",
-     "start": 50.615,
-     "end": 50.755
+     "start": 68.441,
+     "end": 68.581
     },
     {
      "w": "the",
-     "start": 50.755,
-     "end": 50.935
+     "start": 68.581,
+     "end": 68.761
     },
     {
      "w": "job!",
-     "start": 50.935,
-     "end": 51.435
+     "start": 68.761,
+     "end": 69.261
     }
    ],
    "job": "turn",
@@ -931,88 +1270,88 @@
   {
    "id": "hue",
    "text": "And he found his colour by accident! You can just find yours, on Hue and Hem.",
-   "start": 51.795,
-   "end": 56.182,
+   "start": 69.621,
+   "end": 74.008,
    "words": [
     {
      "w": "And",
-     "start": 51.795,
-     "end": 52.175
+     "start": 69.621,
+     "end": 69.981
     },
     {
      "w": "he",
-     "start": 52.175,
-     "end": 52.355
+     "start": 69.981,
+     "end": 70.201
     },
     {
      "w": "found",
-     "start": 52.355,
-     "end": 52.675
+     "start": 70.201,
+     "end": 70.501
     },
     {
      "w": "his",
-     "start": 52.675,
-     "end": 52.895
+     "start": 70.501,
+     "end": 70.721
     },
     {
      "w": "colour",
-     "start": 52.895,
-     "end": 53.135
+     "start": 70.721,
+     "end": 70.961
     },
     {
      "w": "by",
-     "start": 53.135,
-     "end": 53.335
+     "start": 70.961,
+     "end": 71.161
     },
     {
      "w": "accident!",
-     "start": 53.335,
-     "end": 53.695
+     "start": 71.161,
+     "end": 71.521
     },
     {
      "w": "You",
-     "start": 54.055,
-     "end": 54.115
+     "start": 71.881,
+     "end": 71.941
     },
     {
      "w": "can",
-     "start": 54.115,
-     "end": 54.255
+     "start": 71.941,
+     "end": 72.081
     },
     {
      "w": "just",
-     "start": 54.255,
-     "end": 54.415
+     "start": 72.081,
+     "end": 72.241
     },
     {
      "w": "find",
-     "start": 54.415,
-     "end": 54.655
+     "start": 72.241,
+     "end": 72.461
     },
     {
      "w": "yours,",
-     "start": 54.655,
-     "end": 54.935
+     "start": 72.461,
+     "end": 72.761
     },
     {
      "w": "on",
-     "start": 54.935,
-     "end": 55.375
+     "start": 72.761,
+     "end": 73.201
     },
     {
      "w": "Hue",
-     "start": 55.375,
-     "end": 55.635
+     "start": 73.201,
+     "end": 73.461
     },
     {
      "w": "and",
-     "start": 55.635,
-     "end": 55.815
+     "start": 73.461,
+     "end": 73.641
     },
     {
      "w": "Hem.",
-     "start": 55.815,
-     "end": 56.182
+     "start": 73.641,
+     "end": 74.008
     }
    ],
    "job": "land",
@@ -1023,83 +1362,83 @@
   {
    "id": "send",
    "text": "And we all have that one friend who looks amazing... sometimes. Send this to them.",
-   "start": 56.322,
-   "end": 61.474,
+   "start": 74.148,
+   "end": 79.3,
    "words": [
     {
      "w": "And",
-     "start": 56.322,
-     "end": 56.502
+     "start": 74.148,
+     "end": 74.308
     },
     {
      "w": "we",
-     "start": 56.502,
-     "end": 56.642
+     "start": 74.308,
+     "end": 74.468
     },
     {
      "w": "all",
-     "start": 56.642,
-     "end": 56.882
+     "start": 74.468,
+     "end": 74.708
     },
     {
      "w": "have",
-     "start": 56.882,
-     "end": 57.142
+     "start": 74.708,
+     "end": 74.968
     },
     {
      "w": "that",
-     "start": 57.142,
-     "end": 57.362
+     "start": 74.968,
+     "end": 75.188
     },
     {
      "w": "one",
-     "start": 57.362,
-     "end": 57.722
+     "start": 75.188,
+     "end": 75.548
     },
     {
      "w": "friend",
-     "start": 57.722,
-     "end": 58.082
+     "start": 75.548,
+     "end": 75.908
     },
     {
      "w": "who",
-     "start": 58.082,
-     "end": 58.342
+     "start": 75.908,
+     "end": 76.168
     },
     {
      "w": "looks",
-     "start": 58.342,
-     "end": 58.622
+     "start": 76.168,
+     "end": 76.448
     },
     {
      "w": "amazing...",
-     "start": 58.622,
-     "end": 59.122
+     "start": 76.448,
+     "end": 76.948
     },
     {
      "w": "sometimes.",
-     "start": 59.742,
-     "end": 60.262
+     "start": 77.568,
+     "end": 78.088
     },
     {
      "w": "Send",
-     "start": 60.682,
-     "end": 60.942
+     "start": 78.528,
+     "end": 78.768
     },
     {
      "w": "this",
-     "start": 60.942,
-     "end": 61.082
+     "start": 78.768,
+     "end": 78.908
     },
     {
      "w": "to",
-     "start": 61.082,
-     "end": 61.222
+     "start": 78.908,
+     "end": 79.048
     },
     {
      "w": "them.",
-     "start": 61.222,
-     "end": 61.422
+     "start": 79.048,
+     "end": 79.248
     }
    ],
    "job": "build",
@@ -1110,28 +1449,28 @@
   {
    "id": "b_next",
    "text": "Okay. Do these next.",
-   "start": 61.694,
-   "end": 63.144,
+   "start": 79.52,
+   "end": 80.97,
    "words": [
     {
      "w": "Okay.",
-     "start": 61.694,
-     "end": 62.094
+     "start": 79.52,
+     "end": 79.92
     },
     {
      "w": "Do",
-     "start": 62.314,
-     "end": 62.474
+     "start": 80.12,
+     "end": 80.3
     },
     {
      "w": "these",
-     "start": 62.474,
-     "end": 62.654
+     "start": 80.3,
+     "end": 80.48
     },
     {
      "w": "next.",
-     "start": 62.654,
-     "end": 62.994
+     "start": 80.48,
+     "end": 80.82
     }
    ],
    "job": "land",
