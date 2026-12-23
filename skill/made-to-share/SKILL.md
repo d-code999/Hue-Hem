@@ -17,6 +17,15 @@ Finish all three sentences. If one is hard, drop the topic or change its angle.
 
 A topic can be popular and still fail: a lovely tip gets *saved*, a pretty outfit gets *watched*, and neither gets *sent*.
 
+## 1b. The whole funnel (Divya, 23 Dec 2026: "the minute they lay their eye upon the video, they should feel so curious... watch till end and should subscribe and also should share")
+Write one line for each before pitching:
+1. **Click:** a title nobody expects on a fashion video: something hidden, impossible or backwards, and true. If the viewer can guess the answer, drop it.
+2. **Stay:** the first frame shows the strange thing happening. It raises a question; it never explains.
+3. **Finish:** the answer waits until the last third. Each beat gives a clue, never filler.
+4. **Subscribe:** the ending opens the next secret in one line.
+5. **Share:** the send test above.
+Never open with the tip, a common complaint ("nothing to wear", "you look tired") or a stock phrase. Check our old reels for repeats.
+
 ## 2. What each kind of video earns
 | Kind | What people do | Use it for | How to make it get sent |
 |---|---|---|---|
@@ -44,11 +53,11 @@ One share line and one follow line per film, apart from each other. Never stack 
 
 ## 4. The daily styling reel (one every day)
 20 to 35 s, one tip only, our characters, told like a friend (`tell-it-like-a-friend`).
-1. **0 to 2 s:** the habit, seen on someone we all know. "My friend has forty tops. She wears two."
-2. **2 to 10 s:** it goes wrong, played out, with a reaction.
-3. **10 to 22 s:** one fix, shown before and after on the *same* clothes. Bought nothing new.
-4. **22 to 28 s:** the reveal and the punchline.
-5. **Last 3 s:** the share line, spoken to the person receiving it.
+1. **0 to 2 s:** the strange true thing, happening on screen.
+2. **2 to 10 s:** Tia reacts and it gets stranger: the clue, and the wrong guess.
+3. **10 to 22 s:** the answer, then the fix it hides, before and after on the *same* clothes.
+4. **22 to 28 s:** the punchline.
+5. **Last seconds:** the share line, spoken to the person receiving it; the next secret teased in the follow line.
 
 Rules: the fix must be visible on mute; it must work with clothes people in India and America already own; no body-shaming, ever; at least two a week are about colour, because that is what our app does and colour videos draw the biggest crowds. Avoid promising that a colour or cut "makes you slimmer".
 

@@ -1,14 +1,17 @@
-# Styling reel bank (pitched 23 Dec 2026; each needs its tip checked before scripting)
+# Styling reel bank v2 (proposed 23 Dec 2026, awaiting Divya)
 
-| # | Habit everyone knows | The one fix | Sent to | Message they'd type |
-|---|---|---|---|---|
-| 1 | "Are you tired?" You slept nine hours. | swap the colour near your face, same outfit | the friend who always gets asked | "it was the TOP" |
-| 2 | You stole your brother's shirt | front tuck, roll the sleeves, add a belt | the brother | "it's mine now" |
-| 3 | Full wardrobe, nothing to wear | one white shirt, three outfits | the friend with a chair full of clothes | "this is literally you" |
-| 4 | "Black goes with everything" | one colour near the face | the friend who only wears black | "one colour. please" |
-| 5 | Same kurti, but hers looks expensive | sleeves, trousers and shoes changed, kurti unchanged | the cousin before a wedding | "do this on Saturday" |
-| 6 | The group photo where one person vanishes | pick against the background, not the trend | the wedding group chat | "before anyone buys anything" |
-| 7 | Mum was right about the dupatta | one drape that stays put | mum | "ok fine, you were right" |
+v1 rejected: "I need stronger topics... very unexpected, intriguing, thought-provoking titles and start point." "Are you tired" is banned: overused everywhere and by us.
+**Pattern: a strange true thing first, the styling tip hidden inside it, the answer held to the last third.** Facts below come from search summaries; open each source before scripting.
 
-Share line for #1: "If someone sent you this… you're not tired. It's the top."
-Share line for #2: "If your sister sent you this… you're not getting the shirt back."
+| # | Title | First frame and line | Held back | Styling payoff | Share line | Proof and cautions |
+|---|---|---|---|---|---|---|
+| 1 | Your friends have never met the person in your mirror | Tia waves at the mirror; the reflection waves with the wrong hand. "That's not me." | which version the friends prefer | judge an outfit by a photo, not the mirror | "If someone sent you this… they like the one you keep deleting." | Mita, Dermer, Knight 1977 (33 women, small); 2010 Frontiers study, PMC3153757. "Most", never "everyone". YouTube: 4.1M on the mirror question |
+| 2 | The Queen hid metal in her dresses | wind lifts every skirt in the street except one | what the metal is | small weights stitched into a light hem, dupatta or saree edge | "If someone sent you this… they were there. They saw." | Stewart Parvin via Daily Mail, relayed by Marie Claire UK. No lead at home: use coated or steel weights. YouTube: Chanel's hidden chain 3.6M in 2 weeks |
+| 3 | These two shirts are the same colour | two shirts, clearly different. "Same colour. I'll prove it." | the proof: the background slides away | what sits next to a colour changes it, so test it near your face | "Send this to the one who argued about THE dress." | simultaneous contrast, Chevreul 1839. Must be the same hex, checked in the export. YouTube: The Dress 29.9M |
+| 4 | They made him wear the most embarrassing shirt in the room | a student pushed through a door in it, everyone looks up | how many noticed | nobody counts your repeats: rewear it, change one thing | "If someone sent you this… wear it again. Nobody noticed." | Gilovich 2000: wearers guessed about half, under a quarter noticed. Shorts told as psychology get about 1K views, so tell it as a story |
+| 5 | In Japanese theatre, this outfit means "I'm not here" | a person in black moves a chair in plain sight; the audience ignores them | why | head-to-toe black says "don't look"; add one thing that says "look" | "If someone sent you this… hi. We can't see you." | kuroko stagehands. Kabuki convention, not all of Japan. YouTube: Perks of wearing all black 6.2M |
+| 6 | Your outfit is too perfect | a judge marks a fully matched outfit down. Shriek | what scored highest | match most of it, then let one piece disagree | "If someone sent you this… lose the matching bag." | Gray et al., PLoS ONE 2014: 239 people, best = moderately matched |
+| 7 | That yellow stain isn't just sweat | detective lamp on a white shirt: "It wasn't the sweat. Not alone." | the partner in crime | let it dry before dressing; no chlorine bleach; no dryer until it's gone | "If someone sent you this… check your white shirts." | aluminium in antiperspirant + sweat; exact chemistry not settled. YouTube: 4M and 8.8M on removal |
+
+Dropped: horizontal stripes slim you (small effect, body talk), red sneakers (near The Snub), shirt loop and button sides (weak demand, widely known).
+Series name to test: **Wardrobe Secrets #n**. Each ending teases the next secret in one line; that is the reason to subscribe.

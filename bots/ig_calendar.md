@@ -15,7 +15,7 @@ Every fact must be checked against a real source at production time; drop the cl
 | Fri 25 | MYTH 04: Thread count = quality? | |
 | Sat 26 | PSYCH 03: Why sales end at midnight (scarcity) | Boxing Day sale survival checklist |
 | Sun 27 | ROAST 03: Roasting "investment pieces" that weren't | |
-| Mon 28 | STYLE 04: Colours that make you look tired (undertones) | |
+| Mon 28 | Styling reel: see week plan v3 ("tired" idea dropped by Divya) | |
 | Tue 29 | MYTH 05: Natural fibres are always sustainable? | 2026 Wardrobe Wrapped template |
 | Wed 30 | PSYCH 04: Your 2026 wardrobe, wrapped (trend reel) | |
 | Thu 31 | MYTH 06: New Year, new wardrobe? The most sustainable buy is the one you don't make | The 2027 "buy less" pledge |
