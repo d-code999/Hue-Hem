@@ -44,13 +44,14 @@ The viewer must watch the thing happen before anyone reacts to it. Before the fi
 - Mute test: with no sound or text, can a stranger tell who did what to whom? If not, rebuild it.
 
 ## Line rules
+- **Then say it like a friend.** Turn the beats into one spoken run with `tell-it-like-a-friend` before anything is recorded. A row of short punchy lines is a poster, not a story.
 - **"You", present tense**, for the moment and the sting. The character says "I" when they confess.
 - **One concrete detail beats three adjectives.** "You bought it last month", not "consumers feel dissatisfied".
 - **Leave the last step to the viewer.** Say "You buy. It changes. You go back." Don't add "and so the cycle continues".
 - **Change the feeling at every beat**, and never keep one mood for more than about 8 seconds: light, drop, sting, anger, laugh, relief.
 - **Say loaded words once, at the right moment.** Trap, bait, behind. Used twice they turn into noise.
 - **Give the hard line silence**, about 0.6 s after it, with the music out.
-- **Every "and then" is a hole.** Join beats with "but" or "so". If a beat only adds information, cut it or make it an on-screen label. That is what kills the middle.
+- **Every beat that only adds information is a hole.** Beats should turn on "but" or "so" (in speech, "and then" is a fine joiner). If a beat only adds information, cut it or make it an on-screen label. That is what kills the middle.
 
 ## Give the big number a bridge
 One number per film gets this; the rest are labels. Say, in order: **who** ("Zara shoppers walked in"), **the number**, a one-word **gasp** and silence, **the comparison** ("the average shop got three or four"), **what it means in a normal week** ("a trip every three weeks"), **why it's alarming** ("nobody runs out of clothes every three weeks"). Only then the joke. Test: a viewer who heard only this part can explain the number to a friend.

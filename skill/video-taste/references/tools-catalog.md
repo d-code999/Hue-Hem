@@ -87,4 +87,13 @@ Scanned with SkillSpector 2.14 (static checks, no code run) and read by hand.
 | buildwithhanif/claude-animation-skill | not installed: MIT, overlaps what we have |
 | riponcm/CharAI | not reviewed: access was refused in this session |
 | claude-standup-skills | skipped: imitates real comedians |
-| Chatterbox Turbo, Orpheus, Maya1, Dia (voices with laughs and gasps) | not added: too heavy for this machine or already covered |
+| Chatterbox Turbo, Orpheus, Maya1, Dia (voices with laughs and gasps) | 23 Dec: Chatterbox and Chatterbox Turbo do run here (see below); the rest not tried |
+
+## Voice search, 23 Dec 2026 (Divya: "download more skills and repos... storytelling, dialogue narration")
+| Tool | Verdict |
+|---|---|
+| Qwen/Qwen3-TTS 1.7B VoiceDesign | ✅ runs on this CPU, about 3 s of work per second of speech. Apache 2.0. Directed in plain English |
+| ResembleAI Chatterbox, Chatterbox Turbo | ✅ run here, about 4 to 8 s per second of speech. MIT. Need a reference clip: synthetic only |
+| Maya1, Dia2, Orpheus | licences listed as Apache 2.0, not tried |
+| Narration skills by guia-matthieu, leegonzales, yonatangross | not reviewed: access was refused in this session |
+| tell-it-like-a-friend | ✅ ours, written from Divya's note, the Edinburgh study and The Moth's advice |

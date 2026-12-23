@@ -1,0 +1,5 @@
+A="Okay, so you know what happened? My brother had this big interview, and he'd ironed his white shirt, like, twice. And I, being the helpful sister, washed it with my new red one. So I open the machine, and everything is pink. My towel's pink, my socks are pink, and then I pull out his shirt, and oh my god."
+B="And the crazy thing is, this exact thing happened in New York, in nineteen fifty-eight! There was this Indian cotton, Madras, and the seller literally warned them the colour runs, and the importer just forgot to tell the shop! So now they're threatening to sue the seller! Hit follow, because this next bit is genius. The ads go, guaranteed to bleed! And suddenly, everybody wants one. Same shirt! So I look at my brother, sitting there, so sad, and I'm like, wait, put it on. And I swear, pink lit up his whole face!"
+C=""
+D="And he found his colour by accident! You can just find yours, on Hue and Hem. And we all have that one friend who looks amazing... sometimes. Send them this."
+BR=["My interview's in an hour!","I got the job! I got the job!","Okay. Do these next."]

@@ -8,3 +8,4 @@ Format: Tia's Case Files, same as Zara v4 and The snub v3. 35 to 55 s.
 | B | 23 Dec | draft 2: ending must be about knowing your colours; share line too rare; shorten. Draft 3 sent |
 | B | 23 Dec | draft 3 approved: "yes, make the film with the "sometimes" share line" |
 | D | 23 Dec | v1 sent, waiting |
+| D | 23 Dec | v1: loves emotions and animation; delivery must sound like a friend telling a story, no needless breaks. Script retold in one breath; two voices sent (A new Qwen voice, B Bella acted), about 60 s. Animation waits for the pick |

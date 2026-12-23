@@ -1,5 +1,7 @@
 # Audio pacing
 
+> Stories follow `tell-it-like-a-friend`: 0.05 to 0.2 s between sentences, two or three earned pauses a minute, 180 to 220 words a minute. The gaps and pace below are for documentary episodes only. If `pacing_qa` asks a story for more silence, explain the warning instead of adding it.
+
 Silence is a line of the script. Decide it, don't inherit it.
 
 ## The shape

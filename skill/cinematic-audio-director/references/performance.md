@@ -1,5 +1,7 @@
 # Directing the voice
 
+> For any story, `tell-it-like-a-friend` comes first and outranks this page: record whole passages, few pauses. The table below suits documentary narration.
+
 ## Work out the thought first
 For each line answer: who is speaking to whom, what do they know that the listener doesn't, and what should change in the listener's face? The answer decides the delivery. "Sad voice" is not a direction; "saying it quickly because they don't want to be asked about it" is.
 
@@ -19,9 +21,9 @@ These are starting points. If every line follows the table exactly, it will soun
 - **Change speed between lines, not inside a word.** A build that accelerates into a slow reveal is the strongest effect available.
 - **Quiet beats loud for shock.** Drop the reveal 0.5 to 1 dB and take the music away.
 - **One stressed word a line,** and it is the new information. Never stress adjectives.
-- **Write the breath in.** `[0.4]` inside `spoken` is a held pause. Use it before the word that hurts, not at every comma.
+- **Write the breath in** once or twice a film, before the word that hurts. Never at commas or lists.
 - **Pitch stays inside ±1.5 semitones.** Beyond that it sounds processed.
-- **Short lines.** One thought each. Two clauses joined by "and" are usually two takes.
+- **Whole passages, not single lines.** Record from one event to the next interruption in one take. (Changed 23 Dec 2026: line-by-line takes made every film sound read out.)
 - **Numbers and names** are spelled as spoken in `spoken`; `text` keeps the caption form ("39" / "thirty-nine").
 - **Three takes for the hook and the reveal** with different speed or voice. Keep the one that changes the meaning, not the smoothest.
 

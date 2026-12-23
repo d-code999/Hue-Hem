@@ -10,11 +10,12 @@ Direct the voice like an actor, not a text reader. A listener should be able to 
 `video-taste` and `brief/PERFORMANCE_PLAYBOOK.md` outrank this file.
 
 ## Free only
-Kokoro (offline voice), faster-whisper (word timing) and FFmpeg run on this machine. Edge TTS is free but sends the script text to Microsoft and is unofficial, so use it only when Kokoro's voice doesn't suit and the script isn't private. No ElevenLabs, OpenAI or vidIQ voices, even if a key or credits exist, without Divya's explicit yes. Set-up on a new machine: `bash scripts/setup.sh`.
+Qwen3-TTS and Chatterbox (acted voices, offline), Kokoro (guide track; it reads rather than tells), faster-whisper (word timing) and FFmpeg run on this machine. Edge TTS is free but sends the script text to Microsoft and is unofficial, so use it only when Kokoro's voice doesn't suit and the script isn't private. No ElevenLabs, OpenAI or vidIQ voices, even if a key or credits exist, without Divya's explicit yes. Set-up on a new machine: `bash scripts/setup.sh`.
 
 ## Order of work
 Paths below are relative to this skill; `PY=~/.bkp/py/bin/python`.
 
+0. **For any story, read `tell-it-like-a-friend` first.** It decides phrasing, takes and pauses, and Divya hears the voice alone before animation.
 1. **Mark up the script.** Give every line a `job`: setup, build, turn, reveal, land or section. If nothing is a turn or reveal, send the script back; no voice can save it.
 2. **Direct it.** Read `references/performance.md`. For each line write how it should be said and why, then set speed, pitch, emphasis and pause. Save as `performance.json` (format: top of `scripts/narrate.py`; worked example: `examples/bombay-time/performance.json`).
 3. **Cast.** Record the same two lines (the hook and the turn) in 2 or 3 voices. In an interactive session, let Divya pick; otherwise use the series voice in `video-taste/references/brands.md`. Their own recorded voice beats any synthetic one: put the file in `take`.
