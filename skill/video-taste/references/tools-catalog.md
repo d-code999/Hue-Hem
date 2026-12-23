@@ -97,3 +97,4 @@ Scanned with SkillSpector 2.14 (static checks, no code run) and read by hand.
 | Maya1, Dia2, Orpheus | licences listed as Apache 2.0, not tried |
 | Narration skills by guia-matthieu, leegonzales, yonatangross | not reviewed: access was refused in this session |
 | tell-it-like-a-friend | ✅ ours, written from Divya's note, the Edinburgh study and The Moth's advice |
+| made-to-share | ✅ ours, written from 4,283 YouTube comments, 31 TikTok share counts and three sharing studies |

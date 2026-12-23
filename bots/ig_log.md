@@ -59,3 +59,4 @@ Followers 152. Only one new post since 17 Dec.
 - Voice v3 approved. Film v2: 63.5 s, -14.1 LUFS, 0 fail/3 warn, re-cut to the told story. Awaiting verdict; YouTube cut ("Hit subscribe") comes after.
 - Film v3: 81.3 s, new middle where the flaw becomes the ad, 0 fail/2 warn. Awaiting verdict.
 - Film v4: 87.4 s, added why buyers wanted it (new pattern every wash). 0 fail/2 warn. Awaiting verdict.
+- 23 Dec: share research done (45 Shorts, 4,283 comments, 31 TikTok share counts); skill `made-to-share` added; week plan v3 proposed; Palessi dropped.

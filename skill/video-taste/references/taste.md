@@ -155,3 +155,6 @@ seem to disagree, follow the quote.
 
 - 23 Dec 2026, Madras v3: Divya asked for the reason buyers went crazy ("every time... you will get a new pattern... people will think, oh, you have bought a new shirt").
   Rule: when a crowd wants something, say why in one line, as a benefit the viewer would want too.
+
+- 23 Dec 2026, topics: "$600 for a shoe might not be that shocking, honestly, neither for the Indian audience, neither for American audience." Chosen instead: the poisonous green dress, the nylon stocking riots, styling tips, how fashion has evolved, and "every day there has to be one reel on styling because our share hasn't gone up, our subscribers are stuck at 2, and we really need to make some content which people will share."
+  Rules: Palessi is dropped; a price alone is not a shock. One styling reel every day. No topic is pitched until it passes the send test in skill `made-to-share` (who gets it, what message comes with it, what feeling), and it must work for viewers in India and America.

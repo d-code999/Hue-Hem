@@ -89,6 +89,8 @@ Topic selection lives in `brief/TOPIC_PLAN.md`.
 - On YouTube, link each Short to the related Short or long video (related-video link).
 
 ## 6. Shares (the number that must go up from the next video)
+**Run the send test in skill `made-to-share` before choosing a topic, and write the share line by its section 3: speak to the person who receives it.** Evidence of 23 Dec 2026 is there. A tip alone earns saves; a tip inside a "this is so you" story can earn sends.
+
 Why people share (Berger & Milkman: high-arousal emotions spread, sadness and calm don't; Barasch & Berger: **one-to-one DMs carry what is useful to the recipient**, broadcasts carry what makes the sharer look good):
 1. **Protect a friend (practical value):** a trick they can use this week. This is our main DM driver.
 2. **Social currency:** an insider number that makes the sender look clever ("Dior paid €53").
@@ -113,6 +115,7 @@ Build rules for every piece:
   - No politics, no body-shaming.
   - (Food Pharmer's 12M-view Bournvita reel was deleted after a legal notice, so sourcing protects us.)
 - **Reels for sends, carousels for saves.** Every share-Reel gets a matching save-carousel, mentioned in the caption: "Full checklist in our carousel".
+- **Styling reel every day** (Divya, 23 Dec 2026): recipe and bank in `made-to-share`.
 - **Track sends ÷ reach for every post 48 h after posting** in `bots/ig_log.md`.
 
 ## 7. Comments and likes
