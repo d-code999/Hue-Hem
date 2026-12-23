@@ -31,3 +31,6 @@ OPEN: which channel is the 500k target, @bntk09 or @SneakingIn09? Connect the ri
 
 ## 22 Dec morning: no YouTube numbers reported
 vidIQ is connected only to @bntk09. Windsor's daily YouTube quota was used up, so its channel could not be re-checked (18 Dec: @bntk09). Divya wants numbers only from @SneakingIn09; connection links went to her in the notification.
+
+## 23 Dec morning: no YouTube numbers reported
+vidIQ is still connected only to @bntk09. Windsor's daily YouTube quota was used up, so its channel could not be confirmed. Connection steps for @SneakingIn09 went to Divya in the notification.

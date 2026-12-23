@@ -38,3 +38,8 @@ Followers 152. Only one new post since 17 Dec.
 - New: Tia's same-depth rosy cousin; one real Library of Congress daylight photo (no known restrictions). Pack: episodes/queue/2026-12-22_ColourTruth03_SameBrown_DRAFT.md
 - Under-chin test (used in CT1) swapped for MAC's cheek test to avoid a repeat.
 - v2 (Divya at D): kept voice/motion; new ending: why knowing colours matters → colour season → Hue & Hem app + follow → send "to the friend who says 'same colour, it'll suit me too'". 62.7 s, pacing_qa 0/0. Learning: every Colour Truth should end with why it matters + the app/season call-out + a share reason tied to the myth.
+
+## 23 Dec morning (Windsor, lifetime views)
+Followers 152 (+0). Reach on 22 Dec: 3. No new post since 19 Dec. Views, shares and saves are unchanged on all 8 Reels since 22 Dec, so those verdicts stand: SCALE haldi; KILL MYTH 01 and the Dior opening; KEEP the rest.
+- The free-palette Reel's caption (14 Dec) says heunhem.com; other captions say huenhem.com. Divya to edit.
+- QA (provisional, MP4s not available to the head): Colour Truth #2 v2 8/10, ready for Divya; Colour Truth #3 v2 7.5/10, back with 5 fixes (see bots/daily_plan/2026-12-23.md).

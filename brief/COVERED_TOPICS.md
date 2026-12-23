@@ -19,3 +19,4 @@ Append every new piece here the day it is made.
 | 18 Dec | Samples v2: Colour Truth #1 haldi, Fashion DNA #1 calico ban, Before You Buy #1 returns, We asked India poll 1 | samples; haldi = today's flex Reel |
 - C3 Dusky girls & yellow / haldi (Colour Truth #1, IG Reel, 18 Dec 2026): posted on IG 19 Dec
 - C2 Depth ≠ undertone (Colour Truth #3 "Same brown, opposite colours", IG Reel + YT Short, made 22 Dec 2026): draft, awaiting Divya
+- 22-3 Fairness creams / Afghan Snow (Colour Truth #2, IG Reel, made 22 Dec 2026): draft, awaiting Divya
