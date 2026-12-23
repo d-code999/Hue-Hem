@@ -1,929 +1,1147 @@
 {
- "duration": 54.95,
- "format": "short",
- "lang": "en-us",
- "target_seconds": null,
- "aligned": true,
+ "duration": 63.494,
+ "scream": 19.343,
  "lines": [
   {
-   "id": "hook",
-   "job": "turn",
-   "text": "This shirt ruined people's laundry. Then everyone wanted one.",
-   "start": 0.1,
-   "end": 3.605,
-   "pause_after": 0.35,
-   "direction": "leaning in, a friend starting a story",
-   "heard": "This shirt ruined people's laundry. Then everyone wanted one.",
-   "match": 1.0,
+   "id": "open",
+   "text": "Okay, so you know what happened? My brother had this big interview, and he'd ironed his white shirt, like, twice. And I, being the helpful sister, washed it with my new red one.",
+   "start": 0.08,
+   "end": 9.099,
    "words": [
     {
-     "w": "This",
-     "start": 0.1,
-     "end": 0.26
+     "w": "Okay,",
+     "start": 0.08,
+     "end": 0.36
     },
     {
-     "w": "shirt",
-     "start": 0.26,
-     "end": 0.54
-    },
-    {
-     "w": "ruined",
-     "start": 0.54,
+     "w": "so",
+     "start": 0.68,
      "end": 0.9
     },
     {
-     "w": "people's",
+     "w": "you",
      "start": 0.9,
-     "end": 1.46
+     "end": 1.14
     },
     {
-     "w": "laundry.",
-     "start": 1.46,
-     "end": 1.84
+     "w": "know",
+     "start": 1.14,
+     "end": 1.26
     },
     {
-     "w": "Then",
-     "start": 2.32,
-     "end": 2.54
+     "w": "what",
+     "start": 1.26,
+     "end": 1.36
     },
     {
-     "w": "everyone",
-     "start": 2.54,
-     "end": 2.86
-    },
-    {
-     "w": "wanted",
-     "start": 2.86,
-     "end": 3.22
-    },
-    {
-     "w": "one.",
-     "start": 3.22,
-     "end": 3.46
-    }
-   ]
-  },
-  {
-   "id": "new",
-   "job": "setup",
-   "text": "One new shirt. In with the whites.",
-   "start": 3.955,
-   "end": 5.895,
-   "pause_after": 0.85,
-   "direction": "cheerful, busy; the washer runs and dings in the pause",
-   "heard": "One new shirt, in with the whites.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "One",
-     "start": 3.955,
-     "end": 4.175
-    },
-    {
-     "w": "new",
-     "start": 4.175,
-     "end": 4.355
-    },
-    {
-     "w": "shirt.",
-     "start": 4.355,
-     "end": 4.695
-    },
-    {
-     "w": "In",
-     "start": 5.015,
-     "end": 5.155
-    },
-    {
-     "w": "with",
-     "start": 5.155,
-     "end": 5.295
-    },
-    {
-     "w": "the",
-     "start": 5.295,
-     "end": 5.375
-    },
-    {
-     "w": "whites.",
-     "start": 5.375,
-     "end": 5.615
-    }
-   ]
-  },
-  {
-   "id": "pink",
-   "job": "build",
-   "text": "My towel. My socks. My brother's... interview shirt.",
-   "start": 6.745,
-   "end": 10.6,
-   "pause_after": 0.5,
-   "direction": "smaller each time; the dread grows",
-   "heard": "My towel, my socks, my brother's interview shirt.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "My",
-     "start": 6.745,
-     "end": 6.925
-    },
-    {
-     "w": "towel.",
-     "start": 6.925,
-     "end": 7.325
+     "w": "happened?",
+     "start": 1.36,
+     "end": 1.66
     },
     {
      "w": "My",
-     "start": 7.745,
-     "end": 7.865
-    },
-    {
-     "w": "socks.",
-     "start": 7.865,
-     "end": 8.265
-    },
-    {
-     "w": "My",
-     "start": 8.765,
-     "end": 8.905
-    },
-    {
-     "w": "brother's...",
-     "start": 8.905,
-     "end": 9.545
-    },
-    {
-     "w": "interview",
-     "start": 9.545,
-     "end": 10.065
-    },
-    {
-     "w": "shirt.",
-     "start": 10.065,
-     "end": 10.405
-    }
-   ]
-  },
-  {
-   "id": "iron",
-   "job": "land",
-   "text": "He ironed it last night. Twice.",
-   "start": 11.1,
-   "end": 13.315,
-   "pause_after": 0.6,
-   "direction": "barely a whisper, guilt",
-   "heard": "He ironed it last night, twice.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "He",
-     "start": 11.1,
-     "end": 11.24
-    },
-    {
-     "w": "ironed",
-     "start": 11.24,
-     "end": 11.68
-    },
-    {
-     "w": "it",
-     "start": 11.68,
-     "end": 11.76
-    },
-    {
-     "w": "last",
-     "start": 11.76,
-     "end": 11.94
-    },
-    {
-     "w": "night.",
-     "start": 11.94,
-     "end": 12.38
-    },
-    {
-     "w": "Twice.",
-     "start": 12.64,
-     "end": 12.88
-    }
-   ]
-  },
-  {
-   "id": "b_hour",
-   "job": "turn",
-   "text": "My interview's in an hour!",
-   "start": 13.915,
-   "end": 15.085,
-   "pause_after": 1.35,
-   "direction": "panic; the real scream fills the pause",
-   "heard": "My interview is in an hour.",
-   "match": 0.976,
-   "words": [
-    {
-     "w": "My",
-     "start": 13.915,
-     "end": 14.035
-    },
-    {
-     "w": "interview's",
-     "start": 14.035,
-     "end": 14.395,
-     "est": true
-    },
-    {
-     "w": "in",
-     "start": 14.395,
-     "end": 14.475
-    },
-    {
-     "w": "an",
-     "start": 14.475,
-     "end": 14.595
-    },
-    {
-     "w": "hour!",
-     "start": 14.595,
-     "end": 14.775
-    }
-   ]
-  },
-  {
-   "id": "same",
-   "job": "setup",
-   "text": "1958, New York. Same disaster.",
-   "start": 16.435,
-   "end": 19.43,
-   "pause_after": 0.25,
-   "direction": "gossip",
-   "heard": "1958, New York. Same disaster.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "Nineteen",
-     "start": 16.435,
-     "end": 16.885,
-     "est": true
-    },
-    {
-     "w": "fifty-eight,",
-     "start": 16.885,
-     "end": 17.535,
-     "est": true
-    },
-    {
-     "w": "New",
-     "start": 17.535,
-     "end": 17.635
-    },
-    {
-     "w": "York.",
-     "start": 17.635,
-     "end": 17.935
-    },
-    {
-     "w": "Same",
-     "start": 18.275,
-     "end": 18.575
-    },
-    {
-     "w": "disaster.",
-     "start": 18.575,
-     "end": 19.075
-    }
-   ]
-  },
-  {
-   "id": "warn",
-   "job": "build",
-   "text": "The Indian seller warned the importer. Who forgot to tell the shop!",
-   "start": 19.68,
-   "end": 23.35,
-   "pause_after": 0.38,
-   "direction": "outrage on forgot",
-   "heard": "The Indian seller warned the importer who forgot to tell the shop.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "The",
-     "start": 19.68,
-     "end": 19.76
-    },
-    {
-     "w": "Indian",
-     "start": 19.76,
-     "end": 20.04
-    },
-    {
-     "w": "seller",
-     "start": 20.04,
-     "end": 20.44
-    },
-    {
-     "w": "warned",
-     "start": 20.44,
-     "end": 20.96
-    },
-    {
-     "w": "the",
-     "start": 20.96,
-     "end": 21.16
-    },
-    {
-     "w": "importer.",
-     "start": 21.16,
-     "end": 21.62
-    },
-    {
-     "w": "Who",
-     "start": 21.62,
-     "end": 21.9
-    },
-    {
-     "w": "forgot,",
-     "start": 21.9,
-     "end": 22.26
-    },
-    {
-     "w": "to",
-     "start": 22.26,
-     "end": 22.62
-    },
-    {
-     "w": "tell",
-     "start": 22.62,
-     "end": 22.78
-    },
-    {
-     "w": "the",
-     "start": 22.78,
-     "end": 22.92
-    },
-    {
-     "w": "shop!",
-     "start": 22.92,
-     "end": 23.16
-    }
-   ]
-  },
-  {
-   "id": "sue",
-   "job": "build",
-   "text": "They threatened to sue the seller.",
-   "start": 23.73,
-   "end": 25.23,
-   "pause_after": 0.32,
-   "direction": "tense",
-   "heard": "They threatened to sue the seller.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "They",
-     "start": 23.73,
-     "end": 23.87
-    },
-    {
-     "w": "threatened",
-     "start": 23.87,
-     "end": 24.27
-    },
-    {
-     "w": "to",
-     "start": 24.27,
-     "end": 24.51
-    },
-    {
-     "w": "sue",
-     "start": 24.51,
-     "end": 24.67
-    },
-    {
-     "w": "the",
-     "start": 24.67,
-     "end": 24.79
-    },
-    {
-     "w": "seller.",
-     "start": 24.79,
-     "end": 25.03
-    }
-   ]
-  },
-  {
-   "id": "follow",
-   "job": "build",
-   "text": "Hit follow while he fixes his tie.",
-   "start": 25.55,
-   "end": 27.515,
-   "pause_after": 0.35,
-   "direction": "a wink, quick aside",
-   "heard": "Hit follow while he fixes his tie.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "Hit",
-     "start": 25.55,
-     "end": 25.69
-    },
-    {
-     "w": "follow",
-     "start": 25.69,
-     "end": 26.03
-    },
-    {
-     "w": "while",
-     "start": 26.03,
-     "end": 26.47
-    },
-    {
-     "w": "he",
-     "start": 26.47,
-     "end": 26.59
-    },
-    {
-     "w": "fixes",
-     "start": 26.59,
-     "end": 26.85
-    },
-    {
-     "w": "his",
-     "start": 26.85,
-     "end": 27.07
-    },
-    {
-     "w": "tie.",
-     "start": 27.07,
-     "end": 27.31
-    }
-   ]
-  },
-  {
-   "id": "mir",
-   "job": "build",
-   "text": "He called it a miracle.",
-   "start": 27.865,
-   "end": 29.025,
-   "pause_after": 0.28,
-   "direction": "amused, impressed",
-   "heard": "He called it a miracle.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "He",
-     "start": 27.865,
-     "end": 27.985
-    },
-    {
-     "w": "called",
-     "start": 27.985,
-     "end": 28.245
-    },
-    {
-     "w": "it",
-     "start": 28.245,
-     "end": 28.385
-    },
-    {
-     "w": "a",
-     "start": 28.385,
-     "end": 28.465
-    },
-    {
-     "w": "miracle.",
-     "start": 28.465,
-     "end": 28.705
-    }
-   ]
-  },
-  {
-   "id": "ads",
-   "job": "reveal",
-   "text": "The ads said: guaranteed to bleed.",
-   "start": 29.305,
-   "end": 31.79,
-   "pause_after": 0.6,
-   "direction": "slow, delicious; then silence",
-   "heard": "The ad said, guaranteed to bleed.",
-   "match": 0.981,
-   "words": [
-    {
-     "w": "The",
-     "start": 29.305,
-     "end": 29.445
-    },
-    {
-     "w": "ads",
-     "start": 29.445,
-     "end": 29.665
-    },
-    {
-     "w": "said:",
-     "start": 29.665,
-     "end": 29.965
-    },
-    {
-     "w": "guaranteed,",
-     "start": 30.345,
-     "end": 30.825
-    },
-    {
-     "w": "to",
-     "start": 30.825,
-     "end": 31.345
-    },
-    {
-     "w": "bleed.",
-     "start": 31.345,
-     "end": 31.625
-    }
-   ]
-  },
-  {
-   "id": "all",
-   "job": "land",
-   "text": "Everybody wanted one.",
-   "start": 32.39,
-   "end": 33.655,
-   "pause_after": 0.45,
-   "direction": "can you believe it",
-   "heard": "Everybody wanted one.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "Everybody",
-     "start": 32.39,
-     "end": 32.79
-    },
-    {
-     "w": "wanted",
-     "start": 32.79,
-     "end": 33.17
-    },
-    {
-     "w": "one.",
-     "start": 33.17,
-     "end": 33.49
-    }
-   ]
-  },
-  {
-   "id": "saw",
-   "job": "turn",
-   "text": "They changed how people saw the shirt. So I looked at my brother again.",
-   "start": 34.105,
-   "end": 38.22,
-   "pause_after": 0.5,
-   "direction": "quiet, tender, an idea arriving",
-   "heard": "They changed how people saw the shirt, so I looked at my brother again.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "They",
-     "start": 34.105,
-     "end": 34.285
-    },
-    {
-     "w": "changed",
-     "start": 34.285,
-     "end": 34.765
-    },
-    {
-     "w": "how",
-     "start": 34.765,
-     "end": 35.185
-    },
-    {
-     "w": "people",
-     "start": 35.185,
-     "end": 35.485
-    },
-    {
-     "w": "saw",
-     "start": 35.485,
-     "end": 35.765
-    },
-    {
-     "w": "the",
-     "start": 35.765,
-     "end": 35.905
-    },
-    {
-     "w": "shirt.",
-     "start": 35.905,
-     "end": 36.205
-    },
-    {
-     "w": "So",
-     "start": 36.485,
-     "end": 36.765
-    },
-    {
-     "w": "I",
-     "start": 36.765,
-     "end": 36.925
-    },
-    {
-     "w": "looked",
-     "start": 36.925,
-     "end": 37.125
-    },
-    {
-     "w": "at",
-     "start": 37.125,
-     "end": 37.265
-    },
-    {
-     "w": "my",
-     "start": 37.265,
-     "end": 37.385
+     "start": 2.0,
+     "end": 2.12
     },
     {
      "w": "brother",
-     "start": 37.385,
-     "end": 37.665
+     "start": 2.12,
+     "end": 2.3
     },
     {
-     "w": "again.",
-     "start": 37.665,
-     "end": 38.025
-    }
-   ]
-  },
-  {
-   "id": "lit",
-   "job": "reveal",
-   "text": "And pink... lit up his whole face.",
-   "start": 38.72,
-   "end": 41.285,
-   "pause_after": 0.62,
-   "direction": "wonder, soft smile",
-   "heard": "And Pink lit up his whole face.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "And",
-     "start": 38.72,
-     "end": 38.94
+     "w": "had",
+     "start": 2.3,
+     "end": 2.58
     },
     {
-     "w": "pink...",
-     "start": 38.94,
-     "end": 39.3
+     "w": "this",
+     "start": 2.58,
+     "end": 2.78
     },
     {
-     "w": "lit",
-     "start": 39.3,
-     "end": 40.1
+     "w": "big",
+     "start": 2.78,
+     "end": 3.0
     },
     {
-     "w": "up",
-     "start": 40.1,
-     "end": 40.28
-    },
-    {
-     "w": "his",
-     "start": 40.28,
-     "end": 40.4
-    },
-    {
-     "w": "whole",
-     "start": 40.4,
-     "end": 40.62
-    },
-    {
-     "w": "face.",
-     "start": 40.62,
-     "end": 40.98
-    }
-   ]
-  },
-  {
-   "id": "b_job",
-   "job": "turn",
-   "text": "I got the job!",
-   "start": 41.905,
-   "end": 42.895,
-   "pause_after": 0.62,
-   "direction": "bursting, joyful",
-   "heard": "I got the job.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "I",
-     "start": 41.905,
-     "end": 42.005
-    },
-    {
-     "w": "got",
-     "start": 42.005,
-     "end": 42.145
-    },
-    {
-     "w": "the",
-     "start": 42.145,
-     "end": 42.285
-    },
-    {
-     "w": "job!",
-     "start": 42.285,
-     "end": 42.565
-    }
-   ]
-  },
-  {
-   "id": "acc",
-   "job": "land",
-   "text": "He found his colour by accident. Find yours on Hue and Hem.",
-   "start": 43.515,
-   "end": 47.25,
-   "pause_after": 0.4,
-   "direction": "warm, to the viewer",
-   "heard": "He found his color by accident. Find yours on Hugh and Hem.",
-   "match": 0.957,
-   "words": [
-    {
-     "w": "He",
-     "start": 43.515,
-     "end": 43.615
-    },
-    {
-     "w": "found",
-     "start": 43.615,
-     "end": 43.835
-    },
-    {
-     "w": "his",
-     "start": 43.835,
-     "end": 44.035
-    },
-    {
-     "w": "colour",
-     "start": 44.035,
-     "end": 44.295
-    },
-    {
-     "w": "by",
-     "start": 44.295,
-     "end": 44.535
-    },
-    {
-     "w": "accident.",
-     "start": 44.535,
-     "end": 45.055
-    },
-    {
-     "w": "Find",
-     "start": 45.435,
-     "end": 45.635
-    },
-    {
-     "w": "yours,",
-     "start": 45.635,
-     "end": 45.995
-    },
-    {
-     "w": "on",
-     "start": 45.995,
-     "end": 46.475
-    },
-    {
-     "w": "Hue",
-     "start": 46.475,
-     "end": 46.715
+     "w": "interview,",
+     "start": 3.0,
+     "end": 3.48
     },
     {
      "w": "and",
-     "start": 46.715,
-     "end": 46.835
+     "start": 3.48,
+     "end": 3.86
     },
     {
-     "w": "Hem.",
-     "start": 46.835,
-     "end": 47.035
-    }
-   ]
-  },
-  {
-   "id": "send",
-   "job": "build",
-   "text": "We all have a friend who looks amazing. Sometimes.",
-   "start": 47.65,
-   "end": 50.72,
-   "pause_after": 0.45,
-   "direction": "fond, then deadpan",
-   "heard": "We all have a friend who looks amazing. Sometimes.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "We",
-     "start": 47.65,
-     "end": 47.75
+     "w": "he'd",
+     "start": 3.86,
+     "end": 4.04
     },
     {
-     "w": "all",
-     "start": 47.75,
-     "end": 47.93
+     "w": "ironed",
+     "start": 4.04,
+     "end": 4.4
     },
     {
-     "w": "have",
-     "start": 47.93,
-     "end": 48.09
+     "w": "his",
+     "start": 4.4,
+     "end": 4.5
     },
     {
-     "w": "a",
-     "start": 48.09,
-     "end": 48.19
+     "w": "white",
+     "start": 4.5,
+     "end": 4.72
     },
     {
-     "w": "friend",
-     "start": 48.19,
-     "end": 48.45
+     "w": "shirt,",
+     "start": 4.72,
+     "end": 5.1
     },
     {
-     "w": "who",
-     "start": 48.45,
-     "end": 48.65
+     "w": "like,",
+     "start": 5.1,
+     "end": 5.36
     },
     {
-     "w": "looks",
-     "start": 48.65,
-     "end": 48.85
+     "w": "twice.",
+     "start": 5.36,
+     "end": 5.76
     },
     {
-     "w": "amazing.",
-     "start": 48.85,
-     "end": 49.37
+     "w": "And",
+     "start": 5.76,
+     "end": 6.2
     },
     {
-     "w": "Sometimes.",
-     "start": 49.85,
-     "end": 50.21
-    }
-   ]
-  },
-  {
-   "id": "make",
-   "job": "land",
-   "text": "Send this. Make it always.",
-   "start": 51.17,
-   "end": 53.01,
-   "pause_after": 0.45,
-   "direction": "kind",
-   "heard": "Send this. Make it always.",
-   "match": 1.0,
-   "words": [
-    {
-     "w": "Send",
-     "start": 51.17,
-     "end": 51.43
+     "w": "I,",
+     "start": 6.2,
+     "end": 6.44
     },
     {
-     "w": "this.",
-     "start": 51.43,
-     "end": 51.75
+     "w": "being",
+     "start": 6.54,
+     "end": 6.66
     },
     {
-     "w": "Make",
-     "start": 52.09,
-     "end": 52.23
+     "w": "the",
+     "start": 6.66,
+     "end": 6.82
+    },
+    {
+     "w": "helpful",
+     "start": 6.82,
+     "end": 7.08
+    },
+    {
+     "w": "sister,",
+     "start": 7.08,
+     "end": 7.5
+    },
+    {
+     "w": "washed",
+     "start": 7.7,
+     "end": 7.96
     },
     {
      "w": "it",
-     "start": 52.23,
-     "end": 52.35
+     "start": 7.96,
+     "end": 8.16
     },
     {
-     "w": "always.",
-     "start": 52.35,
-     "end": 52.67
+     "w": "with",
+     "start": 8.16,
+     "end": 8.28
+    },
+    {
+     "w": "my",
+     "start": 8.28,
+     "end": 8.44
+    },
+    {
+     "w": "new",
+     "start": 8.44,
+     "end": 8.58
+    },
+    {
+     "w": "red",
+     "start": 8.58,
+     "end": 8.76
+    },
+    {
+     "w": "one.",
+     "start": 8.76,
+     "end": 8.98
     }
-   ]
+   ],
+   "job": "setup",
+   "pause_after": 0.18,
+   "match": 1.0,
+   "heard": "Okay, so you know what happened? My brother had this big interview, and he'd ironed his white shirt, like, twice. And I, being the helpful sister, washed it with my new red one."
+  },
+  {
+   "id": "pink",
+   "text": "So I open the machine, and everything is pink. My towel's pink, my socks are pink, and then I pull out his shirt, and, oh my god.",
+   "start": 9.279,
+   "end": 17.823,
+   "words": [
+    {
+     "w": "So",
+     "start": 9.279,
+     "end": 9.659
+    },
+    {
+     "w": "I",
+     "start": 9.659,
+     "end": 10.019
+    },
+    {
+     "w": "open",
+     "start": 10.019,
+     "end": 10.299
+    },
+    {
+     "w": "the",
+     "start": 10.299,
+     "end": 10.479
+    },
+    {
+     "w": "machine,",
+     "start": 10.479,
+     "end": 10.839
+    },
+    {
+     "w": "and",
+     "start": 10.839,
+     "end": 11.259
+    },
+    {
+     "w": "everything",
+     "start": 11.259,
+     "end": 11.739
+    },
+    {
+     "w": "is",
+     "start": 11.739,
+     "end": 12.099
+    },
+    {
+     "w": "pink.",
+     "start": 12.099,
+     "end": 12.419
+    },
+    {
+     "w": "My",
+     "start": 12.799,
+     "end": 12.839
+    },
+    {
+     "w": "towel's",
+     "start": 12.839,
+     "end": 13.319
+    },
+    {
+     "w": "pink,",
+     "start": 13.319,
+     "end": 13.479
+    },
+    {
+     "w": "my",
+     "start": 13.739,
+     "end": 13.819
+    },
+    {
+     "w": "socks",
+     "start": 13.819,
+     "end": 14.139
+    },
+    {
+     "w": "are",
+     "start": 14.139,
+     "end": 14.379
+    },
+    {
+     "w": "pink,",
+     "start": 14.379,
+     "end": 14.599
+    },
+    {
+     "w": "and",
+     "start": 14.839,
+     "end": 14.939
+    },
+    {
+     "w": "then",
+     "start": 14.939,
+     "end": 15.039
+    },
+    {
+     "w": "I",
+     "start": 15.039,
+     "end": 15.139
+    },
+    {
+     "w": "pull",
+     "start": 15.139,
+     "end": 15.279
+    },
+    {
+     "w": "out",
+     "start": 15.279,
+     "end": 15.459
+    },
+    {
+     "w": "his",
+     "start": 15.459,
+     "end": 15.659
+    },
+    {
+     "w": "shirt,",
+     "start": 15.659,
+     "end": 16.059
+    },
+    {
+     "w": "and,",
+     "start": 16.059,
+     "end": 16.639
+    },
+    {
+     "w": "oh",
+     "start": 16.639,
+     "end": 17.199
+    },
+    {
+     "w": "my",
+     "start": 17.199,
+     "end": 17.379
+    },
+    {
+     "w": "god.",
+     "start": 17.379,
+     "end": 17.659
+    }
+   ],
+   "job": "turn",
+   "pause_after": 0.14,
+   "match": 1.0,
+   "heard": "So I open the machine, and everything is pink. My towel's pink, my socks are pink, and then I pull out his shirt, and, oh my god."
+  },
+  {
+   "id": "b_hour",
+   "text": "My interview's in an hour!",
+   "start": 17.963,
+   "end": 19.323,
+   "words": [
+    {
+     "w": "My",
+     "start": 17.963,
+     "end": 18.183
+    },
+    {
+     "w": "interview's",
+     "start": 18.183,
+     "end": 18.623
+    },
+    {
+     "w": "in",
+     "start": 18.623,
+     "end": 18.723
+    },
+    {
+     "w": "an",
+     "start": 18.723,
+     "end": 18.843
+    },
+    {
+     "w": "hour!",
+     "start": 18.843,
+     "end": 19.143
+    }
+   ],
+   "job": "turn",
+   "pause_after": 1.59,
+   "match": 1.0,
+   "heard": "My interview's in an hour!"
+  },
+  {
+   "id": "ny",
+   "text": "And the crazy thing is, this exact thing happened in New York, in 1958! There was this Indian cotton, Madras, and the seller literally warned them the colour runs, and the importer just forgot to tell the shop!",
+   "start": 20.913,
+   "end": 31.495,
+   "words": [
+    {
+     "w": "And",
+     "start": 20.913,
+     "end": 21.013
+    },
+    {
+     "w": "the",
+     "start": 21.013,
+     "end": 21.133
+    },
+    {
+     "w": "crazy",
+     "start": 21.133,
+     "end": 21.453
+    },
+    {
+     "w": "thing",
+     "start": 21.453,
+     "end": 21.733
+    },
+    {
+     "w": "is,",
+     "start": 21.733,
+     "end": 22.013
+    },
+    {
+     "w": "this",
+     "start": 22.173,
+     "end": 22.373
+    },
+    {
+     "w": "exact",
+     "start": 22.373,
+     "end": 22.753
+    },
+    {
+     "w": "thing",
+     "start": 22.753,
+     "end": 23.033
+    },
+    {
+     "w": "happened",
+     "start": 23.033,
+     "end": 23.313
+    },
+    {
+     "w": "in",
+     "start": 23.313,
+     "end": 23.593
+    },
+    {
+     "w": "New",
+     "start": 23.593,
+     "end": 23.733
+    },
+    {
+     "w": "York,",
+     "start": 23.733,
+     "end": 23.993
+    },
+    {
+     "w": "in",
+     "start": 23.993,
+     "end": 24.173
+    },
+    {
+     "w": "1958!",
+     "start": 24.173,
+     "end": 24.873
+    },
+    {
+     "w": "There",
+     "start": 25.433,
+     "end": 25.513
+    },
+    {
+     "w": "was",
+     "start": 25.513,
+     "end": 25.633
+    },
+    {
+     "w": "this",
+     "start": 25.633,
+     "end": 25.813
+    },
+    {
+     "w": "Indian",
+     "start": 25.813,
+     "end": 26.133
+    },
+    {
+     "w": "cotton,",
+     "start": 26.133,
+     "end": 26.533
+    },
+    {
+     "w": "Madras,",
+     "start": 26.533,
+     "end": 26.973
+    },
+    {
+     "w": "and",
+     "start": 26.973,
+     "end": 27.233
+    },
+    {
+     "w": "the",
+     "start": 27.233,
+     "end": 27.333
+    },
+    {
+     "w": "seller",
+     "start": 27.333,
+     "end": 27.593
+    },
+    {
+     "w": "literally",
+     "start": 27.593,
+     "end": 28.053
+    },
+    {
+     "w": "warned",
+     "start": 28.053,
+     "end": 28.373
+    },
+    {
+     "w": "them",
+     "start": 28.373,
+     "end": 28.593
+    },
+    {
+     "w": "the",
+     "start": 28.593,
+     "end": 28.753
+    },
+    {
+     "w": "colour",
+     "start": 28.753,
+     "end": 29.013
+    },
+    {
+     "w": "runs,",
+     "start": 29.013,
+     "end": 29.353
+    },
+    {
+     "w": "and",
+     "start": 29.353,
+     "end": 29.673
+    },
+    {
+     "w": "the",
+     "start": 29.673,
+     "end": 29.773
+    },
+    {
+     "w": "importer",
+     "start": 29.773,
+     "end": 30.133
+    },
+    {
+     "w": "just",
+     "start": 30.133,
+     "end": 30.333
+    },
+    {
+     "w": "forgot",
+     "start": 30.333,
+     "end": 30.613
+    },
+    {
+     "w": "to",
+     "start": 30.613,
+     "end": 30.793
+    },
+    {
+     "w": "tell",
+     "start": 30.793,
+     "end": 30.933
+    },
+    {
+     "w": "the",
+     "start": 30.933,
+     "end": 31.073
+    },
+    {
+     "w": "shop!",
+     "start": 31.073,
+     "end": 31.353
+    }
+   ],
+   "job": "build",
+   "pause_after": 0.1,
+   "match": 1.0,
+   "heard": "And the crazy thing is, this exact thing happened in New York, in 1958! There was this Indian cotton, Madras, and the seller literally warned them the colour runs, and the importer just forgot to tell the shop!"
+  },
+  {
+   "id": "sue",
+   "text": "So now they're threatening to sue the seller! Hit follow, because this next bit is genius.",
+   "start": 31.595,
+   "end": 36.004,
+   "words": [
+    {
+     "w": "So",
+     "start": 31.595,
+     "end": 31.855
+    },
+    {
+     "w": "now",
+     "start": 31.855,
+     "end": 32.095
+    },
+    {
+     "w": "they're",
+     "start": 32.095,
+     "end": 32.355
+    },
+    {
+     "w": "threatening",
+     "start": 32.355,
+     "end": 32.615
+    },
+    {
+     "w": "to",
+     "start": 32.615,
+     "end": 32.895
+    },
+    {
+     "w": "sue",
+     "start": 32.895,
+     "end": 33.055
+    },
+    {
+     "w": "the",
+     "start": 33.055,
+     "end": 33.195
+    },
+    {
+     "w": "seller!",
+     "start": 33.195,
+     "end": 33.535
+    },
+    {
+     "w": "Hit",
+     "start": 33.855,
+     "end": 33.955
+    },
+    {
+     "w": "follow,",
+     "start": 33.955,
+     "end": 34.295
+    },
+    {
+     "w": "because",
+     "start": 34.295,
+     "end": 34.635
+    },
+    {
+     "w": "this",
+     "start": 34.635,
+     "end": 34.815
+    },
+    {
+     "w": "next",
+     "start": 34.815,
+     "end": 35.075
+    },
+    {
+     "w": "bit",
+     "start": 35.075,
+     "end": 35.275
+    },
+    {
+     "w": "is",
+     "start": 35.275,
+     "end": 35.475
+    },
+    {
+     "w": "genius.",
+     "start": 35.475,
+     "end": 35.775
+    }
+   ],
+   "job": "build",
+   "pause_after": 0.12,
+   "match": 1.0,
+   "heard": "So now they're threatening to sue the seller! Hit follow, because this next bit is genius."
+  },
+  {
+   "id": "ads",
+   "text": "The ads go, guaranteed to bleed! And suddenly, everybody wants one. Same shirt!",
+   "start": 36.124,
+   "end": 40.844,
+   "words": [
+    {
+     "w": "The",
+     "start": 36.124,
+     "end": 36.244
+    },
+    {
+     "w": "ads",
+     "start": 36.244,
+     "end": 36.484
+    },
+    {
+     "w": "go,",
+     "start": 36.484,
+     "end": 36.744
+    },
+    {
+     "w": "guaranteed",
+     "start": 36.744,
+     "end": 37.324
+    },
+    {
+     "w": "to",
+     "start": 37.324,
+     "end": 37.604
+    },
+    {
+     "w": "bleed!",
+     "start": 37.604,
+     "end": 37.904
+    },
+    {
+     "w": "And",
+     "start": 37.904,
+     "end": 38.344
+    },
+    {
+     "w": "suddenly,",
+     "start": 38.344,
+     "end": 38.724
+    },
+    {
+     "w": "everybody",
+     "start": 38.724,
+     "end": 39.244
+    },
+    {
+     "w": "wants",
+     "start": 39.244,
+     "end": 39.624
+    },
+    {
+     "w": "one.",
+     "start": 39.624,
+     "end": 40.244
+    },
+    {
+     "w": "Same",
+     "start": 40.244,
+     "end": 40.364
+    },
+    {
+     "w": "shirt!",
+     "start": 40.364,
+     "end": 40.684
+    }
+   ],
+   "job": "reveal",
+   "pause_after": 0.25,
+   "match": 1.0,
+   "heard": "The ads go, guaranteed to bleed! And suddenly, everybody wants one. Same shirt!"
+  },
+  {
+   "id": "bro",
+   "text": "So I look at my brother, sitting there, so sad, and I'm like, wait, put it on. And I swear, pink lit up his whole face!",
+   "start": 41.094,
+   "end": 49.575,
+   "words": [
+    {
+     "w": "So",
+     "start": 41.094,
+     "end": 41.474
+    },
+    {
+     "w": "I",
+     "start": 41.474,
+     "end": 41.854
+    },
+    {
+     "w": "look",
+     "start": 41.854,
+     "end": 42.014
+    },
+    {
+     "w": "at",
+     "start": 42.014,
+     "end": 42.174
+    },
+    {
+     "w": "my",
+     "start": 42.174,
+     "end": 42.354
+    },
+    {
+     "w": "brother,",
+     "start": 42.354,
+     "end": 42.714
+    },
+    {
+     "w": "sitting",
+     "start": 42.974,
+     "end": 43.254
+    },
+    {
+     "w": "there,",
+     "start": 43.254,
+     "end": 43.674
+    },
+    {
+     "w": "so",
+     "start": 43.874,
+     "end": 44.274
+    },
+    {
+     "w": "sad,",
+     "start": 44.274,
+     "end": 44.754
+    },
+    {
+     "w": "and",
+     "start": 45.034,
+     "end": 45.034
+    },
+    {
+     "w": "I'm",
+     "start": 45.034,
+     "end": 45.214
+    },
+    {
+     "w": "like,",
+     "start": 45.214,
+     "end": 45.354
+    },
+    {
+     "w": "wait,",
+     "start": 45.514,
+     "end": 45.754
+    },
+    {
+     "w": "put",
+     "start": 46.054,
+     "end": 46.194
+    },
+    {
+     "w": "it",
+     "start": 46.194,
+     "end": 46.294
+    },
+    {
+     "w": "on.",
+     "start": 46.294,
+     "end": 46.574
+    },
+    {
+     "w": "And",
+     "start": 46.874,
+     "end": 46.974
+    },
+    {
+     "w": "I",
+     "start": 46.974,
+     "end": 47.114
+    },
+    {
+     "w": "swear,",
+     "start": 47.114,
+     "end": 47.594
+    },
+    {
+     "w": "pink",
+     "start": 47.594,
+     "end": 47.904
+    },
+    {
+     "w": "lit",
+     "start": 47.904,
+     "end": 48.214
+    },
+    {
+     "w": "up",
+     "start": 48.214,
+     "end": 48.374
+    },
+    {
+     "w": "his",
+     "start": 48.374,
+     "end": 48.554
+    },
+    {
+     "w": "whole",
+     "start": 48.554,
+     "end": 48.854
+    },
+    {
+     "w": "face!",
+     "start": 48.854,
+     "end": 49.274
+    }
+   ],
+   "job": "turn",
+   "pause_after": 0.1,
+   "match": 1.0,
+   "heard": "So I look at my brother, sitting there, so sad, and I'm like, wait, put it on. And I swear, pink lit up his whole face!"
+  },
+  {
+   "id": "b_job",
+   "text": "I got the job! I got the job!",
+   "start": 49.675,
+   "end": 51.675,
+   "words": [
+    {
+     "w": "I",
+     "start": 49.675,
+     "end": 49.835
+    },
+    {
+     "w": "got",
+     "start": 49.835,
+     "end": 49.955
+    },
+    {
+     "w": "the",
+     "start": 49.955,
+     "end": 50.175
+    },
+    {
+     "w": "job!",
+     "start": 50.175,
+     "end": 50.455
+    },
+    {
+     "w": "I",
+     "start": 50.595,
+     "end": 50.615
+    },
+    {
+     "w": "got",
+     "start": 50.615,
+     "end": 50.755
+    },
+    {
+     "w": "the",
+     "start": 50.755,
+     "end": 50.935
+    },
+    {
+     "w": "job!",
+     "start": 50.935,
+     "end": 51.435
+    }
+   ],
+   "job": "turn",
+   "pause_after": 0.12,
+   "match": 1.0,
+   "heard": "I got the job! I got the job!"
+  },
+  {
+   "id": "hue",
+   "text": "And he found his colour by accident! You can just find yours, on Hue and Hem.",
+   "start": 51.795,
+   "end": 56.182,
+   "words": [
+    {
+     "w": "And",
+     "start": 51.795,
+     "end": 52.175
+    },
+    {
+     "w": "he",
+     "start": 52.175,
+     "end": 52.355
+    },
+    {
+     "w": "found",
+     "start": 52.355,
+     "end": 52.675
+    },
+    {
+     "w": "his",
+     "start": 52.675,
+     "end": 52.895
+    },
+    {
+     "w": "colour",
+     "start": 52.895,
+     "end": 53.135
+    },
+    {
+     "w": "by",
+     "start": 53.135,
+     "end": 53.335
+    },
+    {
+     "w": "accident!",
+     "start": 53.335,
+     "end": 53.695
+    },
+    {
+     "w": "You",
+     "start": 54.055,
+     "end": 54.115
+    },
+    {
+     "w": "can",
+     "start": 54.115,
+     "end": 54.255
+    },
+    {
+     "w": "just",
+     "start": 54.255,
+     "end": 54.415
+    },
+    {
+     "w": "find",
+     "start": 54.415,
+     "end": 54.655
+    },
+    {
+     "w": "yours,",
+     "start": 54.655,
+     "end": 54.935
+    },
+    {
+     "w": "on",
+     "start": 54.935,
+     "end": 55.375
+    },
+    {
+     "w": "Hue",
+     "start": 55.375,
+     "end": 55.635
+    },
+    {
+     "w": "and",
+     "start": 55.635,
+     "end": 55.815
+    },
+    {
+     "w": "Hem.",
+     "start": 55.815,
+     "end": 56.182
+    }
+   ],
+   "job": "land",
+   "pause_after": 0.14,
+   "match": 1.0,
+   "heard": "And he found his colour by accident! You can just find yours, on Hue and Hem."
+  },
+  {
+   "id": "send",
+   "text": "And we all have that one friend who looks amazing... sometimes. Send this to them.",
+   "start": 56.322,
+   "end": 61.474,
+   "words": [
+    {
+     "w": "And",
+     "start": 56.322,
+     "end": 56.502
+    },
+    {
+     "w": "we",
+     "start": 56.502,
+     "end": 56.642
+    },
+    {
+     "w": "all",
+     "start": 56.642,
+     "end": 56.882
+    },
+    {
+     "w": "have",
+     "start": 56.882,
+     "end": 57.142
+    },
+    {
+     "w": "that",
+     "start": 57.142,
+     "end": 57.362
+    },
+    {
+     "w": "one",
+     "start": 57.362,
+     "end": 57.722
+    },
+    {
+     "w": "friend",
+     "start": 57.722,
+     "end": 58.082
+    },
+    {
+     "w": "who",
+     "start": 58.082,
+     "end": 58.342
+    },
+    {
+     "w": "looks",
+     "start": 58.342,
+     "end": 58.622
+    },
+    {
+     "w": "amazing...",
+     "start": 58.622,
+     "end": 59.122
+    },
+    {
+     "w": "sometimes.",
+     "start": 59.742,
+     "end": 60.262
+    },
+    {
+     "w": "Send",
+     "start": 60.682,
+     "end": 60.942
+    },
+    {
+     "w": "this",
+     "start": 60.942,
+     "end": 61.082
+    },
+    {
+     "w": "to",
+     "start": 61.082,
+     "end": 61.222
+    },
+    {
+     "w": "them.",
+     "start": 61.222,
+     "end": 61.422
+    }
+   ],
+   "job": "build",
+   "pause_after": 0.22,
+   "match": 1.0,
+   "heard": "And we all have that one friend who looks amazing... sometimes. Send this to them."
   },
   {
    "id": "b_next",
-   "job": "land",
-   "text": "Do these next.",
-   "start": 53.46,
-   "end": 54.45,
-   "pause_after": 0.5,
-   "direction": "proud, casual",
-   "heard": "Do these next.",
-   "match": 1.0,
+   "text": "Okay. Do these next.",
+   "start": 61.694,
+   "end": 63.144,
    "words": [
     {
+     "w": "Okay.",
+     "start": 61.694,
+     "end": 62.094
+    },
+    {
      "w": "Do",
-     "start": 53.46,
-     "end": 53.56
+     "start": 62.314,
+     "end": 62.474
     },
     {
      "w": "these",
-     "start": 53.56,
-     "end": 53.74
+     "start": 62.474,
+     "end": 62.654
     },
     {
      "w": "next.",
-     "start": 53.74,
-     "end": 54.08
+     "start": 62.654,
+     "end": 62.994
     }
-   ]
+   ],
+   "job": "land",
+   "pause_after": 0.35,
+   "match": 1.0,
+   "heard": "Okay. Do these next."
   }
- ]
+ ],
+ "format": "short",
+ "lang": "en-us",
+ "target_seconds": null,
+ "aligned": true
 }

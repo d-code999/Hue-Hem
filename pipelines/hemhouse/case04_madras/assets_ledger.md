@@ -4,4 +4,4 @@
 | audio/sounds/scream.wav | Sadiquecat | CC0 | https://freesound.org/s/818874/ | licence confirmed on page |
 | Characters, props, phone screen | made here | own | - | phone screen is a simplified drawing |
 | Other sounds, music bed | make_sounds.py | own | - | synthesised |
-| Narration | Kokoro af_bella, am_puck | Apache 2.0 | - | synthetic, offline |
+| Narration (v2) | Qwen3-TTS VoiceDesign, turned into the Bella voice with Chatterbox | Apache 2.0, MIT | - | synthetic, offline; Bella reference made with Kokoro (Apache 2.0) |

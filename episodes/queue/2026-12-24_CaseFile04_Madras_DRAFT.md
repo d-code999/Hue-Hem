@@ -1,5 +1,5 @@
 # Tia's Case Files #4: The shirt that ruined the laundry (DRAFT, waiting for Divya's verdict)
-- Video: `HueHem_CaseFile04_Madras_v1.mp4` (1080x1920, 55 s; sent in chat, not in git). Cover: `pipelines/hemhouse/case04_madras/out/cover.jpg`
+- Video: `HueHem_CaseFile04_Madras_v2.mp4` (1080x1920, 63 s; sent in chat, not in git). Cover: `pipelines/hemhouse/case04_madras/out/cover.jpg`
 - Slot: Thu 24 Dec, Instagram Reel. YouTube Short needs its own cut ("Hit subscribe"), made after the verdict.
 
 ## Instagram caption (copy all)
@@ -25,5 +25,5 @@ Pinned comment: `Sources: CNN on Bachi Karkaria's biography of Captain Nair; Gen
 - Description: One new shirt, one white wash, one very pink interview shirt. In 1958 the same thing happened in New York, and the ads turned it into a selling point. Then the sources and photo credit above, plus #FashionHistory #Madras #Shorts
 - Tags: bleeding madras, madras fabric history, brooks brothers madras, colour analysis, what colours suit me
 
-## Gate (playbook section 9)
-1 yes, "This shirt ruined people's laundry" with the red shirt on the whites. 2 yes, walking in frame 1, voice at 0.1 s. 3 yes on text and voice; the hit is footsteps. 4 yes. 5 yes, ends at the washer from shot 1. 6 yes, no frozen spans over 1 s. 7 yes, 55.0 s; the wash, the pink items and the ironing play before the scream. 8 partly: captions and main faces sit inside; Tia's hair and side characters touch the left or right edge in a few shots. Phone check still to do. 9 laughter, then warmth. 10 yes, share line, card and first caption line. 11 **NO ₹ card**: this story has no price that matters; the "sometimes" card is the screenshot. 12 yes. 13 yes. 14 yes; the 1958 story is labelled as the biographer's account. 15 yes. 16 yes. 17 from week plan v2, approved by Divya.
+## Gate (playbook section 9), v2
+1 yes, "This shirt ruined everyone's laundry" with the red shirt on the whites. 2 yes, walking in frame 1, voice at 0.1 s. 3 yes. 4 yes, hook text at 0 s, the interview and the wash by 9 s. 5 yes, ends at the washer from shot 1. 6 yes, 29 shots, no frozen spans over 1 s. 7 **NO: 63.5 s, 8.5 s over**, kept for the slower, worried moments Divya asked for; the wash and the pink items play before the scream. 8 partly: captions and main faces sit inside; side characters touch the edges in a few shots. Phone check still to do. 9 laughter, then warmth. 10 yes: "Send this to them", card on screen for the last 3.7 s, first caption line. 11 **NO ₹ card**: no price that matters here; the "sometimes" card is the screenshot. 12 yes. 13 yes. 14 yes; the 1958 story is labelled as the biographer's account. 15 yes. 16 yes. 17 from week plan v2, approved by Divya.
