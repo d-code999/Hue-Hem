@@ -38,3 +38,10 @@ Requested by Divya on 24 Dec 2026: "Do not accept robotic, sliding, mechanically
 Foot moves while it carries weight · head, chest and hips start together · head turns with the eyes locked to it ·
 a limb changes length · arms swing like a clock · everything stops on the same frame · the outline breaks into tubes at
 the elbow or knee · hat, hair and hem glued on · the face slides over the head in a turn.
+
+## Learned on "Five places" (24 Dec 2026)
+- Build performances with `pipelines/one_take/five_places/perf.py`: chain recorded takes, then key the acting (eyes, brows, mouth, shrug, sink, reach) to word times.
+- A long top must be drawn in front of the jeans, or the thigh pokes through it.
+- When she walks, the floor moves exactly as fast as she does. Slower floors make feet skate.
+- Hidden characters are tinted dark and half covered. Bright means found.
+- If the voice engine crawls, load it in float32: some machines have no fast bfloat16.

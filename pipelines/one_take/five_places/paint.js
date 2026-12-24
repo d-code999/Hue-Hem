@@ -1,0 +1,8 @@
+// colours by outfit; the jeans never change
+const TOPS={blazer:['#A3203A','#7C1530'],kurta:['#1F8A66','#F2B63C'],sweater:['#F6E7CB','#DDBF95'],shirt:['#FFFDF6','#D5CDE6'],silk:['#E0457B','#A8265A'],boss:['#7B4AA0','#4E2568'],sister:['#F2B63C','#C9862A'],gran:['#6E4BA8','#B8415A']};
+const COL={skin:'#C9774F',jean:'#2F62C9',shirt:'#FFF0DC',shoe:'#FFF4E2',sole:'#E9A25B',cuff:'#9CBBF2',band:'#A3203A',hair:'#2A1626',white:'#fffaf2',dark:'#1d1320',lidc:'#B2633F',cheek:'#DB6250',belt:'#5B2A1E',lip:'#B3223C',gold:'#F2B63C',sari:'#E9C46A',border:'#A3203A',shawl:'#F3D98C',grey:'#D9D3E0',glass:'#1d1320',bag:'#5B2A1E',suit:'#7B4AA0',suitd:'#5A2F7C',trou:'#4E2568',tie:'#F2B63C',stache:'#3A2030',tongue:'#E8605E'};
+const rnd=n=>{const v=Math.sin(n*127.1+3.7)*43758.5;return v-Math.floor(v)};
+function PP(x,ps){x.beginPath();for(const p of ps){p.forEach((q,i)=>i?x.lineTo(...q):x.moveTo(...q));x.closePath()}}
+function drawCel(x,c,outfit,seed=1,lw=1){const T=TOPS[outfit]||TOPS.blazer;for(const[n,ps]of c.fills){PP(x,ps);x.fillStyle=outfit=='sister'&&(n=='jean'||n=='cuff')?'#4E2568':n=='top'?T[0]:n=='trim'?T[1]:COL[n];x.fill('evenodd')}
+ x.save();x.globalCompositeOperation='multiply';PP(x,c.shade);x.fillStyle='#a486c4';x.fill('evenodd');x.restore();
+ x.strokeStyle='#1d1320';x.lineCap=x.lineJoin='round';[...c.ink,...c.fold.map(l=>[3.4,l])].forEach(([w,l],k)=>{const n=l.length;for(let i=1;i<n;i++){const e=Math.min(1,.45+Math.min(i,n-i)/7),v=.86+.28*rnd(Math.floor(i/6)+k*17+seed)*(1-(i%6)/6)+.28*rnd(Math.floor(i/6)+1+k*17+seed)*(i%6)/6;x.lineWidth=lw*w*e*v;x.beginPath();x.moveTo(...l[i-1]);x.lineTo(...l[i]);x.stroke()}})}
