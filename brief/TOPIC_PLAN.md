@@ -10,6 +10,13 @@ Build rules: `brief/PERFORMANCE_PLAYBOOK.md`.
 - We do it honestly, India-first, and never at anyone's expense.
 - **The moat:** colour seasons were built on European faces and nobody has built them for Indian skin. Hue & Hem can own "colour for Indian skin" the way Food Pharmer owns "read the label".
 
+## Direction from our own numbers (24 Dec 2026, provisional: one week, about 7.9K views)
+- **Lead with:** something Indian you wear, that somebody powerful banned, cheated or laughed at, told through one person who could lose something. Four of our top five Shorts are Indian cloth or colour.
+- **Tell it as a character story.** Madras is the longest Short and went up on the day people watched about three times longer.
+- **Judge a topic by who stays, not by views.** Six Shorts stop at 1.1K to 1.3K whatever the subject.
+- **Go easy on:** foreign brand business stories (Zara 167) until we know why it missed, and anything that wins the wrong search (bikini).
+- Next in line: D6 indigo, D7 Dhaka muslin, D2 khaki. The daily styling reel stays.
+
 ## The five pillars and the weekly mix
 | Pillar | Mix | Series name | Leads to (app) | Main share trigger |
 |---|---|---|---|---|

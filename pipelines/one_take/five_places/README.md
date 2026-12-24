@@ -1,6 +1,6 @@
 # Five places, one pair of jeans
 Script: `pipelines/hemhouse/wardrobe_secrets/scripts.md`, no. 1. Approved by Divya, 24 Dec 2026.
-Status: full film made (59.9 s), waiting for Divya's yes. `out/POST_PACK.md` has the caption and Gate.
+Status: APPROVED and posted on YouTube by Divya, 24 Dec 2026 (59.9 s). `out/POST_PACK.md` has the caption and Gate.
 
 | File | Job |
 |---|---|

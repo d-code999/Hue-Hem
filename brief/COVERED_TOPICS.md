@@ -21,5 +21,6 @@ Append every new piece here the day it is made.
 | 22 Dec | Tia's Case Files #2 Zara: ₹30 crore Mumbai rent, under 0.5% of sales on ads vs H&M 4%, store as billboard, twice-weekly stock, 17 visits vs 3.5, "top feels old" trap and bait test | POSTED by Divya (told us 22 Dec; platform not stated) |
 - C2 Depth ≠ undertone (Colour Truth #3 "Same brown, opposite colours", IG Reel + YT Short, made 22 Dec 2026): draft, awaiting Divya
 | 22 Dec | Tia's Case Files #3 The snub: rude luxury staff make aspiring buyers want it more, Prof. Dahl and the Hermès cologne, fades in two weeks, "Want to try them on?" | APPROVED by Divya 22 Dec (v3), ready to post |
-| 23 Dec | Tia's Case Files #4 Bleeding Madras: 1958 Brooks Brothers, Captain Nair, "guaranteed to bleed", brother's pink interview shirt, knowing your colours | DRAFT v4, awaiting Divya |
-| 24 Dec | "Five places, one pair of jeans": one blue denim for work, lunch, airport, date, party; change what is near your face; Grandma hidden in every scene | DRAFT, awaiting Divya |
+| 23 Dec | Tia's Case Files #4 Bleeding Madras: 1958 Brooks Brothers, Captain Nair, "guaranteed to bleed", brother's pink interview shirt, knowing your colours | POSTED on YouTube 23 Dec (seen in Studio 24 Dec) |
+| 24 Dec | "Five places, one pair of jeans": one blue denim for work, lunch, airport, date, party; change what is near your face; Grandma hidden in every scene | APPROVED and POSTED on YouTube by Divya 24 Dec |
+| seen 24 Dec | On YouTube: bikini origin (D3), France banned Indian cotton (D1), yellow (C3), QR code Banarasi saree (L2), Virat & Anushka colours | POSTED, seen in Divya's Studio screenshots |

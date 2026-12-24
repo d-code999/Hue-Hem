@@ -31,3 +31,23 @@ OPEN: which channel is the 500k target, @bntk09 or @SneakingIn09? Connect the ri
 
 ## 22 Dec morning: no YouTube numbers reported
 vidIQ is connected only to @bntk09. Windsor's daily YouTube quota was used up, so its channel could not be re-checked (18 Dec: @bntk09). Divya wants numbers only from @SneakingIn09; connection links went to her in the notification.
+
+## 24 Dec 2026: Studio screenshots from Divya (28 days, all activity 17 to 23 Dec)
+Views 7.9K · engaged views 3.5K · watch time 27.4 h · likes 90 · comments 0 on every Short in the list · subscribers +3 · stayed 44.8%, swiped 55.2% · from the Shorts feed 92.4%, search 5.8%, channel pages 1.1%.
+| Short | Length | Age | Views | Likes | Likes per 1,000 |
+|---|---|---|---|---|---|
+| Nobody noticed her jeans. Except one person | 1:00 | 3 min | 1 | 1 | too new |
+| India's Most Wanted Mistake (Madras) | 1:28 | 23 h | 1.2K | 17 | 14 |
+| Zara Doesn't Need Ads. It Has a Trap | 1:06 | 1 day | 167 | 3 | 18 (too few views to trust) |
+| How the Bikini Really Started | 0:59 | 2 days | 1.3K | 16 | 12 |
+| Why does Virat & Anushka look so effortless | 0:36 | 2 days | 1.1K | 7 | 6 |
+| QR code to prove your saree is Banarasi | 0:34 | 4 days | 1.2K | 8 | 7 |
+| France was so threatened by Indian cotton | ? | ? | 1.3K | ? | ? |
+| Everyone conspired against Yellow | ? | ? | 1.3K | ? | ? |
+
+**Read**
+- Seven days ago the best Short had 127 views. Of the seven older Shorts, six sit between 1.1K and 1.3K, then go flat. Likely the feed's test batch: topic gets us in, holding people gets us past it (inference, not shown by Studio).
+- Watch time per view, read off the charts (approximate): about 8 to 10 s on 18 to 22 Dec, about 25 s on 23 Dec, the day Madras went up. Day average for the channel, not Madras alone.
+- Search is 32% bikini words: people looking for something else. Don't chase it.
+- Zara is the one that missed. Reason unknown until its own page is seen.
+- OPEN: each Short's own page (stayed to watch, average view duration), Madras and Zara first, jeans after 24 h.
