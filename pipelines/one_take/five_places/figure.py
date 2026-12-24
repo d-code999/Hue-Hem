@@ -79,7 +79,7 @@ def woman(i,outfit='blazer',sis=False,style=None,legs=True):
         a,b,c=P[s+'Arm']-up*.040,P[s+'ForeArm'],P[s+'Hand'];sd=1 if s=='Left' else -1
         G.append((s+'skinarm',lambda p,a=a,b=b,c=c:U(.03,cone(p,a,b,.042,.036),cone(p,b,c,.036,.027)),lambda p:np.full(len(p),ID['skin']),[a,b,c],.06))
         if rc>=1:
-            e=b+(c-b)*(rc-1);G.append((s+'sleeve',lambda p,a=a,b=b,e=e:U(.045,cone(p,a,b,r1,r2),cone(p,b,e,r2,r3)),lambda p,b=b,e=e:np.where((p-b)@(e-b)/((e-b)@(e-b)+1e-9)>(.86 if rc>1.3 else .55),ID['trim'],ID['top']),[a,b,e],.10))
+            e=b+(c-b)*(rc-1);G.append((s+'sleeve',lambda p,a=a,b=b,e=e:U(.045,cone(p,a,b,r1,r2),cone(p,b,e,r2,r3)),lambda p,b=b,e=e:np.where(((p-b)@(e-b)/((e-b)@(e-b)+1e-9)>(.86 if rc>1.3 else .55))&(np.linalg.norm(p-e,axis=1)<.095),ID['trim'],ID['top']),[a,b,e],.10))
         else:
             e=a+(b-a)*rc;G.append((s+'sleeve',lambda p,a=a,e=e:np.maximum(cone(p,a,e+(e-a)*.4,r1,r3*1.1),(p-e)@n_(e-a)),lambda p,e=e,a=a:np.where((p-e)@n_(e-a)>-.016,ID['trim'],ID['top']),[a,e],.10))
         hand_(G,s,c,b,chF,sd,.90)
