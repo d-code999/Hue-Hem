@@ -1,6 +1,7 @@
 """Indigo, opening shot: the priest's study at night, 0 to 10.3 s. python study.py OUT scale% first last step"""
 import sys,os,json; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from act import *
+from people import sweep
 import random
 FPS=12; END=10.33
 s=reset(1080,1920); s.world.color=(.30,.32,.44); random.seed(7)
@@ -136,9 +137,11 @@ def view(t):
     """camera place, target. One move that never quite stops"""
     c=K(t,(0,(.0,-.90,1.285)),(.62,(0,-.93,1.28)),(2.2,(.02,-1.02,1.265)),(2.32,(.01,-.90,1.285)),(2.82,(.0,-.88,1.285)),(3.35,(-.05,-1.12,1.20)),(5.35,(.03,-1.02,1.19)),(5.68,(.0,-.80,1.285)),(6.9,(0,-.84,1.27)),(7.5,(0,-.98,1.27)),(9.36,(.02,-1.0,1.235)),(9.5,(.02,-.93,1.23)),(10.15,(.15,-1.60,1.27)),(10.4,(.15,-1.62,1.27)))
     a=K(t,(0,(0,0,1.275)),(.62,(0,0,1.27)),(2.2,(0,0,1.24)),(2.32,(0,0,1.275)),(2.82,(0,0,1.27)),(3.35,(0,0,1.165)),(5.35,(.0,0,1.15)),(5.68,(0,0,1.275)),(6.9,(0,0,1.255)),(7.5,(0,0,1.25)),(9.36,(0,0,1.19)),(9.5,(0,0,1.18)),(10.15,(.17,0,1.20)))
+    # Divya, 24 Dec: 'too much on the face, a little bit space would work': step back and leave room above his hair
+    b=float(K(t,(0,1.40),(9.5,1.40),(10.15,1.12))); c=np.array(c,float); a=np.array(a,float); c[1]*=b; a[2]+=.012; c[2]+=.012
     j=.010*math.exp(-(t-9.5)*9)*sin((t-9.5)*60) if t>9.5 else 0; j+=.008*math.exp(-(t-2.27)*9)*sin((t-2.27)*60) if t>2.27 else 0; return Vector(c)+Vector((0,0,j)),Vector(a)+Vector((0,0,j))
 def draw(n):
-    t=n/FPS; priest(t); postman(t); bars(t); c,a=view(t); aim(cam,c,a); D=-c.y; d=f'{sys.argv[1]}/{n:04d}'; os.makedirs(d,exist_ok=True)
+    t=n/FPS; priest(t); postman(t); bars(t); c,a=view(t); aim(cam,c,a); abs(t-10.33)<.30 and sweep(cam,(t-10.33)/.30,'#2f56c8','#2f56c8'); D=-c.y; d=f'{sys.argv[1]}/{n:04d}'; os.makedirs(d,exist_ok=True)
     json.dump(dict(shadow=[.42,.36,.72],far=[D+.45,D+2.3],fart=[.17,.21,.55],fara=.50,near=D+.22,ray=0,vig=.42),open(d+'/look.json','w'))
 if __name__=='__main__':
     a=[int(x) for x in sys.argv[2:6]]; film(sys.argv[1],range(a[1],a[2]+1,a[3]),draw,a[0],int(os.environ.get('SPP',14)),int(os.environ.get('TH',4)))

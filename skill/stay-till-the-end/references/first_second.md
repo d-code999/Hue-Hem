@@ -22,7 +22,7 @@ This is a small comparison, not proof. YouTube blocked us from more openings. La
 looking at the viewer hold attention longer; they did not test Shorts.
 
 ## Seven rules for frame one
-1. **One giant face, eyes on the viewer.** The head fills at least a third of the height. No full-body openings.
+1. **One giant face, eyes on the viewer.** The head fills about a third of the height, with all the hair, the shoulders and a little of the room showing (Divya: too close feels like too much). No full-body openings.
 2. **Something is already wrong or odd in the picture.** Hiding behind an envelope. Not standing, not walking.
 3. **The first four words name a person doing something they shouldn't.** "A priest is posting a play."
 4. **The danger lands by second 2.5, in the picture as well as the voice.** Bars slam down on the word "jail".
