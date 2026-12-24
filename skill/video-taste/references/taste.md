@@ -167,3 +167,6 @@ seem to disagree, follow the quote.
 
 - 24 Dec 2026, animation standard: "Do not accept robotic, sliding, mechanically rotating or puppet-like movement. Do not proceed to full video production until the test passes visual inspection." Divya asked for a 5-second test with preview and individual frames first.
   Rules: people follow `one-take-story/references/character_animation.md`. A short movement test and Divya's yes come before any full film. Free and open-source tools wherever possible.
+
+- 24 Dec 2026, walk test and narrator sample: "The walk test is perfect. The narrator sample is great, the variation in the voice. However, the pacing needs to be a bit more quick. And speed."
+  Rules: this whole-pose movement is the standard for people. Keep the Bella voice's variation, and tell it quicker, about 180 words a minute with pauses, by shortening pauses before speeding up words.

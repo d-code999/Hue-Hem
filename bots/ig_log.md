@@ -67,3 +67,4 @@ Followers 152. Only one new post since 17 Dec.
 - The reference recording had no sound, so its voice was not studied.
 - Walk test (Divya's 5-second request) rendered: `pipelines/one_take/walk_test/preview/`. Planted feet move 0.0 cm, limbs keep their length within 0.6%, motion review 0 warnings. Redone once in-house for feet, eyes, sideburn. Awaiting Divya's verdict; no full film until then.
 - Not built yet: lip-sync on the new figure, sitting, gestures, two people together.
+- 24 Dec: Divya PASSED the walk test. Narrator approved for variation, wanted quicker: A 182 and B 205 words a minute sent (was 150), awaiting pick.
