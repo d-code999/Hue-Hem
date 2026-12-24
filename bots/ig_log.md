@@ -71,3 +71,4 @@ Followers 152. Only one new post since 17 Dec.
 - 24 Dec: Divya picked narrator B. Three scripts v3 cut to fit under 55 s: `pipelines/hemhouse/wardrobe_secrets/scripts.md`. PROPOSED.
 - 24 Dec: Divya REJECTED scripts v3 (not compelling). Read 33 transcripts from 16 channels, made skill `stay-till-the-end`, wrote v4: `pipelines/hemhouse/wardrobe_secrets/scripts.md`. PROPOSED.
 - 24 Dec: Divya APPROVED "Five places, one pair of jeans" and asked for the video. Voice recorded with 7 character voices; 12.8 s opening test ready for their eye: `pipelines/one_take/five_places/`.
+- 24 Dec: "Five places, one pair of jeans" full film finished (59.9 s) with cover and posting pack: DRAFT, waiting for Divya. Not posted.

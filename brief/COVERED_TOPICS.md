@@ -22,3 +22,4 @@ Append every new piece here the day it is made.
 - C2 Depth ≠ undertone (Colour Truth #3 "Same brown, opposite colours", IG Reel + YT Short, made 22 Dec 2026): draft, awaiting Divya
 | 22 Dec | Tia's Case Files #3 The snub: rude luxury staff make aspiring buyers want it more, Prof. Dahl and the Hermès cologne, fades in two weeks, "Want to try them on?" | APPROVED by Divya 22 Dec (v3), ready to post |
 | 23 Dec | Tia's Case Files #4 Bleeding Madras: 1958 Brooks Brothers, Captain Nair, "guaranteed to bleed", brother's pink interview shirt, knowing your colours | DRAFT v4, awaiting Divya |
+| 24 Dec | "Five places, one pair of jeans": one blue denim for work, lunch, airport, date, party; change what is near your face; Grandma hidden in every scene | DRAFT, awaiting Divya |

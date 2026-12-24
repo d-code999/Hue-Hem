@@ -32,3 +32,16 @@ Which place did you spot Grandma in first? No cheating.
 
 ## Cover
 `cover.jpg`
+
+## Gate (playbook section 9), checked on the finished file 24 Dec 2026
+| # | Answer |
+|---|---|
+| 1 to 4 Hook | Title on frame 1, she is already walking, voice from the first moment, the bet is clear by 5 s |
+| 5, 6 Question and beats | Will anyone notice? Answered at 38 s. New beat every 2 to 4 s, ends by sending viewers back to the start |
+| 7 Length | **Over:** 59.9 s, the guide is 35 to 55 s. Every approved line kept |
+| 8 Text zone | **Lower than the guide:** captions sit where the approved test had them (y 1512, guide says 1250). Check on a phone |
+| 9, 10 Share | Laughter. "Send this to whoever's wearing those jeans right now", spoken, on screen and first line of the caption |
+| 11, 14 Price card, claims | None in this film |
+| 12, 13 | Stands alone. Question: where did you find Grandma first? |
+| 15, 16 | Own drawings, own words, computer voices. Caption is one block with 5 hashtags |
+| 17 | Styling reel, chosen by Divya |
