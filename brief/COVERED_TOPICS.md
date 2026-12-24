@@ -24,3 +24,4 @@ Append every new piece here the day it is made.
 | 23 Dec | Tia's Case Files #4 Bleeding Madras: 1958 Brooks Brothers, Captain Nair, "guaranteed to bleed", brother's pink interview shirt, knowing your colours | POSTED on YouTube 23 Dec (seen in Studio 24 Dec) |
 | 24 Dec | "Five places, one pair of jeans": one blue denim for work, lunch, airport, date, party; change what is near your face; Grandma hidden in every scene | APPROVED and POSTED on YouTube by Divya 24 Dec |
 | seen 24 Dec | On YouTube: bikini origin (D3), France banned Indian cotton (D1), yellow (C3), QR code Banarasi saree (L2), Virat & Anushka colours | POSTED, seen in Divya's Studio screenshots |
+| 24 Dec | Indigo: the priest and the post office (Nil Darpan, James Long, the unnamed writer at the post office); wear a blue that is yours | FILM SENT to Divya 24 Dec, not posted |

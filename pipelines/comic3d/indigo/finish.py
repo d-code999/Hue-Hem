@@ -6,13 +6,13 @@ F,V,W,OUT=sys.argv[1:5]; H=os.path.dirname(os.path.abspath(__file__)); L=58.36; 
 KIT=os.path.join(H,'../../../skill/third_party/motion-director/kit/sounds/')
 # start, end, words; * marks the word that is drawn bigger in red-orange
 # start, end, words, height (centre x). * = big red word, " = somebody in the film is speaking
-CAP=[(0,.68,'A priest',1150),(.68,1.54,'is posting a play',1290),(1.54,2.10,"that's about to",1290),(2.10,2.84,'put him in *jail*',1290),(2.88,4.1,'about very rich men',1290),(4.18,5.36,'*nobody* signed it',1290),(5.46,6.58,'one copy, wrong desk',1065),(6.60,7.24,"and he's *finished*",1215),(7.26,7.92,'so he uses',1235),(7.92,8.70,'the safest envelopes',1215),(8.70,9.34,'in the country',1215),(9.36,10.25,"*government's* own",1155),
+CAP=[(0,.68,'A priest',1150),(.68,1.54,'is posting a play',1290),(1.54,2.10,"that's about to",1290),(2.10,2.84,'put him in *jail*',1290),(2.88,4.1,'about very rich men',1290),(4.18,5.36,'*nobody* signed it',1290),(5.46,6.58,'one copy, wrong desk',1065),(6.60,7.24,"and he's *finished*",1215),(7.26,7.92,'so he uses',1235),(7.92,8.70,'the safest envelopes',1150),(8.70,9.34,'in the country',1130),(9.36,10.25,"*government's* own",1155),
 (10.40,11.58,"it's all about a color",1235),(11.62,12.15,'*blue*',1235),(12.20,12.98,'one farmer borrows',1120),(13.0,13.98,'*2* rupees to grow it',1120),(14.0,14.93,'and a court says he owes',1235),(14.95,16.3,'*161*',1235),
 (16.52,17.70,'then one envelope',1250),(17.72,19.2,'lands on the *wrong* desk',1250),(19.50,20.15,'"Wait.',1430),(20.18,21.05,'"Is this about',1430),(21.08,21.85,'"*ME?*',1450),
-(22.02,23.2,"so he's in court",1260),(23.25,25.2,"and he hasn't said who wrote it",1260),(25.32,26.12,'"*Guilty!*',1260),(26.15,27.1,'"A thousand rupees',1260),(27.12,28.4,'"and a month in *jail!*',1260),(28.70,29.6,'a man of about 20',1240),(29.62,30.32,'stands up',1240),(30.32,30.95,'and *pays*',1240),(30.98,31.6,'all of it',1240),(31.66,33.0,'they lock the priest up *anyway*',1260),
-(33.30,34.2,'so whose name',1260),(34.22,35.25,'was he keeping?',1260),(35.42,36.5,'a boy from his own school',1410),(36.52,37.15,'all grown up',1160),(37.18,38.1,'and working',1160),(38.12,39.0,'at the *post office*',1470),
+(22.02,23.2,"so he's in court",1260),(23.25,24.08,"and he hasn't said",1260),(24.1,24.95,'who wrote it',1260),(25.32,26.12,'"*Guilty!*',1260),(26.15,27.1,'"A thousand rupees',1260),(27.12,28.4,'"and a month in *jail!*',1260),(28.70,29.6,'a man of about 20',1240),(29.62,30.32,'stands up',1240),(30.32,30.95,'and *pays*',1240),(30.98,31.6,'all of it',1240),(31.80,32.24,'they lock the priest',1260),(32.26,33.0,'up *anyway*',1260),
+(33.30,34.2,'so whose name',1260),(34.22,35.25,'was he keeping?',1260),(35.42,36.5,'a boy from his own school',1410),(36.70,37.17,'all grown up',1160),(37.18,38.1,'and working',1160),(38.12,39.0,'at the *post office*',1470),
 (39.30,40.6,'11 years later',1250),(40.65,41.4,'people are buying',1250),(41.42,42.65,'tickets to that *play*',1300),(42.90,44.3,'that blue is *indigo*',1250),(44.32,45.3,'like your jeans',1250),(45.40,46.25,'only theirs came',1190),(46.27,46.85,'from people who',1190),(46.86,47.75,"couldn't say *no*",1190),
-(47.98,48.72,'so wear a blue',1300),(48.74,49.9,"that's really *yours*",1300),(50.28,50.8,'*Hue & Hem*',1215,310),(50.8,51.55,'finds it',1215,300),(51.68,52.32,'follow for more',1350),(52.36,53.28,'send this to the friend',1440),(53.30,54.75,'who *never* stays quiet',1350),(55.28,56.3,'at the post office',1440),(56.34,57.35,'somebody stamps an envelope',1440),(57.38,58.25,'and *smiles*',1190)]
+(47.98,48.72,'so wear a blue',1300),(48.74,49.9,"that's really *yours*",1300),(50.28,50.8,'*Hue & Hem*',1215,310),(50.8,51.55,'finds it',1215,300),(51.68,52.32,'follow for more',1350),(52.36,53.28,'send this to the friend',1440),(53.30,54.75,'who *never* stays quiet',1350),(55.28,56.3,'at the post office',1440),(56.34,56.88,'somebody stamps',1440),(56.90,57.35,'an envelope',1440),(57.38,58.25,'and *smiles*',1190)]
 FP=os.path.join(H,'../fonts/Jost-Bold.ttf')
 def cap(im,t):
     d=ImageDraw.Draw(im); sc=im.width/1080
@@ -25,7 +25,7 @@ def cap(im,t):
                 if w[-1]=='*' or w[-1] in '!?' and '*' in w[1:]: big=False
             W=lambda k:sum(ImageFont.truetype(FP,int((98 if g else 76)*k)).getlength(w+' ') for w,g in it); k=min(1,(830 if not cx else 520)/W(1))*(min(1,.80+(t-a)*2.6) if a else 1); x=((cx[0] if cx else 540)-W(k)/2)*sc+8*sc
             for w,g in it: f=ImageFont.truetype(FP,int((98 if g else 76)*k*sc)); d.text((x,y*sc),w,font=f,fill='#ff6a3d' if g else '#fff6e0' if say else '#ffb52e',anchor='ls',stroke_width=int(9*sc),stroke_fill='#1c1230'); x+=d.textlength(w+' ',font=f)
-    if t<42.7: d.text((48*sc,236*sc),'scenes imagined',font=ImageFont.truetype(FP,int(34*sc)),fill='#fbf1dc',stroke_width=int(4*sc),stroke_fill='#1c1230')
+    if t<39: d.text((48*sc,236*sc),'scenes imagined',font=ImageFont.truetype(FP,int(34*sc)),fill='#fbf1dc',stroke_width=int(4*sc),stroke_fill='#1c1230')
     return im
 os.makedirs('/tmp/claude-0/s/503862990900/scratchpad/ind/cap',exist_ok=True); C='/tmp/claude-0/s/503862990900/scratchpad/ind/cap/'
 [os.remove(x) for x in glob.glob(C+'*.png')]
