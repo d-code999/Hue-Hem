@@ -8,17 +8,16 @@ Skill `stay-till-the-end`. Narrator B, about 205 words a minute. (Brackets) = an
 **Send:** the friend who never stays quiet · "this is you" · pride. **Watch again:** the postman is in the first shot.
 
 > A priest is posting a play that's about to put him in jail.
-> There's no writer's name on it, and it's about some very rich men, so one copy on the wrong desk and he's finished. So he uses the safest envelopes in the country. The government's own.
-> And what's it about? A colour. Blue.
-> To grow it, one farmer borrows two rupees, and a court says he owes a hundred and sixty-one.
+> It's about some very rich men, and nobody's signed it. One copy on the wrong desk and he's finished, so he uses the safest envelopes in the country. The government's own.
+> And it's all about a colour. Blue. One farmer borrows two rupees to grow it, and a court says he owes a hundred and sixty-one.
 > Then one envelope lands on the wrong desk. ("Wait. Is this about ME?")
 > So he's in court, and he still hasn't said who wrote it. ("Guilty! A thousand rupees, and a month in jail!")
-> And a man of about twenty stands up and pays it, all of it, right there. They lock the priest up anyway.
+> And a man of about twenty stands up and pays, all of it. They lock the priest up anyway.
 > So whose name was he keeping? A boy from his own school, all grown up, and working... at the post office.
 > And eleven years later, people are buying tickets to that play.
-> That blue is indigo, like your jeans. Yours comes from a factory. Theirs came from people who couldn't say no.
-> So wear a blue that's really yours, Hue and Hem finds it. Follow for the next one, and send this to the friend who never stays quiet.
-> And at the post office, somebody stamps an envelope, and smiles.
+> That blue is indigo, like your jeans. Only theirs came from people who couldn't say no.
+> So wear a blue that's really yours, Hue and Hem finds it. Follow for more, and send this to the friend who never stays quiet.
+> And at the post office, somebody stamps an envelope and smiles.
 
 *(loop)* A priest is posting a play...
 
@@ -30,16 +29,16 @@ Skill `stay-till-the-end`. Narrator B, about 205 words a minute. (Brackets) = an
 
 > He's dunking his soldiers' clean white uniforms in mud, and he's the one in charge.
 > And if he's wrong, his men aren't coming home. ("Sir. I JUST washed that.")
-> See, everyone else marches out in bright red. But look around. Dust on the hills, dust on the road, dust on the dog. Out here, red is a target.
+> See, everyone else wears bright red. But look around. Dust on the hills, dust on the road, dust on the dog. Out here, red's a target.
 > So he doesn't want them smart. He wants them gone.
 > And the other soldiers can't even breathe. ("Look! It's the mudlarks!")
-> Then the real fight comes, and the mudlarks are up that hill so fast that their own side sees strangers, and swings a cannon round. At them.
+> Then the real fight comes, and they're up that hill so fast that their own side sees strangers, and swings a cannon round. At them.
 > The officer lifts his hand. ("Ready...")
 > And one gunner squints. ("Lord, sir! Them is our mudlarks!")
 > The mud they all laughed at just saved them!
 > And in Urdu, dust is khak. So that colour is... khaki. Yes. Your trousers.
 > It was made so nobody would notice you. So please, not head to toe on a first date! Near your face, wear the colour that gets you spotted, Hue and Hem finds it.
-> Follow for the next one, and send this to whoever owns five of these.
+> Follow for more, and send this to whoever owns five of these.
 > And the tailor hugs one last white shirt. ("Not this one, sir.") Splash.
 
 *(loop)* He's dunking his soldiers' clean white uniforms in mud...
@@ -64,7 +63,7 @@ Skill `stay-till-the-end`. Narrator B, about 205 words a minute. (Brackets) = an
 **Care.** The khaki fight was a colonial raid in which villages were burned. The men in mud were Indian soldiers of a British-run corps. Draw no enemy as a villain, show no killing, and say so plainly in the description.
 **Dropped:** the thrown-slipper story about the play (no solid source); any claim that the play ended forced indigo.
 
-Estimated length, narrator B: indigo 219 words, 64 s; khaki 205 words, 60 s, plus pauses.
+Estimated length, narrator B, before pauses: indigo 206 words, 60 s; khaki 198 words, 58 s.
 
 ## The seven tests (writer's own answers; no viewer has seen these)
 | Test | Indigo | Khaki |
@@ -75,4 +74,4 @@ Estimated length, narrator B: indigo 219 words, 64 s; khaki 205 words, 60 s, plu
 | Guess | he's hiding himself | he's mad |
 | Swap the fact | fails for any other dye: good | fails for any other colour: good |
 | Send | the loud friend | the five-khakis friend |
-| Follow | "next one" | "next one" |
+| Follow | "more" | "more" |
