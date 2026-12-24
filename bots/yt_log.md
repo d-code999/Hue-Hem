@@ -51,3 +51,6 @@ Views 7.9K · engaged views 3.5K · watch time 27.4 h · likes 90 · comments 0 
 - Search is 32% bikini words: people looking for something else. Don't chase it.
 - Zara is the one that missed. Reason unknown until its own page is seen.
 - OPEN: each Short's own page (stayed to watch, average view duration), Madras and Zara first, jeans after 24 h.
+
+## 24 Dec 2026: indigo, khaki, first long video
+Scripts proposed in `pipelines/hemhouse/wardrobe_secrets/scripts_indigo_khaki.md`; long-video plan in `brief/LONG_FORM_PLAN.md`. Waiting for Divya. Nothing recorded.

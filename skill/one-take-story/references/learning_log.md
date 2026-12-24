@@ -1,6 +1,12 @@
 # Learning log
 One entry before every new video. Newest first.
 
+## 24 Dec 2026, for the indigo and khaki scripts
+**Studied:** Shorts on both subjects, and long videos on fabric. Words of one long hit (lost muslin, 1M, 8:37); YouTube refused the khaki hit and flop, so those two were judged by title and numbers only.
+**Saw:** indigo has 8.9M and khaki 2.2M, but both hits get few likes (khaki: 5 per 1,000) and have thin comments. They tell the origin. People watch and feel nothing.
+**One thing these do differently:** the subject is hidden. The viewer meets a man doing something mad and learns the colour's name only once they care.
+**Did it help?** Fill in after posting.
+
 ## 24 Dec 2026, for scripts v4 (jeans, folder, Queen)
 **Studied:** the spoken words of 33 videos from 16 channels, including the reference Short. Details: `stay-till-the-end/references/lines.md`.
 **Saw:** on the reference channel, both hits have a hero with a plan nobody understands; both flops have a hero who suffers. Pace and sentence length are nearly the same.
