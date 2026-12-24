@@ -39,3 +39,9 @@ One entry before every new video. Newest first.
 - Animated "why do jeans have a tiny pocket" explainers sit around 1 to 2 thousand views. Ours must not become one.
 **One thing this film does differently:** the five outfits are held inside a story about one man being refused, with a hidden note opened only at the end. Our earlier films explained in order.
 **Did it help?** Fill in after posting.
+
+## 24 Dec 2026: before the indigo film
+**Saw**
+- The reference Short opens on one giant face looking at us with a strange act in the first words. Our jeans film opens on a small sideways figure; our older ones on headlines, photos and calendars. (Two outside openings were seen. YouTube blocked the others.)
+**One thing this film does differently:** frame one is the priest's face, caught hiding behind his own envelope, and jail bars drop on the word "jail". First film drawn in the 3D comic look.
+**Did it help?** Compare its own "stayed to watch" with 44.8% after 24 and 48 hours.

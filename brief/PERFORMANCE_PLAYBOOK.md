@@ -9,7 +9,7 @@ Topic selection lives in `brief/TOPIC_PLAN.md`.
 | Metric | Where | Our current | Target for every new piece |
 |---|---|---|---|
 | Skip rate in first 3 s (IG) | Reel insights | 55-76% | **under 40%** |
-| Viewed vs swiped away (YT Shorts) | Studio | unknown (views flatten after 1-2 h, so the seed test is failing) | **70%+** (under 60% rarely performs: Galloway, 5,400 Shorts) |
+| Viewed vs swiped away (YT Shorts) | Studio | 44.8% stayed, 55.2% swiped (28 days to 24 Dec 2026) | **60%, then 70%, then 80%** (under 60% rarely performs: Galloway, 5,400 Shorts) |
 | Sends ÷ reach (IG) | Reel insights | best 1.4% (Ep2), most 0% | **1.5%+ on every Reel**, 3%+ = breakout |
 | Saves ÷ reach | insights | best 1.4% | 1%+ on Reels, 3%+ on carousels |
 | Avg % watched | insights / Studio | unknown | 70%+ for Shorts under 35 s |
@@ -26,6 +26,7 @@ Topic selection lives in `brief/TOPIC_PLAN.md`.
   - YouTube's inauthentic-content policy (Jul 2025, expanded Jul 2026) demonetises templated, near-identical videos. Same characters are fine; a frozen template with a swapped script is not. **Vary setting, joke and structure every episode.**
 
 ## 2. Frame 1 (0-1 s): the contract
+**For animated Shorts, `skill/stay-till-the-end/references/first_second.md` replaces anything below that disagrees (Divya, 24 Dec 2026): one giant face looking at us, something already wrong, danger by 2.5 s, no cards.**
 1. **Start mid-action.** No logo, intro, series card, "Previously on", recap, greeting, fade from black, or establishing shot. Series branding is a small corner bug only.
 2. **Frame 1 must work as a still** (it is also the feed thumbnail). Show the conflict in **3-7 big words**: a number gap, a price tag, or an object, already moving.
    - Good: "€2,600 bag. €53 to the workshop." Two tags side by side.

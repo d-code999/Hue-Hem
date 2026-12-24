@@ -42,6 +42,8 @@ Open `references/forms.md`. Write the topic as a two-line pitch in **three forms
 - Don't explain a joke, a feeling or the flip.
 - Never "here's what's going on", "the secret is", "did you know", "scientists say" before we care.
 
+**Before storyboarding, open `references/first_second.md` and pass its test.** More than half our viewers leave there.
+
 ## 5. The seven tests. One fail means rewrite, not polish
 1. **Stop:** cover everything but line one. Is there a question you can't answer?
 2. **Lose:** by second five, can you say what goes wrong if they fail?
