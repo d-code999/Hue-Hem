@@ -55,3 +55,4 @@ Views 7.9K · engaged views 3.5K · watch time 27.4 h · likes 90 · comments 0 
 ## 24 Dec 2026: indigo, khaki, first long video
 Scripts proposed in `pipelines/hemhouse/wardrobe_secrets/scripts_indigo_khaki.md`; long-video plan in `brief/LONG_FORM_PLAN.md`. Waiting for Divya. Nothing recorded.
 - 24 Dec, later: Divya chose indigo as the next film (voice sample in progress). Her own story "The 25,000 chair" scripted in `brand/episodes/the_25000_chair.md`. New comic 3D look test in `pipelines/comic3d`. All waiting for her verdict.
+- 24 Dec, evening: seven skills chosen by Divya installed and tested (`craft_crew.md`). Indigo voice sample made: `pipelines/hemhouse/wardrobe_secrets/voice/indigo_voice_v1.mp3` (58 s), waiting for approval. The 25,000 chair is at v3.

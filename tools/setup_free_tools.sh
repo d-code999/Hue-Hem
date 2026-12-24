@@ -25,6 +25,14 @@ if [ "${WITH_HEAVY:-0}" = "1" ]; then
   pip install -q whisperx demucs >/dev/null 2>&1 && log "whisperx+demucs ok" || log "whisperx/demucs FAILED"
 fi
 bash "$(dirname "$0")/install_studio_skills.sh" || log "studio skills FAILED"
+# Craft crew plugins (skill/one-take-story/references/craft_crew.md)
+command -v espeak-ng >/dev/null || (apt-get update -qq && apt-get install -y -qq espeak-ng) >/dev/null 2>&1 || log "espeak-ng FAILED"
+if command -v claude >/dev/null; then
+  for x in "jtydhr88/screenwriting-skills screenwriting@screenwriting-skills" "melodic-software/claude-code-plugins speech@melodic-software"; do
+    set -- $x
+    (claude plugin marketplace add "$1" && claude plugin install "$2"; claude plugin enable "$2"; claude plugin list | grep -q "$2") >/dev/null 2>&1 && log "$2 ok" || log "$2 FAILED"
+  done
+fi
 # Hand-drawn film skill (MIT): whole-pose drawing, onion skins, motion review. Pinned to the commit we read.
 HDF="$HOME/.claude/skills/hand-drawn-film"; HDF_REV=c4e600c
 if [ ! -e "$HDF" ]; then

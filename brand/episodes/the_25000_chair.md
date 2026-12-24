@@ -1,4 +1,4 @@
-# The ₹25,000 chair (24 Dec 2026). v2, PROPOSED, words only
+# The ₹25,000 chair (24 Dec 2026). v3, PROPOSED, words only
 Divya's own story idea. Colour analysis, Ms. Hem's office. 9:16.
 **Told by:** Rhea, the receptionist, gossiping to us. She sees everything. (Narrator B's voice.)
 
@@ -23,23 +23,27 @@ Divya's own story idea. Colour analysis, Ms. Hem's office. 9:16.
 > **RHEA:** So she holds the neon right under her chin. **MS. HEM:** "See? All I see is neon." Drop. "Now, olive."
 > **RHEA:** And then my boss goes quiet. She never goes quiet.
 > **MS. HEM:** "There you are. You're a golden girl, did nobody tell you? There's gold in your skin. Neon shouts over it. Olive lets it glow."
-> **TIA:** (smiling) "So... nothing's wrong with me?" **MS. HEM:** "With you? Never. With the neon, plenty."
+> **TIA:** (smiling) "So... nothing's wrong with me?" **MS. HEM:** "Never you. The neon."
 > **TIA:** "Thank you, ma'am." **MS. HEM:** "Twenty-five thousand." **TIA:** "...Thank yous?" **MS. HEM:** "Rupees."
 > **TIA:** "But that's my whole salary! What about everyone who can't sit in this chair?"
 > **RHEA:** And I swear, she almost smiled. **MS. HEM:** "Why do you think I made Hue and Hem? One selfie, and the chair's in your phone. Stop wearing what's trending. Wear what's yours."
 > **RHEA:** So Monday, it's Tia's own plain kurta, just in olive, and the whole office turns round.
 > Follow us, and send this to the friend with a full cupboard and nothing to wear.
-> Oh no. She's pointing the app at my boss. **TIA:** "Ma'am... it says that's not your colour."
-> **MS. HEM:** "...Next."
+> Oh no. She's pointing the app at my boss. **TIA:** "Ma'am... it says that's not your colour." (She points at the chair.) "Sit."
 
 *(loop)* The new girl's got till Friday...
 
 ## How the chair scene is drawn
 - Hair clipped back, neutral cape, daylight, cloths laid under the chin and dropped one by one, as in real studios.
 - Neon, then olive, each held long enough to compare; then both side by side for one silent beat. Pinned comment: "Neon or olive on Tia?"
-- Tia's smile starts at "golden girl" and is full by "Never". It's the warmest moment in the film; no music sting over it.
+- Tia's smile starts at "golden girl" and is full by "Never you". It's the warmest moment in the film; no music sting over it.
 - **Same face, same light, every cloth.** Never make her skin lighter in "her" colour. Good means eyes and features clear, not fairer. Viewers of real draping videos accuse them of changing the light; ours must not.
 - App screen: use a real Hue & Hem result screen from Divya.
+
+## What the new skills changed (sw-sitcom-comedy, sw-dialogue)
+- The joke word goes last and nobody talks after it: "The neon." "Rupees." "Sit."
+- A repeated line comes back once and flips: Ms. Hem's "Sit." ends the film in Tia's mouth.
+- One kind of funny each. Ms. Hem: brutal and short. Tia: innocent, takes things literally. Rhea: whispers what everyone is thinking.
 
 ## Facts
 | Line | Source | Status |
