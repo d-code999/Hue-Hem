@@ -37,6 +37,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F4EFE6;font-fam
  <div id="bar" style="position:absolute;left:110px;top:620px;width:860px;height:90px;border-radius:45px;background:linear-gradient(90deg,#f3d7c0,#d9a77f,#a86c45,#6e4128,#3b2216)"></div>
  <div class="t w" style="top:730px;font-size:44px;font-weight:600"><span>fair</span><span style="float:right">dark</span></div>
  <div id="knob" style="position:absolute;top:600px;width:130px;height:130px;border-radius:50%;border:10px solid #6B1E2E;background:#8D5A3B"></div>
+ <div class="fig" style="left:280px;top:1090px"><img src="tia_lilac_neutral.svg"></div>
 </div>
 
 <!-- s3 pantone measured -->
@@ -79,7 +80,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F4EFE6;font-fam
  <div class="t w" style="top:370px;font-size:46px;font-weight:600">daylight · no make-up</div>
  <div id="ph" style="position:absolute;left:110px;top:470px;width:860px;height:470px;border-radius:26px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.25)"><img src="daylight.jpg" style="width:100%;margin-top:-90px">
   <div style="position:absolute;left:0;right:0;bottom:0;padding:14px 22px;background:linear-gradient(0deg,rgba(0,0,0,.7),rgba(0,0,0,0));font:800 44px P;color:#fff"><span style="color:#FFD23F">golden</span> or <span style="color:#ff9aa8">rosy?</span></div></div>
- <div style="position:absolute;left:110px;top:950px;font:600 20px P;color:#6b5a48">Real daylight, no filter. Photo: Sikkim, 1965–79, Library of Congress (no known restrictions)</div>
+ <div style="position:absolute;left:110px;top:950px;font:600 20px P;color:#6b5a48">Real daylight. Photo: Library of Congress, Sikkim, 1965–79</div>
  <div class="fig" style="left:20px;top:1110px"><img src="tia_lilac_neutral.svg"></div>
  <div class="fig" style="left:540px;top:1110px"><img src="cousin_lilac_neutral.svg"></div>
 </div>
@@ -123,6 +124,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F4EFE6;font-fam
   <div id="dots" style="display:flex;justify-content:center;gap:10px;margin-top:26px"></div>
   <div style="font:800 34px P;margin-top:26px;color:#FFD23F">huenhem.com · link in bio</div></div>
  <div class="tag" id="fol" style="left:280px;top:1000px;font-size:52px;padding:18px 40px">+ Follow Hue &amp; Hem</div>
+ <div class="fig" style="left:280px;top:1290px"><img src="tia_mustard_happy.svg"></div>
 </div>
 <!-- s9 send + screenshot card -->
 <div class="shot wine" id="s9">
@@ -133,6 +135,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F4EFE6;font-fam
   <div style="display:flex;gap:12px;align-items:center"><div style="width:170px;font:800 30px P;color:#b8860b">Golden</div><div style="flex:1;height:90px;background:#D29E1B;border-radius:12px"></div><div style="flex:1;height:90px;background:#708238;border-radius:12px"></div><div style="flex:1;height:90px;background:#B7472A;border-radius:12px"></div></div>
   <div style="display:flex;gap:12px;align-items:center;margin-top:12px"><div style="width:170px;font:800 30px P;color:#c0392b">Rosy</div><div style="flex:1;height:90px;background:#8E1F4F;border-radius:12px"></div><div style="flex:1;height:90px;background:#0F7A55;border-radius:12px"></div><div style="flex:1;height:90px;background:#1F2F5A;border-radius:12px"></div></div>
   <div style="font:600 20px P;color:#6b5a48;margin-top:14px">Pantone SkinTone Guide: undertone (Y→R) + depth · huenhem.com</div></div>
+ <div class="fig" style="left:20px;top:1140px"><img src="tia_mustard_happy.svg"></div>
+ <div class="fig" style="left:540px;top:1140px"><img src="cousin_emerald_happy.svg"></div>
 </div>
 
 <!-- s10 last line -->
@@ -206,7 +210,7 @@ window.render=function(t){
  document.getElementById('bug').style.opacity=(t>S('one')&&cur&&cur[0]!=='s10')?1:0;
  // captions: below headline zones; position per shot
  const ln=T.lines.find(l=>t>=l.start-0.05&&t<l.end+0.15);const cap=document.getElementById('cap');
- const pos={s1:625,s2:900,s3:1370,s4:1500,s5:1110,s6:995,s7:790,s8:790,s9:1300,s9a:770,s9b:1200,s9c:1150,s10:1300};
+ const pos={s1:625,s2:900,s3:1370,s4:1500,s5:1135,s6:995,s7:790,s8:790,s9:1000,s9a:770,s9b:1200,s9c:1150,s10:1300};
  cap.style.top=(cur?pos[cur[0]]:900)+'px';cap.innerHTML=(ln&&cur&&cur[0]!=='s10')?'<span>'+ln.text+'</span>':'';
 };
 fetch('timing.json').then(r=>r.json()).then(j=>{T=j;j.lines.forEach(l=>T[l.id]=l);DUR=j.duration;build();document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.decode()))).then(()=>{window.READY=1})});

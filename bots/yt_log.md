@@ -34,3 +34,6 @@ vidIQ is connected only to @bntk09. Windsor's daily YouTube quota was used up, s
 
 ## 23 Dec morning: no YouTube numbers reported
 vidIQ is still connected only to @bntk09. Windsor's daily YouTube quota was used up, so its channel could not be confirmed. Connection steps for @SneakingIn09 went to Divya in the notification.
+
+## 24 Dec morning: no YouTube numbers reported
+vidIQ is still connected only to @bntk09. Windsor's daily YouTube quota was used up, so its channel could not be confirmed. Its free quota resets at midnight Pacific (1:30 pm IST), after this 10:23 am run, so the morning check may keep failing. Connection steps for @SneakingIn09 went to Divya in the notification.

@@ -35,3 +35,6 @@ Kept: narration, delivery, motion. Changed: ending = why it matters (brighter sk
 ## v3 (23 Dec, scheduled run, head QA of 23 Dec)
 Done: "Brighter skin" → "Your face looks fresher" (voice, chip, caption) so it can't be heard as "fairer"; hook faces 1.15x and level; Tia reacting (shocked) fills the brand-card shot; cousin's skin set to Tia's exact lightness (CIELAB L 43.2, rosy lean). pacing_qa 0 fail / 0 warn, 63.2 s.
 Not done: trimming to 55 s by cutting the colour-season line. Divya asked for that line on 22 Dec ("the importance of knowing your skin tone, your color season"); her words outrank the plan.
+
+## v4 (24 Dec, head QA): code changed, NOT rendered yet
+scene.html: MAC subtitle clear of the source line; photo credit shortened to stay in the safe zone; Tia added to the one-number and app shots, both cousins to the send card. Voice, timing and lines unchanged. The v3 MP4 above does not have these.

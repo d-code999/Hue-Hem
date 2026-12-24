@@ -47,3 +47,8 @@ Followers 152 (+0). Reach on 22 Dec: 3. No new post since 19 Dec. Views, shares 
 ## 23 Dec 2026: daily trend trigger (fired 09:17 UTC = 2:47 pm IST, not by 8 am)
 - No new trend reel: today's plan says close the two Colour Truth drafts first and render nothing new without an approved script (CLAUDE.md rule 5: the plan wins).
 - Did the plan's pass on Colour Truth #3 → v3 (/home/user/hueandhem/HueHem_ColourTruth03_SameBrown_v3.mp4): fixes 1, 3, 4, 5 applied; fix 2 (cut colour-season line to reach 55 s) skipped because Divya asked for that line.
+
+## 24 Dec morning (Windsor, lifetime views)
+Followers 152 (+0). Reach on 23 Dec: 4; shares 0. No new post since 19 Dec. Views moved by 1 at most on each of the 8 Reels, so verdicts stand: SCALE haldi; KILL MYTH 01 and the Dior opening; KEEP the rest.
+- QA: Colour Truth #2 v2 8/10 (provisional), with Divya. Colour Truth #3 v3 7.5/10: 3 layout fixes made in scene.html by the head, checked on stills with stand-in cousin art; v4 still has to be rendered.
+- The 18 Dec patch from the playbook page was already on main (ab885dc, 65f3aa9); git am failed on the duplicate and was aborted.
