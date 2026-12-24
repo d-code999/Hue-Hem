@@ -175,4 +175,4 @@ seem to disagree, follow the quote.
   Rules: every script uses skill `stay-till-the-end`. Someone must want something, stand to lose something and hide something. A clever fact is the prize, never the story. Study real scripts before writing.
 - **24 Dec 2026, new character look:** "make it a bit 3D and a more comic style drawing... the environment also should look really good." Solid, inked, comic characters in rich rooms: `pipelines/comic3d`. Look approved: not yet.
 - **24 Dec 2026, office comedy:** the boss is an old lady, "over the top dressing, very stylish, very classy", rude, owns a magazine and a clothing brand. Tia is naive, her own style is chic, simple and sober. The receptionist has "okay fashion sense". The app arrives as the answer to "what about everyone who can't afford a studio?", inside the story.
-
+- **24 Dec 2026, explain before the joke:** one-word verdicts and "this one or this one?" were "a bit confusing rather than giving a clear statement". When a character teaches, they say the thing plainly (you are golden, neon isn't yours, olive is, and why) in one or two lines that make the other person "smile and feel good about herself".

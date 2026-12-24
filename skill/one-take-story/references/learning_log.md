@@ -4,7 +4,7 @@ One entry before every new video. Newest first.
 ## 24 Dec 2026, for "The 25,000 chair"
 **Studied:** search numbers and top comments for colour-draping Shorts and fashion-office skits (not full transcripts).
 **Saw:** two-cloth comparisons reach 7.4M (56 likes per 1,000) and 4.0M (48). Top comments are people voting for a side. Others accuse videos of changing the light. Straight studio reactions sit around 3 to 22 thousand.
-**One thing this film does differently:** "This one, or this one?" stops for the viewer to vote, inside a story about a scary boss; light and skin stay the same for every cloth.
+**One thing this film does differently:** neon and olive are held side by side for the viewer to compare, inside a story about a scary boss; light and skin stay the same for every cloth.
 **Did it help?** Fill in after posting.
 
 ## 24 Dec 2026, for the indigo and khaki scripts
