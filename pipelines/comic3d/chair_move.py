@@ -24,6 +24,9 @@ def hit(p,q):
     on=(np.abs(p[:,2]-lap)<.012)&(np.abs(x)<.285)&(p[:,1]>-.52)&(p[:,1]<-.2); p[on,:2]=q[on,:2]+(p[on,:2]-q[on,:2])*.93
     f=p[:,2]<.022; p[f,2]=.022; p[f,:2]=q[f,:2]+(p[f,:2]-q[f,:2])*.35; return p
 cl=Cloth(P0,NU,NV); L0,R0=list(range(0,3)),list(range(NU-4,NU)); sim=[]; w0=Vector(wrist(0))
+for f in range(72):                          # let it hang and come to rest before the shot starts
+    cl.step(1/24,{i:P0[i] for i in range(NU)},hit); cl.v*=.55 if f<40 else .9
+cl.v*=0
 for f in range(N*2+2):
     t=f/24; h={}
     if t<R+.10: h.update({i:P0[i] for i in L0})

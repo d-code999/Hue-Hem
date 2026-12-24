@@ -58,3 +58,4 @@ Scripts proposed in `pipelines/hemhouse/wardrobe_secrets/scripts_indigo_khaki.md
 - 24 Dec, evening: seven skills chosen by Divya installed and tested (`craft_crew.md`). Indigo voice sample made: `pipelines/hemhouse/wardrobe_secrets/voice/indigo_voice_v1.mp3` (58 s), waiting for approval. The 25,000 chair is at v3.
 - 24 Dec, Studio screenshot from Divya, last 28 days: 7.9K views, 3.5K engaged, 44.8% stayed, 55.2% swiped away (whole channel; jeans film minutes old). New opening rules: `skill/stay-till-the-end/references/first_second.md`. Per-Short numbers still needed.
 - 24 Dec: Divya approved the indigo voice, Tia's v3 script and the 3D comic look. Indigo opening and Tia's movement test in `pipelines/comic3d`.
+- 24 Dec, night: indigo opening (10.3 s, `pipelines/comic3d/out/indigo_opening_v1.mp4`, rebuilt from code) and Tia's movement test (5 s) sent to Divya. Waiting for the verdict before drawing the other 48 s.
