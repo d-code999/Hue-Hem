@@ -173,3 +173,6 @@ seem to disagree, follow the quote.
 
 - 24 Dec 2026, scripts v3 rejected: "Scripts aren't compelling, engaging, thought provoking, or user hooking enough... better scripts which keeps the user hooked till the very end, also compels them to follow and share the video. First, I want you to learn all the kind of script writing that has ever existed. Make a skill out of it... Go through each YouTube channel which is being considered as one of the best YouTube channel for storytelling, and understand... the words they use, the articulation, the speech."
   Rules: every script uses skill `stay-till-the-end`. Someone must want something, stand to lose something and hide something. A clever fact is the prize, never the story. Study real scripts before writing.
+- **24 Dec 2026, new character look:** "make it a bit 3D and a more comic style drawing... the environment also should look really good." Solid, inked, comic characters in rich rooms: `pipelines/comic3d`. Look approved: not yet.
+- **24 Dec 2026, office comedy:** the boss is an old lady, "over the top dressing, very stylish, very classy", rude, owns a magazine and a clothing brand. Tia is naive, her own style is chic, simple and sober. The receptionist has "okay fashion sense". The app arrives as the answer to "what about everyone who can't afford a studio?", inside the story.
+
