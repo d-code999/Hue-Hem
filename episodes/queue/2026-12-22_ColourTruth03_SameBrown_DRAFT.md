@@ -1,5 +1,5 @@
 # Colour Truth #3 (C2): "Same brown, opposite colours": DRAFT for Divya (stop D)
-Files (not in git): v3 /home/user/hueandhem/HueHem_ColourTruth03_SameBrown_v3.mp4 (63.2 s, 1080x1920, -14.1 LUFS; v1, v2 superseded), cover /home/user/hueandhem/HueHem_ColourTruth03_Cover.jpg
+Files (not in git): v4 /home/user/hueandhem/HueHem_ColourTruth03_SameBrown_v4.mp4 (63.2 s, 1080x1920, -14.1 LUFS; v1-v3 superseded), cover /home/user/hueandhem/HueHem_ColourTruth03_Cover.jpg
 Film folder: episodes/ct03_depth_undertone/ (film.md, facts.md, beats.md, script.md, performance.json, timing.json, mix.json, scene.html, assets_ledger.md, qc.md). Approvals: A concept, B script, C look+voice by Divya, 22 Dec.
 
 ## Copy-paste caption
@@ -38,3 +38,6 @@ Not done: trimming to 55 s by cutting the colour-season line. Divya asked for th
 
 ## v4 (24 Dec, head QA): code changed, NOT rendered yet
 scene.html: MAC subtitle clear of the source line; photo credit shortened to stay in the safe zone; Tia added to the one-number and app shots, both cousins to the send card. Voice, timing and lines unchanged. The v3 MP4 above does not have these.
+
+## v4 (24 Dec, scheduled run)
+Rendered the head's layout fixes from scene.html (subtitle off the MAC source line; one-line photo credit; Tia on the one-number and app shots; both cousins on the send card). Stills checked with the real cousin art. pacing_qa 0 fail / 0 warn. Voice and lines unchanged.
