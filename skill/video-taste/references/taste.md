@@ -170,3 +170,6 @@ seem to disagree, follow the quote.
 
 - 24 Dec 2026, walk test and narrator sample: "The walk test is perfect. The narrator sample is great, the variation in the voice. However, the pacing needs to be a bit more quick. And speed."
   Rules: this whole-pose movement is the standard for people. Keep the Bella voice's variation, and tell it quicker, by shortening pauses before speeding up words. Divya then picked narrator B: about 205 words a minute with pauses.
+
+- 24 Dec 2026, scripts v3 rejected: "Scripts aren't compelling, engaging, thought provoking, or user hooking enough... better scripts which keeps the user hooked till the very end, also compels them to follow and share the video. First, I want you to learn all the kind of script writing that has ever existed. Make a skill out of it... Go through each YouTube channel which is being considered as one of the best YouTube channel for storytelling, and understand... the words they use, the articulation, the speech."
+  Rules: every script uses skill `stay-till-the-end`. Someone must want something, stand to lose something and hide something. A clever fact is the prize, never the story. Study real scripts before writing.

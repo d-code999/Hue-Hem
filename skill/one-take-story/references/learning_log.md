@@ -1,6 +1,12 @@
 # Learning log
 One entry before every new video. Newest first.
 
+## 24 Dec 2026, for scripts v4 (jeans, folder, Queen)
+**Studied:** the spoken words of 33 videos from 16 channels, including the reference Short. Details: `stay-till-the-end/references/lines.md`.
+**Saw:** on the reference channel, both hits have a hero with a plan nobody understands; both flops have a hero who suffers. Pace and sentence length are nearly the same.
+**One thing these do differently:** a person with a secret and something to lose, from the first two lines.
+**Did it help?** Fill in after posting.
+
 ## 24 Dec 2026, for "Something is moving inside her jacket"
 **Studied:** YouTube searches on the Chanel chain, hidden clothing details, how clothes hang.
 **Saw:** "CHANEL'S HIDDEN CHAIN" 3.6M views but only 6 likes per 1,000. Its top comments bring what the video left out: a hotel sews sand into bedspreads, it's any dressmaker's trick, the Queen had weights. Plain "5 things about the Chanel jacket" has 25 thousand.

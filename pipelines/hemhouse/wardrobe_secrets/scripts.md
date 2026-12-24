@@ -1,76 +1,81 @@
-# Three scripts, one-take style, v3 (24 Dec 2026). PROPOSED, words only
-Narrator B (Bella, about 205 words a minute), picked by Divya. Side characters speak their own lines.
-Changed from v2: shorter, told in longer runs like a friend, unproven coffee price cut. Older versions are in git.
+# Three scripts, v4 (24 Dec 2026). PROPOSED, words only
+Written new with skill `stay-till-the-end`. v3 was rejected ("aren't compelling, engaging, thought provoking, or user hooking enough"). Narrator B, about 205 words a minute. (Brackets) = another character's own voice.
 
-## 1. The hotel that said no to jeans
-**Send test:** my friend who lives in jeans · "this is literally you" · laughter
-**Feelings:** curious → insulted for him → laugh → amazed → "I could do that" → satisfied
-**Object:** the note inside the jacket. **Hero colour:** cobalt denim.
+## 1. Five places, one pair of jeans
+**Subject:** one blue denim, five occasions. **Form:** farce, ending on hidden in plain sight.
+**Engine:** she wants to fool everybody before midnight · loses: a year of dishes · secret: the bag of tops · doubter: her sister · viewer guesses: the sister will catch her · flip: Grandma knew, and has done it for years · tomorrow: change what's near your face
+**Pitches that lost:** secret plan (Levi's and the singer: five outfits interrupt it) · fish out of water (first job in jeans: one place, not five)
+**Send:** the friend who lives in one pair · "she's talking about YOU" · laughter. **Watch again:** Grandma is in the background of every scene.
 
-> One of the most famous singers in the world walks into a hotel. And the clerk looks at him, all the way up, and all the way down, and he says, "No."
-> Because he's wearing these. Jeans.
-> But the clerk never looked at his face. The bellhop does, and he nearly swallows his whistle.
-> It's 1951, and they've just turned away Bing Crosby. The White Christmas guy!
-> So he gets his room. But the people who make his jeans hear about it, and they cut him a tuxedo jacket, out of denim. And inside, they hide a note.
-> What does it say? Wait. First, look what the top does to the jeans.
-> Blazer, and it's the office. White shirt, dinner. Silk top, party. Short kurta, lunch with your aunties. ("Finally!") Big soft sweater, airport.
-> Same jeans! So pick a top in a colour that loves you. Hue and Hem finds yours.
-> Follow for the next secret, and send this to the one who lives in jeans.
-> Oh, the note! It's to every hotel man, and it says: denim? Let them in.
-> So he puts it on, and...
+> She's going to five places today in the same pair of jeans, and if even one person notices, she washes her sister's dishes for a year.
+> Nine o'clock, work, blazer on, and her boss looks right at her. ("New haircut?") Safe.
+> One o'clock, lunch with the aunties, long kurta, and one leans in and squints. ("So when are you getting married?") Safe. Sort of.
+> Four o'clock, airport, big soft sweater, and her cousin hugs her and freezes. ("Wait, are those...") Oh no. ("...MY earrings?")
+> Seven, a date, white shirt, and he's busy pouring water on the table.
+> Ten, the party, silk top, and her sister walks round her, twice. ("Fine. You win.")
+> And a tiny voice from the corner goes, ("Same jeans. Since nine o'clock.") Grandma!
+> And Grandma points at her own sari. ("Eleven weddings, and nobody ever looked down. Just change what's near your face.")
+> So put your best colour up there, Hue and Hem finds it. Follow, Grandma has more, and send this to whoever's wearing those jeans right now.
+> But how did Grandma know? She was there, in every single place. Go back and look.
 
-*(loop)* One of the most famous singers in the world walks into a hotel.
+*(loop)* She's going to five places today...
 
-## 2. The photo she keeps deleting
-**Send test:** my friend who deletes every photo · "TOLD you it was the good one" · relief and laughter
-**Feelings:** curious → "that's me" → laugh → "oh, that's why!" → tender → seen
-**Object:** the deleted photo. **Hero colour:** tomato red dress.
+## 2. The secret folder
+**Subject:** why we look better in the mirror. **Form:** whodunit, ending on a loop.
+**Engine:** she wants to know why her best friend kept them · loses: the friendship · secret: the friend's reason · doubter: herself · viewer guesses: blackmail or a prank · flip: the friend has never seen the face she's comparing them to · tomorrow: let a friend take it, and keep it
+**Pitches that lost:** myth on trial (mirror against camera: that's the video everyone has made) · refrain quiz (which one is you? no one to care about)
+**Send:** the best friend with all your bad photos · "so THIS is why you kept them" · a laugh, then a lump in the throat.
 
-> She loves this face. And she hates this one.
-> Which is strange, because it's the same face, same day, same dress.
-> So she deletes the photo, and her best friend screams, ("That was the good one!")
-> So who's right?
-> Okay, so the mirror flips you. Your parting, your smile, that one eyebrow that does its own thing, all on the other side. And that's the face you've met every morning of your life.
-> So then a camera shows you the right way round, and your brain goes, "Who is that?"
-> And scientists tested this! For their own face, most people picked the mirror one. But for a friend? The camera one.
-> Oh, and phones cheat. Up close, your nose looks almost a third wider. So hand it to a friend, two big steps back.
-> So she opens that photo one more time. And she doesn't look bad. She just looks new.
-> And that's the face everybody who loves her already knows.
-> Hue and Hem finds the colours that love it back. Follow, and send this to the friend who deletes every photo.
-> Because look at her...
+> There's a secret folder on her best friend's phone, and she was never supposed to see it.
+> It's two hundred photos, all of her, and every one is a photo she begged her to delete. ("I look like a potato!")
+> So why would your best friend keep your worst photos? Blackmail?
+> She locks herself in the bathroom, holds one up next to the mirror, and something's wrong. In the mirror, her parting's on the left. In the photo, the right.
+> The mirror's been flipping her, her whole life. So the face she likes is the backwards one, and photos only look wrong to her.
+> And it's been tested: most people liked their own mirror face, but friends picked the camera one.
+> So she opens the door. ("Why did you keep these?") And her friend just shrugs. ("Because that's you. I've never met the other one.")
+> So stop deleting her. Wear the colour that loves that face, Hue and Hem knows it. Follow for the next secret, and send this to whoever's got your worst photos.
+> And she takes one more, eyes half shut, and whispers, ("Put it in the folder.")
 
-*(loop)* She loves this face.
+*(loop)* There's a secret folder on her best friend's phone...
 
-## 3. Something is moving inside her jacket
-**Send test:** my friend who is always holding her skirt down · "we need to try this" · amazement, then useful
-**Feelings:** uneasy → laugh → puzzled → "oh!" → clever → in control
-**Object:** the thing in the hem. **Hero colour:** emerald.
+## 3. He's sewing lead into the Queen's dress
+**Subject:** the chain hidden in a Chanel jacket. **Form:** heist, ending on a joke that loops.
+**Engine:** he wants her safe before the car door opens · loses: one photo, for ever · secret: what's in his hand · doubter: the wind and a hundred cameras · viewer guesses: armour, or something sinister · flip: it's from the curtain department · tomorrow: two weights in the skirt that flies up
+**Pitches that lost:** riddle tale (the clinking jacket: v3, a puzzle with no danger) · object biography (the chain's journey: slow)
+**Send:** the friend who walks holding her skirt down · "you need this" · surprise and a laugh.
 
-> She buys a jacket. And something inside it is moving.
-> So she shakes it, and it clinks. ("Money?") says her brother. ("A mouse!") says her grandmother, and picks up a shoe.
-> So she turns it inside out, and there, along the bottom, where nobody would ever look, someone has sewn in a chain.
-> Not outside, where people could admire it. Inside. Why?
-> So she takes it out and tries the jacket on, and it rides up, and it puffs, and it has opinions.
-> And then the chain goes back in, and it just falls.
-> It's a weight! The jacket's Chanel, but it's an old dressmaker's trick. The Queen's dressmaker put weights in her hems too, so the wind never got its photo.
-> So that expensive look? A lot of it is just gravity.
-> And that skirt of yours that flies up? Sew a tiny curtain weight into the hem.
-> The right colour, that's Hue and Hem. Follow for the next hidden thing, and send this to the friend who's always holding her skirt down.
-> And then she hangs the jacket back in the shop, and somebody else...
+> This man is sewing lead into the Queen's dress, on purpose.
+> Because it's windy outside, and a hundred cameras are waiting for one gust. One flying skirt, and that's the photo, for ever.
+> And she can't hold it down, because she's the Queen, and she's waving!
+> So he's got an idea, and it didn't come from a palace. There's probably one in your grandmother's living room. What is it?
+> The car door opens, the wind hits, a hat goes, and a bishop goes after it. And the skirt? Doesn't move.
+> Because he's hidden tiny weights in the hem, the kind you sew into curtains!
+> Not just her, either. Turn a Chanel jacket inside out, and there's a chain along the bottom, same trick. So when it hangs like that, you're not looking at money. You're looking at gravity.
+> So that skirt that flies up on you? Two little curtain weights, and now you can wave too.
+> Your colour, that's Hue and Hem. Follow for the next secret, and send this to the friend who walks like this.
+> And somewhere, a grandmother's looking at her curtains. ("Who took my...")
 
-*(loop)* She buys a jacket.
+*(loop)* This man is sewing lead into the Queen's dress.
 
 ## Facts
-| Line | Source, opened | Status |
+| Line | Source | Status |
 |---|---|---|
-| Vancouver 1951, clerk refuses, looks no further than the clothes, bellhop recognises Crosby, Levi's makes a denim tuxedo jacket | Levi's historian Lynn Downey, quoted by [CBC](https://amp.cbc.ca/radio/q/blog/did-bing-crosby-invent-the-canadian-tuxedo-1.4181725) ("America's most beloved singer") | good; some retellings credit the manager |
-| Patch inside, "Notice to All Hotel Men", denim is appropriate and wearers should be let in | [Mental Floss](https://www.mentalfloss.com/article/70426/canadian-tuxedo-can-apparently-be-traced-back-bing-crosby), from Levi's Vintage Clothing | good; our line is a paraphrase, never shown as a quote |
-| Mirror for self (71%), camera for a friend (76 to 84%), 38 adults | [2010 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3153757/) | good; small study, size goes in the caption |
-| Nose about 30% wider at 12 inches than at 5 feet | Rutgers, a mathematical model | good; measured at the nose base, caption says so |
-| Chain in the hem of Chanel jackets | ASU FIDM Museum, Berlin museum record | good; not every Chanel jacket has one, say so in the caption |
-| Weights in the Queen's hems | Marie Claire UK, dressmaker Stewart Parvin | good |
-| Curtain weight in a skirt hem | same idea as the weights above | method, no price claimed. The v2 price line was cut: US and UK packs work out under $1 each, no Indian price found. Use covered, lead-free ones and say so in the caption |
-| Crosby sang "White Christmas" | [Guinness World Records](https://guinnessworldrecords.com/world-records/best-selling-single), read in search results | good |
-| Bellhop's whistle, auntie, brother, grandmother, the friend | imagined | caption says "scenes imagined" |
+| The Queen's dressmaker put small lead weights in her hems against the wind | Stewart Parvin to the Daily Mail, 2012, as retold by [The List](https://www.thelist.com/1212825/royal-fashion-hacks-you-should-start-borrowing-asap/); Marie Claire UK (opened for v2) | good |
+| They were curtain weights | [Daily Express, 22 Feb 2018](https://www.pressreader.com/uk/daily-express/20180222/281483571863686), "small lead curtain weights bought from department stores" | read in search results only, page text did not load. Say "reportedly" on screen; open it before recording |
+| Chain in the hem of Chanel jackets | ASU FIDM Museum, Berlin museum record | good; not every Chanel jacket, caption says so |
+| Mirror flips you; most picked their own mirror face, friends the camera one | [2010 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3153757/), 38 adults | good; small, size in the caption |
+| A hundred cameras, the bishop, the grandmother, everyone in scripts 1 and 2 | imagined | caption says "scenes imagined" |
 
-Estimated length with narrator B, 205 words a minute: 187 words about 55 s, 186 words about 54 s, 187 words about 55 s. Measured properly once recorded.
+Use covered, lead-free weights: say so in the caption of script 3. The Queen is drawn from behind or by hat and glove only.
+Estimated length, narrator B: 188 words, 55 s, 190 words, 56 s, 188 words, 55 s.
+
+## The seven tests (writer's own answers; no viewer has seen these yet)
+| Test | 1 Jeans | 2 Folder | 3 Queen |
+|---|---|---|---|
+| Stop | will she get away with it? | what's in it? | why?! |
+| Lose, by 5 s | a year of dishes | a friendship | the photo, for ever |
+| Half-way guess | the sister catches her | blackmail | armour or magnets |
+| Without the fact | still a bet | still a betrayal | still a man, a gust and a queen |
+| Send | "whoever's wearing those jeans right now" | "whoever's got your worst photos" | "the friend who walks like this" |
+| Follow | Grandma | next secret (weakest) | next secret (weakest) |
+| Weakest line | the date | the study line | the Chanel turn, it's long |

@@ -69,3 +69,4 @@ Followers 152. Only one new post since 17 Dec.
 - Not built yet: lip-sync on the new figure, sitting, gestures, two people together.
 - 24 Dec: Divya PASSED the walk test. Narrator approved for variation, wanted quicker: A 182 and B 205 words a minute sent (was 150), awaiting pick.
 - 24 Dec: Divya picked narrator B. Three scripts v3 cut to fit under 55 s: `pipelines/hemhouse/wardrobe_secrets/scripts.md`. PROPOSED.
+- 24 Dec: Divya REJECTED scripts v3 (not compelling). Read 33 transcripts from 16 channels, made skill `stay-till-the-end`, wrote v4: `pipelines/hemhouse/wardrobe_secrets/scripts.md`. PROPOSED.
