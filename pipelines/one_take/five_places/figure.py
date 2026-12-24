@@ -20,7 +20,7 @@ def U(k,*d):
     o=d[0]
     for e in d[1:]:h=np.clip(.5+.5*(e-o)/k,0,1);o=e*(1-h)+o*h-k*h*(1-h)
     return o
-NAMES=['skin','jean','jacket','shirt','shoe','sole','cuff','hat','band','hair','white','dark','lidc','cheek','belt','tee','skinL','top','trim','lip','gold','sari','border','shawl','grey','glass','bag','suit','suitd','trou','tie','stache','tongue','lipd']
+NAMES=['skin','jean','jacket','shirt','shoe','sole','cuff','hat','band','hair','white','dark','lidc','cheek','belt','tee','skinL','top','trim','lip','gold','sari','border','shawl','grey','glass','bag','suit','suitd','trou','tie','stache','tongue','lipd','flower','top2','trim2']
 ID={n:i+1 for i,n in enumerate(NAMES)}
 # each top: torso (rx,rz) at chest / waist / hem, hem drop below the hip, sleeve radii, how far the sleeve reaches (0 shoulder, 1 elbow, 2 wrist)
 FIT=dict(
@@ -32,7 +32,7 @@ FIT=dict(
 def tube(p,o,F,prof,y0,y1):    # soft cloth tube: prof=[(height,rx,rz)...] in the body's own frame
     q=(p-o)@F;h=np.array([a for a,_,_ in prof]);rx=np.interp(q[:,1],h,[b for _,b,_ in prof]);rz=np.interp(q[:,1],h,[c for _,_,c in prof])
     k=np.sqrt((q[:,0]/rx)**2+(q[:,2]/rz)**2)+1e-6;d=(k-1)*np.minimum(rx,rz);return np.maximum(d*.86,np.maximum(y0-q[:,1],q[:,1]-y1))
-def woman(i,outfit='blazer',sis=False):
+def woman(i,outfit='blazer',sis=False,style=None,legs=True):
     P={k:v[i].copy() for k,v in X.items()};q={k:v[i] for k,v in Q.items()};hem=np.array(M['hem'][i]);hl=np.array(M['hair'][i]);G=[];T=FIT[outfit]
     hp=P['Hips'];hR=q['Hips'];cR=q['Spine1'];hd=q['Head'];sp=P['Spine1'];up=n_(sp-hp)
     fr=lambda R:(lambda x:np.stack([x,up,n_(np.cross(x,up))],1))(n_(np.cross(up,R[:,2])));hipF,chF=fr(hR),fr(cR)
@@ -51,6 +51,7 @@ def woman(i,outfit='blazer',sis=False):
         G.append((s+'shoe',lambda p,he=he,to=to,md=md,c=c:U(.03,cone(p,he,md,.042,.044),cone(p,md,to,.045,.036),cone(p,he+y_*.03,c+y_*.01,.040,.044)),sh,[he,to,c+y_*.05],.08))
         G.append((s+'ankle',lambda p,c=c,ank=ank:cone(p,c,ank,.036,.040),lambda p:np.full(len(p),ID['skin']),[c,ank],.05))
     pel=hp
+    if not legs:G.clear()
     G.append(('pelvis',lambda p:U(.06,ell(p,pel-up*.02,hipF,(.156,.12,.122)),cone(p,P['LeftUpLeg']+up*.01,P['LeftUpLeg']-up*.10,.096,.086),cone(p,P['RightUpLeg']+up*.01,P['RightUpLeg']-up*.10,.096,.086),tube(p,pel,hipF,[(.0,.150,.118),(.06,.142,.114),(.125,.124,.102)],-.02,.125)),
       lambda p:np.where((p-pel)@up>.092,ID['belt'],ID['jean']),[pel+up*.1,P['LeftUpLeg']-up*.1,P['RightUpLeg']-up*.1],.2))
     sl,sr=P['LeftArm'],P['RightArm'];cs=(sl+sr)/2;nk=cs+up*.070;o=hp+hem*.7*[1,0,1];H=(cs-o)@up;yc=H*.66;yw=H*.38;yl=-T['drop'];bF=np.stack([n_(chF[:,0]*.5+hipF[:,0]*.5),up,n_(chF[:,2]*.5+hipF[:,2]*.5)],1)
@@ -82,7 +83,7 @@ def woman(i,outfit='blazer',sis=False):
         else:
             e=a+(b-a)*rc;G.append((s+'sleeve',lambda p,a=a,e=e:np.maximum(cone(p,a,e+(e-a)*.4,r1,r3*1.1),(p-e)@n_(e-a)),lambda p,e=e,a=a:np.where((p-e)@n_(e-a)>-.016,ID['trim'],ID['top']),[a,e],.10))
         hand_(G,s,c,b,chF,sd,.90)
-    neck_head(G,P,cs,up,chF,hd,hl,M['gaze'][i],M['lid'][i],fx(i),'bob' if sis else 'bun')
+    neck_head(G,P,cs,up,chF,hd,hl,M['gaze'][i],M['lid'][i],fx(i),style or ('bob' if sis else 'bun'))
     return G,P,cs
 def hand_(G,s,c,b,chF,sd,k_=1.):
     d=n_(c-b);d=n_(d+np.array([0,-.55,0]));f=n_(chF[:,2]-d*(chF[:,2]@d));sdv=np.cross(d,f)
@@ -120,8 +121,9 @@ def neck_head(G,P,cs,up,chF,hd,hl,gz,lid,F,style='bun'):
     def h0(p):return U(.018,U(.05,ell(p,L0(0,.03,-.008),hd,(.098,.122,.114)),ell(p,L0(0,-.058-jaw,.026),hd,(.070+pf,.082,.076+pf*.4))),
         U(.016,cone(p,L0(0,.012,.104),L0(0,-.028,.124),.009,.015),ell(p,L0(.011,-.032,.118),hd,(.010,.009,.012)),ell(p,L0(-.011,-.032,.118),hd,(.010,.009,.012))),
         ell(p,L0(.098,-.008,-.004),hd,(.011,.028,.020)),ell(p,L0(-.098,-.008,-.004),hd,(.011,.028,.020)))
+    man=style=='crop'
     def face(p):
-        x,y,z=((p-hc)@hd/HS).T;return paint_face(np.full(len(p),ID['skin']),x,y,z,gz,lid,F,(.043,.016),(.032,.0285),-.079)
+        x,y,z=((p-hc)@hd/HS).T;return paint_face(np.full(len(p),ID['skin']),x,y,z,gz,lid,F,(.043,.016),(.029,.0265) if man else (.032,.0285),-.079,man)
     G.append(('head',lambda p:HS*h0(hc+(p-hc)/HS),face,[L(0,.1,0),L(0,-.15,.03),L(0,0,.15),L(0,0,-.1)],.10))
     hs=hl*.45;N=lambda p:hc+(p-hc)/HS
     def hairs(p):
@@ -129,9 +131,13 @@ def neck_head(G,P,cs,up,chF,hd,hl,gz,lid,F,style='bun'):
         o=[cap]
         if big:   # straight bob with a blunt fringe
             o=[np.maximum(cap,-(y+.0)),np.maximum(rbox(N(p),L0(0,-.030,-.030),hd,(.128,.115,.110),.050),-fc),ell(N(p),L0(0,.086,.068),hd,(.088,.030,.054))]
+        elif style=='crop':o=[np.maximum(cap,-(y-.035)),ell(N(p),L0(-.040,.118,.050),hd,(.070,.040,.060)),ell(N(p),L0(.035,.130,.030),hd,(.070,.042,.065)),ell(N(p),L0(0,.128,-.040),hd,(.090,.044,.080))]
         else:o.append(ell(N(p),L0(-.050,.088,.070),hd,(.062,.034,.050)))
         return HS*U(.016,*o)
     G.append(('hair',hairs,hr,[L(.13,.1,0),L(-.13,.1,0),L(0,.15,.05),L(0,-.15,-.14),L(0,0,.1)],.09))
+    if style=='puffs':
+        for m in(-1,1):
+            c=L(.098*m,.150,-.030)+hs*.7;G.append((f'puff{m}',lambda p,c=c:U(.02,np.linalg.norm(p-c,axis=1)-.062,np.linalg.norm(p-c-np.array([.012*1,.030,0]),axis=1)-.050),hr,[c],.12));G.append((f'band{m}',lambda p,m=m:ell(p,L(.080*m,.122,-.022),hd,(.034,.026,.034)),lambda p:np.full(len(p),ID['band']),[L(.080*m,.122,-.022)],.05))
     if style=='bun':
         bn=[L(*c)+hs*w for c,w in(((0,.185,-.050),.35),((.036,.200,-.062),.5),((-.036,.196,-.066),.5),((.004,.232,-.052),.7))]
         G.append(('bun',lambda p:U(.012,*[np.linalg.norm(p-c,axis=1)-r for c,r in zip(bn,(.062,.048,.048,.042))]),hr,bn,.08))
@@ -175,9 +181,36 @@ def boss(i):
     return G,P,hc
 I3=np.eye(3)
 def TILT(a):c,s=np.cos(a),np.sin(a);return np.array([[c,-s,0],[s,c,0],[0,0,1]])
-def gran(gz=0.,lid=.35,yaw=0.,lean=0.,ox=0.,mouth='smile',finger=0.):
-    """Tiny grandmother in a sari, the end of it over her hair. Feet hidden, so she seems to have always been standing there."""
-    c,s=np.cos(np.radians(yaw)),np.sin(np.radians(yaw));hd=np.array([[c,0,s],[0,1,0],[-s,0,c]]);I=np.eye(3);O=np.array([ox,0,0.]);G=[];b=lambda x,y,z:O+np.array([x+lean*y,y,z])
+def auntie(i,v=0):
+    """Round, loving, unstoppable. Always drawn from the waist up, behind a table. v = which of the three."""
+    P={k:q[i].copy() for k,q in X.items()};q={k:v_[i] for k,v_ in Q.items()};G=[];F=fx(i);full=lambda n:(lambda p:np.full(len(p),ID[n]))
+    hp=P['Hips'];up=n_(P['Spine1']-hp);cx=n_(np.cross(up,q['Spine1'][:,2]));cF=np.stack([cx,up,n_(np.cross(cx,up))],1);cs=(P['LeftArm']+P['RightArm'])/2;o=hp;H=(cs-o)@up;w=(1.,.82,1.12)[v]
+    pr=[(-.36,.235*w,.200),(H*.30,.225*w,.195),(H*.62,.205*w,.180),(H*.92,.170*w,.130),(H+.06,.075,.07)]
+    def body(p):return U(.05,tube(p,o,cF,pr,-.36,H+.05),cone(p,cs+up*.05,P['LeftArm']-up*.03,.06,.074),cone(p,cs+up*.05,P['RightArm']-up*.03,.06,.074))
+    def bp(p):
+        u,y,z=((p-o)@cF).T;c=np.full(len(p),ID['top']);f=z>0;n=np.sqrt((u/.085)**2+((y-H*1.02)/.095)**2);c[f&(n<1)]=ID['skin'];c[f&(np.abs(np.sqrt((u/.070)**2+((y-H*1.03)/.085)**2)-1)<.09)&(y<H*1.02)]=ID['gold']
+        d=(y-H*.52)-u*1.25;s_=(d<0)|(~f&(u<.05));c[s_]=ID['top2'];c[f&(np.abs(d)<.022)]=ID['trim2']
+        c[s_&(((u*9+np.round(y*9)*.5)%1-.5)**2+((y*9)%1-.5)**2<.02)]=ID['trim2'];return c
+    G.append(('body',body,bp,[P["LeftArm"],P["RightArm"],o-up*.34,cs],.30))
+    for s in('Left','Right'):
+        a,b,c=P[s+'Arm']-up*.035,P[s+'ForeArm'],P[s+'Hand'];sd=1 if s=='Left' else -1
+        G.append((s+'arm',lambda p,a=a,b=b,c=c:U(.04,cone(p,a,b,.074,.058),cone(p,b,c,.052,.034)),lambda p,a=a,b=b,c=c:np.where((p-a)@(b-a)/((b-a)@(b-a))<.72,ID['top'],np.where((np.abs((p-b)@(c-b)/((c-b)@(c-b))-.84)<.07),ID['gold'],ID['skin'])),[a,b,c],.10));hand_(G,s,c,b,cF,sd,1.0)
+    hd=q['Head'];hc=cs+up*.05+y_*.180+cF[:,2]*.035;HS=1.24;N=lambda p:hc+(p-hc)/HS;L0=lambda x,y,z:hc+hd@np.array([x,y,z]);L=lambda x,y,z:hc+hd@np.array([x,y,z])*HS;jaw=F['open']*.018
+    G.append(('neck',lambda p:cone(p,cs,hc-y_*.06,.070,.066),full('skin'),[cs,hc],.08))
+    def face(p):
+        x,y,z=((p-hc)@hd/HS).T;c=paint_face(np.full(len(p),ID['skin']),x,y,z,M['gaze'][i],M['lid'][i],F,(.044,.014),(.031,.027),-.084);c[(z>0)&(x**2+(y-.060)**2<.0125**2)]=ID['band'];return c
+    G.append(('head',lambda p:HS*U(.02,U(.05,ell(N(p),L0(0,.030,-.008),hd,(.104,.112,.110)),ell(N(p),L0(0,-.058-jaw,.020),hd,(.100,.076,.088))),ell(N(p),L0(0,-.022,.114),hd,(.020,.018,.022)),ell(N(p),L0(.104,-.012,-.004),hd,(.011,.028,.020)),ell(N(p),L0(-.104,-.012,-.004),hd,(.011,.028,.020))),face,[L(0,.1,0),L(0,-.15,.03),L(0,0,.15),L(0,0,-.1)],.11))
+    mat='grey' if v==1 else 'hair'
+    def hair(p):
+        c=ell(N(p),L0(0,.034,-.024),hd,(.122,.124,.120));l,r_=ell(N(p),L0(.060,-.034,.130),hd,(.074,.118,.110)),ell(N(p),L0(-.060,-.034,.130),hd,(.074,.118,.110));return HS*np.maximum(np.maximum(c,-np.minimum(l,r_)),-(((N(p)-hc)@hd)[:,1]+.055))
+    G.append(('hair',hair,full(mat),[L(.12,.1,0),L(-.12,.1,0),L(0,.15,.05),L(0,-.05,-.14)],.09));G.append(('bunb',lambda p:ell(p,L(0,.030,-.150),hd,(.080,.075,.060)),full(mat),[L(0,.03,-.15)],.10))
+    fl=[L(.070*np.cos(t),.050+.075*np.sin(t),-.125) for t in np.linspace(.1,3.0,7)];G.append(('flower',lambda p:np.min([np.linalg.norm(p-c,axis=1)-.022 for c in fl],0),full('flower'),fl,.04))
+    for m in(-1,1):G.append((f'ear{m}',lambda p,m=m:U(.008,np.linalg.norm(p-L(.112*m,-.050,0),axis=1)-.014,np.linalg.norm(p-L(.112*m,-.080,0),axis=1)-.020),full('gold'),[L(.112*m,-.065,0)],.05))
+    return G,{},hc
+def gran(gz=0.,lid=.35,yaw=0.,mouth='smile',finger=0.,op=0.,wd=.5,sm=.8,br=0.,pit=0.,lean=0.,ox=0.):
+    """Tiny grandmother in a sari, the end of it over her hair. Feet hidden, so she seems to have always been standing there.
+    finger: 0 hands on her bag, 1 one finger up, 2 points down at her sari, 3 circles her own face, 4 finger to her lips"""
+    c,s=np.cos(np.radians(yaw)),np.sin(np.radians(yaw));cp,sp=np.cos(np.radians(pit)),np.sin(np.radians(pit));hd=np.array([[c,0,s],[0,1,0],[-s,0,c]])@np.array([[1,0,0],[0,cp,sp],[0,-sp,cp]]);I=np.eye(3);O=np.array([ox,0,0.]);G=[];b=lambda x,y,z:O+np.array([x+lean*y,y,z])
     pr=[(0,.205,.180),(.20,.190,.165),(.48,.165,.145),(.62,.150,.130),(.80,.158,.128),(.92,.130,.105),(1.02,.062,.06)]
     def body(p):q=p.copy();q[:,0]-=lean*p[:,1];return U(.05,tube(q,O,I,pr,.015,1.0),cone(p,b(.05,.93,0),b(.150,.86,.0),.05,.056),cone(p,b(-.05,.93,0),b(-.150,.86,.0),.05,.056))
     def bp(p):
@@ -188,15 +221,18 @@ def gran(gz=0.,lid=.35,yaw=0.,lean=0.,ox=0.,mouth='smile',finger=0.):
     G.append(('body',body,bp,[b(.2,0,0),b(-.2,0,0),b(0,1,0)],.22))
     for m in(-1,1):
         a,e,h=b(.150*m,.84,.0),b(.185*m,.66,.055),b(.052*m,.615,.150)
-        if m==1 and finger:h=b(.150,.86+.0*finger,.17);e=b(.215,.70,.07)
+        if m==1 and finger:h,e={1:(b(.170,.97,.17),b(.235,.76,.07)),2:(b(.085,.60,.20),b(.215,.70,.06)),3:(b(.150,1.05,.19),b(.235,.80,.08)),4:(b(.030,.985,.205),b(.205,.79,.10))}[int(finger)]
         G.append((f'arm{m}',lambda p,a=a,e=e,h=h:U(.03,cone(p,a,e,.050,.042),cone(p,e,h,.040,.026)),lambda p,e=e,h=h,m=m:np.where((p-e)@(h-e)/((h-e)@(h-e))>.30,np.where(np.abs((p-e)@(h-e)/((h-e)@(h-e))-.80)<.07,ID['gold'],ID['skin']),ID['trim'] if m==1 else ID['shawl']),[a,e,h],.08))
+        if m==1 and finger:
+            tp={1:np.array([.0,.075,.01]),2:np.array([-.035,-.070,.01]),3:np.array([-.060,.030,-.005]),4:np.array([-.022,.072,-.010])}[int(finger)]
+            G.append((f'hand{m}',lambda p,h=h,tp=tp:U(.008,ell(p,h,I,(.028,.026,.022)),cone(p,h,h+tp,.0115,.0085),cone(p,h+[-.015,0,.015],h+[-.026,.022,.022],.010,.008)),lambda p:np.full(len(p),ID['skin']),[h,h+tp],.05));continue
         G.append((f'hand{m}',lambda p,h=h,m=m:U(.008,ell(p,h+[-.012*m,-.004,.014],I,(.030,.024,.020)),*[cone(p,h+[(-.02+.004*j)*m,.012-.012*j,.022],h+[(-.050+.004*j)*m,.006-.012*j,.028],.0095,.008) for j in range(3)]),lambda p:np.full(len(p),ID['skin']),[h],.09))
     bg=b(0,.50,.165);G.append(('bag',lambda p:U(.02,rbox(p,bg,I,(.085,.060,.034),.026)),lambda p:np.where(np.abs(p[:,1]-bg[1]-.022)<.006,ID['gold'],ID['bag']),[bg],.12))
     G.append(('strap',lambda p:np.hypot(np.hypot((p-bg)[:,0]/1.1,(p-bg)[:,1]-.055)-.050,(p-bg)[:,2])-.007,lambda p:np.full(len(p),ID['bag']),[bg+[0,.06,0]],.09))
     hc=b(0,1.115,.030);HS=1.12;L0=lambda x,y,z:hc+hd@np.array([x,y,z]);L=lambda x,y,z:hc+hd@np.array([x,y,z])*HS;N=lambda p:hc+(p-hc)/HS
     G.append(('neck',lambda p:cone(p,b(0,.95,0),hc-y_*.05,.045,.042),lambda p:np.full(len(p),ID['skin']),[b(0,.95,0),hc],.06))
     G.append(('head',lambda p:HS*U(.018,U(.05,ell(N(p),L0(0,.02,-.006),hd,(.100,.108,.110)),ell(N(p),L0(0,-.056,.022),hd,(.082,.070,.078))),U(.014,cone(N(p),L0(0,.004,.104),L0(0,-.030,.128),.011,.020))),
-      lambda p:granface(p,hc,hd,HS,gz,lid,mouth),[L(0,.1,0),L(0,-.13,.03),L(0,0,.15),L(0,0,-.1)],.09))
+      lambda p:granface(p,hc,hd,HS,gz,lid,mouth,op,wd,sm,br),[L(0,.1,0),L(0,-.13,.03),L(0,0,.15),L(0,0,-.1)],.09))
     def hood(p):
         q=(N(p)-hc)@hd;o=ell(N(p),L0(0,.022,-.030),hd,(.142,.150,.140));return HS*np.maximum(np.maximum(o,-ell(N(p),L0(0,-.040,.150),hd,(.112,.150,.170))),-(q[:,1]+.135))
     G.append(('hood',hood,lambda p:np.where(ell(N(p),L0(0,-.040,.150),hd,(.112,.150,.170))<.020,ID['border'],ID['shawl']),[L(.14,0,0),L(-.14,0,0),L(0,.17,0),L(0,-.13,-.1)],.09))
@@ -205,20 +241,27 @@ def gran(gz=0.,lid=.35,yaw=0.,lean=0.,ox=0.,mouth='smile',finger=0.):
         e=L0(.044*m,.006,.118);G.append((f'glass{m}',lambda p,e=e:HS*(np.hypot(np.hypot((N(p)-e)@hd[:,0],(N(p)-e)@hd[:,1])-.040,(N(p)-e)@hd[:,2])-.0046),lambda p:np.full(len(p),ID['glass']),[hc+(e-hc)*HS],.065))
     G.append(('bridge',lambda p:cone(p,L(.008,.010,.124),L(-.008,.010,.124),.005,.005),lambda p:np.full(len(p),ID['glass']),[L(0,.01,.124)],.02))
     return G,{},hc
-def granface(p,hc,hd,HS,gz,lid,mouth):
+def granface(p,hc,hd,HS,gz,lid,mouth,op=0.,wd=.5,sm=.8,br=0.):
     q=(p-hc)@hd/HS;x,y,z=q.T;o=np.full(len(p),ID['skin']);f=z>.02;ax=np.abs(x);o[f&(((ax-.060)/.022)**2+((y+.052)/.014)**2<1)]=ID['cheek']
     ex=ax-.044;ey=y-.006;e=f&((ex/.031)**2+(ey/.031)**2<1);o[e]=ID['white'];o[e&((x-np.sign(x)*.044-gz*.015)**2+(ey+.012*np.clip(lid-.3,0,.7))**2<.0135**2)]=ID['dark'];lt=.031-.062*lid;o[e&(ey>lt)]=ID['lidc'];o[e&(np.abs(ey-lt)<.0036)]=ID['dark']
-    o[f&(np.abs(ax-.044)<.026)&(np.abs(y-.060+.0020*((ax-.044)/.012)**2)<.0060)]=ID['grey'];o[(z>.0)&(x**2+(y-.066)**2<.0085**2)]=ID['band']
+    o[f&(np.abs(ax-.044)<.026)&(np.abs(y-.060-.014*br+.0020*((ax-.044)/.012)**2)<.0060)]=ID['grey'];o[(z>.0)&(x**2+(y-.066)**2<.0085**2)]=ID['band']
     my=-.078+(9*x*x+.10*x if mouth=='smile' else 0*x);w=.040 if mouth=='smile' else .024;o[(z>.03)&(ax<w)&(np.abs(y-my)<.0030)]=ID['dark']
+    if op>.05:
+        w=.014+.022*wd;h=.050*op;u=x/w;top=-.066+.010*(sm-.5)*u*u;ar=np.sqrt(np.clip(1-u*u,0,1));m_=(z>.02)&(np.abs(u)<1)&(y<top+.004*ar)&(y>top-h*ar);o[(z>.02)&(np.abs(y+.078)<.0045)&(ax<.05)&(o==ID['dark'])]=ID['skin'];o[(z>.02)&(np.abs(u)<1.12)&(y<top+.008)&(y>top-(h+.006)*np.sqrt(np.clip(1-(u/1.12)**2,0,1)))]=ID['cheek'];o[m_]=ID['dark'];o[m_&(y>top-.010)&(np.abs(u-.2)<.45)]=ID['white'];o[m_&(y<top-h*.62)]=ID['tongue']
     if mouth=='talk':o[(z>.03)&((x/.022)**2+((y+.080)/.011)**2<1)]=ID['dark']
     for m in(-1,1):o[(z>.03)&(np.abs(np.hypot(x-.020*m,y+.045)-.040)<.0016)&(x*m>.044)&(y<-.03)&(y>-.075)]=ID['dark']
     return o
 def pose(k):   # "frame:outfit:mouth" or "gran:gaze:lid:yaw:mouth:finger"
     a=k.split(':')
+    if a[0]=='g':v=[float(q) for q in a[1:]];return gran(v[0],v[1],v[2],'smile' if v[5]>.4 else 'flat',v[6],v[3],v[4],v[5],v[7],v[8])   # g:gaze:lid:yaw:open:wide:smile:finger:brow:pitch
     if a[0]=='gran':return gran(float(a[1]),float(a[2]),float(a[3]),mouth=a[4] if len(a)>4 else 'smile',finger=float(a[5]) if len(a)>5 else 0)
+    lg=not a[1].endswith('!');a[1]=a[1].rstrip('!')          # ! = from the waist up, the legs are out of the shot
+    if a[1][:3]=='aun':return auntie(int(a[0]),int(a[1][3]))
+    if a[1]=='cousin':return woman(int(a[0]),'shirt',style='puffs',legs=lg)
+    if a[1]=='date':return woman(int(a[0]),'shirt',style='crop',legs=lg)
     if a[1]=='boss':return boss(int(a[0]))
-    if a[1]=='sister':return woman(int(a[0]),'sweater',True)
-    return woman(int(a[0]),a[1])
+    if a[1]=='sister':return woman(int(a[0]),'sweater',True,legs=lg)
+    return woman(int(a[0]),a[1],legs=lg)
 W_,H_=1300,1330;OX,OY=650,1290            # drawing sheet, metres -> px around the start point
 def trace(i):
     BIAS=any(o in i for o in('blazer','kurta','sweater','sister'));G,P,hc=pose(i);Z=np.full((H_,W_),-9.);C=np.zeros((H_,W_),int);S=np.zeros((H_,W_),int);NL=np.zeros((H_,W_));Lt=n_(np.array([-.62,.50,.60]))

@@ -14,10 +14,10 @@ const PLACES={
  work(c){room(c,PE,'#D98A7B',PL);
   box(c,60,330,560,760,'#FFD9B8',9,1);for(let i=0;i<7;i++){const h=[260,420,330,520,300,450,240][i];c.fillStyle=i%2?'#EE9A86':'#E08478';c.fillRect(66+i*79,1086-h,79,h);for(let j=0;j<h/60-1;j++){c.fillStyle='#FFD9B8';c.fillRect(82+i*79,1086-h+24+j*58,16,26);c.fillRect(112+i*79,1086-h+24+j*58,16,26)}}box(c,60,330,560,760,null,9,1);poly(c,[[340,330],[340,1090]],null,10,2,true);poly(c,[[60,700],[620,700]],null,10,3,true);box(c,30,1088,620,30,CR,7,4);
   shade(c,[[700,-300],[1480,-300],[1480,G0-140],[1010,G0-140]],'#8e6aa8');shade(c,[[1010,G0-140],[1480,G0-140],[1480,2300],[1180,2300]],'#8e6aa8')},
- lunch(c){room(c,'#F9B79A','#C8705F',RD);
+ lunch(c,noTable){room(c,'#F9B79A','#C8705F',RD);
   for(let i=0;i<9;i++){const x=-240+i*190;poly(c,[[x,120],[x+95,235],[x+190,120]],null,5,i,true);for(let j=0;j<=8;j++){const u=j/8,px=x+190*u,py=120+460*u*(1-u);oval(c,px,py,20,20,j%2?MG:'#F08A3C',4,i*9+j)}}
   [[90,430,220,280,GR],[380,390,180,220,RD],[880,440,240,300,PL]].forEach(([x,y,w,h,f],i)=>{box(c,x,y,w,h,MG,7,i);box(c,x+22,y+22,w-44,h-44,f,5,i+3);oval(c,x+w/2,y+h*.42,w*.17,h*.16,'#C9774F',4,i);poly(c,[[x+w*.2,y+h-24],[x+w*.32,y+h*.62],[x+w*.68,y+h*.62],[x+w*.8,y+h-24]],CR,4,i)});
-  box(c,-300,1210,1780,46,CR,8,7);c.fillStyle='#8A4A2E';for(const x of[-60,1080])box(c,x,1256,46,270,'#8A4A2E',7,x);[[60,MG],[330,GR],[900,RD],[1130,MG]].forEach(([x,f],i)=>{oval(c,x,1206,92,20,CR,5,i);poly(c,[[x-66,1200],[x-34,1150],[x+34,1150],[x+66,1200]],f,6,i);poly(c,[[x-14,1130],[x-24,1100],[x-8,1070]],null,4,i,true);poly(c,[[x+18,1130],[x+8,1100],[x+24,1070]],null,4,i,true)});
+  if(!noTable){box(c,-300,1210,1780,46,CR,8,7);for(const x of[-60,1080])box(c,x,1256,46,270,'#8A4A2E',7,x);[[60,MG],[330,GR],[900,RD],[1130,MG]].forEach(([x,f],i)=>{oval(c,x,1206,92,20,CR,5,i);poly(c,[[x-66,1200],[x-34,1150],[x+34,1150],[x+66,1200]],f,6,i);poly(c,[[x-14,1130],[x-24,1100],[x-8,1070]],null,4,i,true);poly(c,[[x+18,1130],[x+8,1100],[x+24,1070]],null,4,i,true)})}
   shade(c,[[-400,-300],[260,-300],[-40,G0-140],[-400,G0-140]],'#8e6aa8')},
  airport(c){room(c,PE2,'#E3A08E',PL);
   box(c,-300,360,1780,860,'#FFE3C4',10,1);c.fillStyle='#F3A184';c.fillRect(-300,1030,1780,186);

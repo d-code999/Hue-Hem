@@ -1,7 +1,7 @@
 # the whole voice track: narrator B pace, every other character in their own voice, gaps set by hand
 import subprocess,sys,json,numpy as np,soundfile as sf
 SR=44100
-O=[('n1','n',0,1.15,.36),('n2','n',.16,1.19,.26),('boss','c',.50,1.06,.6),('n3','n',.34,1.23,.18),('auntie','c',.22,1.08,.35),('n4','n',.16,1.22,.20),('cousin1','c',.08,1.14,.40),('n5','n',.06,1.1,.4),('cousin2','c',.10,1.06,.5),('n6','n',.16,1.24,.16),('sister','c',.34,1.10,.40),('n7','n',.14,1.18,.26),('gran1','c',.16,1.15,.34),('n8','n',.12,1.20,.24),('gran2','c',.18,1.18,.26),('n9','n',.16,1.21,.20),('n10','n',.20,1.17,.30)]
+O=[('n1','n',0,1.15,.36),('n2','n',.16,1.19,.26),('boss','c',.50,1.06,.6),('n3','n',.34,1.27,.18),('auntie','c',.12,1.12,.30),('n4','n',.14,1.27,.18),('cousin1','c',.08,1.18,.36),('n5','n',.06,1.12,.4),('cousin2','c',.10,1.08,.4),('n6','n',.14,1.31,.15),('sister','c',.24,1.14,.35),('n7','n',.12,1.23,.2),('gran1','c',.16,1.18,.34),('n8','n',.12,1.25,.2),('gran2','c',.14,1.25,.24),('n9','n',.12,1.25,.2),('n10','n',.14,1.23,.25)]
 def one(k):
     n,t,_,tp,kp=O[k];src=f'j/B_{n}_1.wav' if t=='n' else f'j/{n}_1.wav';subprocess.run([sys.executable,'/home/user/Hue-Hem/skill/one-take-story/scripts/tighten.py',f'j/T_{n}.wav',str(tp),str(kp),src],check=True,stdout=subprocess.DEVNULL)
 if __name__=='__main__':
