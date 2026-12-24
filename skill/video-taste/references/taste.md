@@ -169,4 +169,4 @@ seem to disagree, follow the quote.
   Rules: people follow `one-take-story/references/character_animation.md`. A short movement test and Divya's yes come before any full film. Free and open-source tools wherever possible.
 
 - 24 Dec 2026, walk test and narrator sample: "The walk test is perfect. The narrator sample is great, the variation in the voice. However, the pacing needs to be a bit more quick. And speed."
-  Rules: this whole-pose movement is the standard for people. Keep the Bella voice's variation, and tell it quicker, about 180 words a minute with pauses, by shortening pauses before speeding up words.
+  Rules: this whole-pose movement is the standard for people. Keep the Bella voice's variation, and tell it quicker, by shortening pauses before speeding up words. Divya then picked narrator B: about 205 words a minute with pauses.

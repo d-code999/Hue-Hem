@@ -29,7 +29,7 @@ Give a clue every 8 to 10 seconds. If a stretch adds no clue, laugh or trouble, 
 ## How it is said
 Sample direction for the free voice (Qwen3-TTS voice design, `pipelines/one_take/audio/`):
 *A warm woman in her thirties, low, smooth and dry. She knows how it ends and is enjoying keeping it from you.*
-- About 180 words a minute, pauses included (Divya, 24 Dec 2026: 150 was too slow). Shorten the pauses first, then lift the tempo a little with pitch untouched: `scripts/tighten.py out.wav 1.06 0.58 line1.wav line2.wav`. The pause before the turn stays the longest.
+- About 205 words a minute, pauses included (Divya picked narrator B, 24 Dec 2026: 150 was too slow). Shorten the pauses first, then lift the tempo a little with pitch untouched: `scripts/tighten.py out.wav 1.13 0.42 line1.wav line2.wav`. The pause before the turn stays the longest.
 - Full second of air before the reveal and after the turn. No music in that second.
 - Down at the end of a sentence. Up only on the question.
 - The funny line is thrown away, never sold.

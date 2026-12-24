@@ -1,6 +1,18 @@
 # Learning log
 One entry before every new video. Newest first.
 
+## 24 Dec 2026, for "Something is moving inside her jacket"
+**Studied:** YouTube searches on the Chanel chain, hidden clothing details, how clothes hang.
+**Saw:** "CHANEL'S HIDDEN CHAIN" 3.6M views but only 6 likes per 1,000. Its top comments bring what the video left out: a hotel sews sand into bedspreads, it's any dressmaker's trick, the Queen had weights. Plain "5 things about the Chanel jacket" has 25 thousand.
+**One thing this film does differently:** the chain is a mystery first (it moves, it clinks, two wrong guesses), and the viewer leaves with a use for their own skirt.
+**Did it help?** Fill in after posting.
+
+## 24 Dec 2026, for "The photo she keeps deleting"
+**Studied:** 21 Shorts on mirror versus camera and their comments.
+**Saw:** a huge subject: 24M, 9.4M, 5.1M, 3.1M, 2.7M. The same subject also has videos at 1,500. Two of the biggest comments under two of the top videos (32 thousand and 18 thousand likes) joke that the video called everyone ugly.
+**One thing this film does differently:** it is kind. One girl, one photo, and a friend who loves the face she deletes.
+**Did it help?** Fill in after posting.
+
 ## 24 Dec 2026, for "The hotel that said no to jeans"
 **Studied:** the reference channel's 22 Shorts, then YouTube searches for jeans facts and animated fashion stories.
 **Saw**
