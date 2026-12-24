@@ -1,0 +1,5 @@
+// node render.js stills t1,t2 dir | part k n dir fps
+const {chromium}=require('playwright'),fs=require('fs'),H=__dirname;(async()=>{const[m,a,b,c,f]=process.argv.slice(2);const br=await chromium.launch(),p=await br.newPage({viewport:{width:1080,height:1920}});
+p.on('pageerror',e=>{console.error('ERR',e.message);process.exit(1)});p.on('console',q=>console.log(q.text()));await p.goto('file://'+H+'/film.html');await p.evaluate(d=>init(d),JSON.parse(fs.readFileSync(H+'/timing.json')));await p.evaluate(()=>render(0));await p.evaluate(()=>document.fonts.load('700 74px Jo'));await p.waitForTimeout(150);
+const shot=async(t,o)=>{await p.evaluate(t=>render(t),t);await p.screenshot({path:o,type:'jpeg',quality:93})};
+if(m=='stills'){for(const t of a.split(','))await shot(+t,`${b}/s_${(+t).toFixed(2).padStart(5,'0')}.jpg`)}else{const k=+a,n=+b,fps=+f,D=await p.evaluate(()=>END),N=Math.round(D*fps);for(let i=k;i<N;i+=n)await shot(i/fps,`${c}/f_${String(i).padStart(5,'0')}.jpg`);console.log(k,'done of',N)}await br.close()})()

@@ -60,3 +60,10 @@ Followers 152. Only one new post since 17 Dec.
 - Film v3: 81.3 s, new middle where the flaw becomes the ad, 0 fail/2 warn. Awaiting verdict.
 - Film v4: 87.4 s, added why buyers wanted it (new pattern every wash). 0 fail/2 warn. Awaiting verdict.
 - 23 Dec: share research done (45 Shorts, 4,283 comments, 31 TikTok share counts); skill `made-to-share` added; week plan v3 proposed; Palessi dropped.
+
+## 24 Dec 2026: new story style from Divya's reference
+- Skill `one-take-story` added, with `tools/learn_first.py` and a learning log. Engine started in `pipelines/one_take/`.
+- Three scripts rewritten in that style (denim, mirror, Chanel chain): `pipelines/hemhouse/wardrobe_secrets/scripts.md`. PROPOSED. About 90, 79 and 75 s at 155 words a minute, over the 35 to 55 s Gate.
+- The reference recording had no sound, so its voice was not studied.
+- Walk test (Divya's 5-second request) rendered: `pipelines/one_take/walk_test/preview/`. Planted feet move 0.0 cm, limbs keep their length within 0.6%, motion review 0 warnings. Redone once in-house for feet, eyes, sideburn. Awaiting Divya's verdict; no full film until then.
+- Not built yet: lip-sync on the new figure, sitting, gestures, two people together.

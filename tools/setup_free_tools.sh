@@ -25,6 +25,14 @@ if [ "${WITH_HEAVY:-0}" = "1" ]; then
   pip install -q whisperx demucs >/dev/null 2>&1 && log "whisperx+demucs ok" || log "whisperx/demucs FAILED"
 fi
 bash "$(dirname "$0")/install_studio_skills.sh" || log "studio skills FAILED"
+# Hand-drawn film skill (MIT): whole-pose drawing, onion skins, motion review. Pinned to the commit we read.
+HDF="$HOME/.claude/skills/hand-drawn-film"; HDF_REV=c4e600c
+if [ ! -e "$HDF" ]; then
+  T=$(mktemp -d); (git clone -q https://github.com/anzal1/hand-drawn-film "$T/h" && git -C "$T/h" checkout -q "$HDF_REV" && mkdir -p "$HOME/.claude/skills" && rm -rf "$T/h/.git" && cp -r "$T/h" "$HDF" \
+    && cd "$HDF/scripts" && npm ci --no-audit --no-fund --ignore-scripts) >/dev/null 2>&1 && log "✓ hand-drawn-film" || log "✗ hand-drawn-film"
+fi
+# The cloud runs as root, where Chrome needs --no-sandbox: CHROME=~/.local/bin/film-chrome node render.mjs film.html
+if [ -x /opt/pw-browsers/chromium ] && [ ! -e "$HOME/.local/bin/film-chrome" ]; then mkdir -p "$HOME/.local/bin"; printf '#!/bin/sh\nexec /opt/pw-browsers/chromium --no-sandbox "$@"\n' > "$HOME/.local/bin/film-chrome"; chmod +x "$HOME/.local/bin/film-chrome"; fi
 bash "$(dirname "$0")/../skill/cinematic-audio-director/scripts/setup.sh" >/dev/null 2>&1 && log "✓ narration voice (Kokoro, offline)" || log "✗ narration voice: run skill/cinematic-audio-director/scripts/setup.sh to see why"
 for c in yt-dlp scenedetect auto-editor youtube-comment-downloader manim; do command -v $c >/dev/null && log "✓ $c" || log "✗ $c"; done
 python3 -c "import trendspyg, faster_whisper, rembg" 2>/dev/null && log "✓ trendspyg faster_whisper rembg" || log "✗ a python import failed"

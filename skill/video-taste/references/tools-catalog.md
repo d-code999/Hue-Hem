@@ -84,7 +84,9 @@ Scanned with SkillSpector 2.14 (static checks, no code run) and read by hand.
 | LottieFiles/motion-design-skill | ✅ installed. MIT, text only. Scan 30/100: two "memory" warnings are false alarms (tables that say "state change") |
 | jtydhr88/screenwriting-skills | ideas only, in `character-acting`. MIT covers the author's own text, not the many book quotes; written in Chinese |
 | mromidev/claude-animated-shorts | ideas only, in `character-acting`. MIT, but the scan flagged its build scripts (96/100, partly files it couldn't parse), so nothing was installed or run |
-| buildwithhanif/claude-animation-skill | not installed: MIT, overlaps what we have |
+| buildwithhanif/claude-animation-skill | read in full 24 Dec 2026, not installed: MIT; its people are jointed puppets, so only its timing advice is used |
+| anzal1/hand-drawn-film | ✅ installed as a personal skill 24 Dec 2026, commit c4e600c, MIT, scripts read by hand, 20 of 20 self-tests pass. Needs `CHROME=~/.local/bin/film-chrome` in the cloud |
+| mocap.cs.cmu.edu (BVH mirror una-dinosauria/cmu-mocap) | ✅ free to use, credit it: 2,500 recorded human movements used as drawing reference |
 | riponcm/CharAI | not reviewed: access was refused in this session |
 | claude-standup-skills | skipped: imitates real comedians |
 | Chatterbox Turbo, Orpheus, Maya1, Dia (voices with laughs and gasps) | 23 Dec: Chatterbox and Chatterbox Turbo do run here (see below); the rest not tried |
@@ -97,4 +99,7 @@ Scanned with SkillSpector 2.14 (static checks, no code run) and read by hand.
 | Maya1, Dia2, Orpheus | licences listed as Apache 2.0, not tried |
 | Narration skills by guia-matthieu, leegonzales, yonatangross | not reviewed: access was refused in this session |
 | tell-it-like-a-friend | ✅ ours, written from Divya's note, the Edinburgh study and The Moth's advice |
+| one-take-story | ✅ ours, studied frame by frame from the reference Short Divya sent on 24 Dec 2026 |
+| tools/learn_first.py | ✅ ours, free: best Shorts for a topic, likes per 1,000 views, top comments |
+| Jost Bold (caption font) | ✅ SIL Open Font License, `brand/fonts/Jost-700.woff2` |
 | made-to-share | ✅ ours, written from 4,283 YouTube comments, 31 TikTok share counts and three sharing studies |
