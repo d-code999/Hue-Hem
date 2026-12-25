@@ -1,5 +1,5 @@
 # Indigo v2: told so a five-year-old can follow (25 Dec 2026). Waiting for Divya
-About 90 seconds, 165 to 170 words a minute (v1 was about 205). (Brackets) = a character speaking.
+About 1 min 40 s (estimate: 265 words plus pauses), 165 to 170 words a minute (v1 was about 205). (Brackets) = a character speaking.
 **The whole story in one breath:** rich men were unfair to farmers, somebody wrote it down, a priest shared it, the priest went to jail and didn't say who wrote it, and it was the postman beside him all along.
 
 | # | We hear | We see | Leads to the next because |
