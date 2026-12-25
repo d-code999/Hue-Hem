@@ -1,6 +1,6 @@
 """Indigo, 10.33 s to the end. VOICE=voice.wav python film.py SHOT OUT scale% first last step (drawing numbers of the whole film, 12 a second)"""
 from people import *
-SHOT=sys.argv[1]; FPS=12
+SHOT=sys.argv[1]; FPS=12; MEGA=True
 CUT=dict(field=(10.33,16.42),desk=(16.42,21.92),court=(21.92,33.08),cell=(33.08,35.38),school=(35.38,39.05),stage=(39.05,42.78),jeans=(42.78,47.86),tia=(47.86,55.16),stamp=(55.16,58.36))
 s=reset(1080,1920); random.seed(11); s.world.color=(.32,.32,.40); cam=camera(52); SET={}
 LOOK=dict(shadow=[.50,.40,.66],far=[2.0,4.5],fart=[.98,.78,.60],fara=.35,near=2.0,ray=0,vig=.34)
@@ -215,7 +215,7 @@ def s_stage():
     box((0,2.0,.62),(4,1.6,.36),WOOD,bev=.01); box((0,1.17,.70),(4,.04,.24),'#7c4028',bev=.01)
     for i in range(-5,6): ell((i*.24,1.14,.84),(.05,.03,.045),'#ffe9b0')
     for sx in(-1,1): box((sx*.98,1.10,1.5),(.24,.12,2.6),BRASS,bev=.02); lathe((sx*.98,1.02,.6),[(.09,0),(.08,1.6)],'#f1dfba',folds=0)
-    box((0,1.05,2.20),(2.4,.12,.34),'#a3324f',bev=.03); box((0,.98,2.20),(1.24,.03,.24),IVORY,bev=.02); text('NIL DARPAN',.150,(0,.96,2.20),'#a3324f')
+    box((0,1.05,2.20),(2.4,.12,.34),'#a3324f',bev=.03); box((0,.98,2.20),(1.24,.03,.24),IVORY,bev=.02); text('THE INDIGO MIRROR',.112,(0,.96,2.20),'#a3324f')
 def d_stage(t):
     o=float(K(t,(39.9,0),(40.75,1)))
     for sx in(-1,1):
@@ -289,7 +289,7 @@ def d_tia(t):
     drop=float(np.clip((t-last)/.22,0,1)); drop=1-(1-drop)**3
     def dr(u,v): q=2*u-1; V=v*(.25+.75*drop); return Vector((q*(.27+.03*v),-.135+.16*q*q-.045*sin(V*2.6)-.014*sin(u*26+v*2)*v,1.105+sh+.085*q*q-V*(.36-.06*q*q)))
     surf('drape',dr,80,36,col)
-    shout=mouthed(t,53.35,54.75,1.0) if t>53.3 else 0
+    shout=mouthed(t,53.35,54.75,1.0) if t>53.3 and MEGA else 0
     head('tia',p,a,K(t,(47.8,(0,.05)),(48.1,(0,-.9)),(48.45,(.0,.05)),(48.7,(0,-.9)),(49.0,(0,.05)),(50.1,(0,.05)),(50.3,(.7,-.4)),(51.0,(.7,-.4)),(51.2,(0,.05)),(52.7,(0,.05)),(53.4,(.0,.05))),max(blink(t,48.05,48.66,49.8,51.15,52.6,53.3),float(K(t,(47.8,.28),(48.9,.3),(49.2,.02),(50,.14),(54,.12)))),float(K(t,(47.8,.3),(48.7,.2),(49.2,1.3),(50.0,.6),(51.4,.9),(53.6,1.2),(55,.7))),float(K(t,(47.8,.5),(48.9,.7),(49.2,-.4))),float(K(t,(47.8,-.3),(48.9,-.6),(49.25,1.2),(55,1.3))),max(shout,float(K(t,(49.05,0),(49.3,.6),(50.1,.35),(51.0,.4),(52.6,.3),(53.3,.2)))),skew=float(K(t,(48.5,.45),(49,.45),(49.2,0))))
     coat='#efe6dc'
     if 49.95<t<51.75:   # the phone
@@ -303,7 +303,7 @@ def d_tia(t):
         envelope(P,(0,.05-u*4,u*5),False,.95); W=P+Vector((.125,.03,-.07)) if t<52.95 else Vector((.20,-.36,1.05)); arm('tia',0,.02,1,W,(-.35,.05,.93) if t<52.95 else (.4,-.7,.4),(0,-1,0),coat,sh=sh,w=.92,curl=.12)
     if 51.6<t<52.6:   # one finger: follow
         fk=float(K(t,(51.6,0),(51.85,1),(52.35,1),(52.6,0))); arm('tia',0,.02,-1,Vector((-.22,-.24,.80)).lerp(Vector((-.17,-.36,1.02)),fk),(.10,-.25,1),(-.2,1,0),coat,sh=sh,w=.92,curl=1.1,point=True,inward=(1,0,0))
-    if t>53.25:   # never stays quiet
+    if t>53.25 and MEGA:   # never stays quiet
         m=float(K(t,(53.25,0),(53.5,1),(54.7,1),(55.0,0))); P=Vector((.16,-.30,.80)).lerp(Vector((.03,-.235,1.205)),m); E=empty(P,(.0,.0,.22)); s2=1+.06*shout
         surf('horn',lambda u,v:(lambda r,yy:Vector((r*cos(2*pi*u),yy,r*sin(2*pi*u))))((.022+.085*v**1.6)*s2,-.20*v),50,16,'#e8503a',E,wrap=True); T=np.linspace(0,2*pi,40); tube([(.107*s2*cos(b),-.20,.107*s2*sin(b)) for b in T],.007,IVORY,E); ell((0,-.12,0),(.055,.004,.055),'#7a1f22',E); tube([(0,-.04,-.03),(0,-.045,-.10)],.013,INK,E)
         arm('tia',0,.02,1,P+Vector((.040,.0,-.125)),(-.30,-.1,.9),(0,-1,0),coat,sh=sh,w=.92,curl=1.0)

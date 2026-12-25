@@ -1,31 +1,31 @@
-# Indigo: the priest and the post office. Ready to post (58 s, 9:16)
-Status: waiting for Divya's look at the full film.
+# Indigo, the simple version: ready to post (2 min 31 s, 9:16)
+Status: waiting for Divya's look at the full film. Replaces the 58 s version, which was never posted.
 
 ## YouTube title (pick one)
-1. **A Priest Mailed This Play. It Put Him in Jail.** (recommended: person + strange act, and true)
-2. He Used the Government's Own Envelopes Against Them
-3. The Color People Went to Jail For
+1. **This Blue Put a Priest in Jail** (recommended: short, strange and true)
+2. Why Farmers Went Hungry for the Color of Your Jeans
+3. He Wrote a Play About Blue. Then He Hid His Name.
 
 ## Description / caption (copy all)
 ```
-Send this to the friend who never stays quiet 💙
+Send this to the friend who always stands up for you 💙
 
-Calcutta, 1861. A priest named James Long published a play about the indigo planters. It was called Nil Darpan, and nobody had signed it. Copies went out through a government office. He was fined 1,000 rupees and jailed for a month, and a young man named Kaliprasanna Singha paid the fine in court. The writer was Dinabandhu Mitra, who worked for the post office and had once been a pupil at Long's school.
+Long ago, blue came from a plant called indigo. In Bengal, British planters lent farmers money and made them grow it on land where they wanted to grow rice. The pay was so low that the loan never ended.
 
-That blue is indigo, like the colour of your jeans (today it is mostly made in factories).
+In 1860 a post office worker, Dinabandhu Mitra, wrote a play about it: Nil Darpan, "The Indigo Mirror". He left his name off. A priest, James Long, published it in English in 1861 and copies went out by post. He was fined 1,000 rupees and jailed for a month. A young man, Kaliprasanna Singha, paid the fine. The writer had once been a pupil at Long's school.
 
-Scenes, faces and jokes are imagined. Two rupees becoming 161 is one case raised in the British Parliament in 1861, and the planters' side disputed it.
+What to know: scenes, faces and jokes are imagined, and the farmer stands for many. The one field and the coins are a simple picture of the debt, not exact prices. Indigo was usually forced on part of a farmer's land, not all of it. Two rupees growing to 161 is one case raised in the British Parliament in 1861, and the planters' side disputed it. Today the blue in jeans is mostly made in factories.
 
-What's a blue that's really yours: navy, sky, teal or royal? Find it at huenhem.com
+Which blue makes you glow: navy, sky, teal or royal? Find it at huenhem.com
 
-Sources: trial record of Rev. James Long (1861); Hansard, 19 April 1861; Banglapedia; INFLIBNET.
+Sources: Nil Darpan (Project Gutenberg); trial record of Rev. James Long (1861); Hansard, 19 April 1861; Banglapedia; INFLIBNET.
 
 #indigo #fashionhistory #indianhistory #denim #colouranalysis
 ```
 Pinned comment: **Did you spot him in the first scene?** (the postman)
 
 ## After posting
-Send the Short's own "stayed to watch" at 24 and 48 hours. Compare with 44.8%.
+Send the Short's own "stayed to watch" and average time watched at 24 and 48 hours. It is much longer than the jeans Short, so look at where people leave, not only at the percentage.
 
 ## Gate, short answers
-Hook: man hiding behind an envelope, "A priest", voice from the first moment · stakes: bars on "jail" at 2.2 s · question: who wrote it, answered at 38 s · one new thing every 2 to 4 s · share line names a friend · loop: the last envelope leads back to the first · facts: `hemhouse/wardrobe_secrets/scripts_indigo_khaki.md` · made in our own code, no AI images, no outside clips · a few captions sit lower than the usual line, at 73 to 77% of the height, to keep faces and props clear.
+Hook: a priest hiding behind an envelope, "a secret", jail bars at 3 s · why it matters: one family, one field, three bowls · question: who wrote it, answered at 1:50 · indigo in every part of the story · share line names a friend · loop: the postman's "Shhh" leads back to the first envelope · facts: `hemhouse/wardrobe_secrets/script_indigo_v4_why.md` · made in our own code, no AI images, no outside clips.
