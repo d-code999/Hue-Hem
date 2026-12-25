@@ -1,4 +1,4 @@
-# Indigo v3: the blue runs through every scene (25 Dec 2026). Waiting for Divya
+# Indigo v3: the blue runs through every scene (25 Dec 2026). REPLACED by script_indigo_v4_why.md
 About 2 min 20 s (estimate: 373 words plus pauses). Pace 165 to 170 words a minute. (Brackets) = a character speaking. Replaces v2.
 **In one breath:** everybody wanted blue, so rich men made farmers grow blue instead of food; a postman wrote a play about it, a priest shared it, and the priest went to jail without saying who wrote it.
 
