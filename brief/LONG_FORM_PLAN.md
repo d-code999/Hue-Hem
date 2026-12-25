@@ -1,4 +1,17 @@
-# First long video, new pick (25 Dec 2026). PROPOSED, waiting for Divya
+# First long video, third pick (25 Dec 2026). PROPOSED, waiting for Divya
+**Pick:** "He Paid ₹79 to Look Fair. Then He Took Them to Court." 8 to 10 min, 16:9. A true underdog story.
+**Facts so far (press only; get the court order before scripting: CC/53/2013, Nikhil Jain vs Emami Ltd, Delhi Central district consumer commission):**
+- Oct 2012: buys a men's fairness cream for ₹79 after an advert promising results in three weeks; uses it, sees no change (his claim). His brother Paras, a 2nd-year law student, helps him complain (Better India).
+- 2015: they win. May 2017: State Commission sets it aside, sends it back for a fresh hearing (Legally India).
+- Dec 2024: they win again. ₹15 lakh punitive: ₹14.5 lakh to the state consumer welfare fund, ₹50,000 to him, plus ₹10,000 costs (Social Samosa).
+- Company's side, must be on screen: denied everything; said product was tested and met the rules; said there was no valid receipt or expert proof.
+- UNKNOWN: any appeal or stay after Dec 2024. Check before scripting. Never say the cream is harmful or a "scam". Ruling was about misleading ads and pack instructions.
+**Demand (public YouTube search, 25 Dec 2026):** "I Took India's Favourite Beauty Products to Court" 2,892,202 in 9 months; "The Hidden Danger of Fairness Creams" 1,739,455 in 4 weeks; "Why Indians are still OBSESSED with white skin" 1,089,393. On this case: Hindi news 101,003 (4:14) and 5,058. No English story film found.
+**Turn:** the pack told him his skin was the problem. **Ending:** colour that suits you, not a new colour of you; the app.
+**Other angles checked:** Krishna means "dark", why is he painted blue (this year's videos about 2,500 views; faith, needs great care). White shop dummies in India (no facts found).
+
+---
+# (turned down by Divya 25 Dec: "No something different but can be around Indian skin colour")
 **Pick:** "Who Said Brown Girls Can't Wear Yellow?" Tia hunts for whoever made the rule. 8 to 10 min, 16:9.
 **Why the change:** muslin (below) was picked on two hits that are 2 and 5 years old. Muslin uploads from small channels in the last year have 231, 153, 111, 10 and 5 views. Calico-ban videos: 733 at best.
 
