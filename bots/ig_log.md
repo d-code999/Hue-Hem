@@ -61,3 +61,6 @@ Windsor paused all reads (free plan: 1 account; 2 connected). vidIQ can read hue
 - QA: Colour Truth #2 v2 8/10 and Colour Truth #3 v4 8/10 (both provisional, MP4s not seen by the head). Both ready for Divya; keep them on different days.
 - Calendar facts corrected: 25-2 (the ducks were stolen by the pocket's owner) and 25-3 (68% of the water is cotton growing).
 - The 18 Dec patch was already on main: both commits match by patch-id (ab885dc, 65f3aa9), so git am was not run.
+
+## 25 Dec 2026: daily trend trigger (fired 2:47 pm IST)
+- Nothing made. Today's plan: handover mode, both Colour Truth films finished and with Divya, render only from approved scripts (board: 0 approved). Pockets and jeans scripts await her yes.
