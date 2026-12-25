@@ -44,6 +44,8 @@ Open `references/forms.md`. Write the topic as a two-line pitch in **three forms
 
 **Before storyboarding, open `references/first_second.md` and pass its test.** More than half our viewers leave there.
 
+**The five-year-old test (Divya, 25 Dec 2026):** after one listen, can a stranger say who wants what, what went wrong and why each thing happened? A mystery may hide one answer. It may never hide the story. Rules: the 25 Dec 2026 entry in `video-taste/references/taste.md`.
+
 ## 5. The seven tests. One fail means rewrite, not polish
 1. **Stop:** cover everything but line one. Is there a question you can't answer?
 2. **Lose:** by second five, can you say what goes wrong if they fail?
