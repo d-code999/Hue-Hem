@@ -187,3 +187,4 @@ seem to disagree, follow the quote.
   0d. Explain a reason as one person living it, step by step, never as a list of reasons ("little more simple explanation").
   1. Before the script, tell the whole story in one plain sentence. 2. Start with what's wrong, then who cares. 3. Introduce every person before they do anything. 4. Join every scene with so, but, then or because, and carry one object across the cut. 5. Everyday words only. 6. Story films at 165 to 170 words a minute with a short breath between scenes; use up to about 1 min 40 s if the story needs it (replaces 205 for stories). 7. Someone who doesn't know the story must be able to tell it back before anything is drawn.
 
+  - Drawing note, 25 Dec: a sad face needs its eyebrows in plain sight, inner ends high, and round open eyes. Heavy lids with hidden eyebrows look angry. Check every sad face up close before sending.

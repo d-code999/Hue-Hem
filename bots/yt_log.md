@@ -62,3 +62,4 @@ Scripts proposed in `pipelines/hemhouse/wardrobe_secrets/scripts_indigo_khaki.md
 - 24 Dec, late: full indigo film (58 s) finished and sent to Divya. Pack: `pipelines/comic3d/indigo/POST_PACK.md`. Not posted.
 - 25 Dec: Divya on indigo v1: looks great, story too fast and hard to follow. Simple script v2 written (`pipelines/hemhouse/wardrobe_secrets/script_indigo_v2_simple.md`), waiting for approval.
 - 25 Dec: indigo script v4 recorded in Bella's voice (2:31), sent to Divya to hear before any drawing. `pipelines/hemhouse/wardrobe_secrets/voice/indigo_voice_v4.mp3`
+- 25 Dec: Divya approved the v4 voice ("Go ahead"). Twelve stills of the new scenes drawn and sent (`pipelines/comic3d/out/indigo_v4_new_scenes.jpg`, code `indigo/tale.py`). Next, after a yes: animate the full film to `indigo_voice_v4`.

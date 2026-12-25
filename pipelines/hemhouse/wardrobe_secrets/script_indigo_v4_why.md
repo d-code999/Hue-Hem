@@ -1,4 +1,4 @@
-# Indigo v4: why the blue hurt the farmers (25 Dec 2026). Script approved for recording by Divya 25 Dec; voice sent, waiting for their ear
+# Indigo v4: why the blue hurt the farmers (25 Dec 2026). Script and voice approved by Divya 25 Dec; stills sent
 About 2 min 30 s (estimate: 396 words plus pauses). Pace 165 to 170 words a minute. (Brackets) = a character speaking. Replaces v2 and v3.
 **In one breath:** everybody wanted blue, so rich men made farmers grow blue instead of food; a postman wrote a play about it, a priest shared it, and the priest went to jail without saying who wrote it.
 

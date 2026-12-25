@@ -30,12 +30,14 @@ def head(who,p,a=(0,0,0),look=(0,0),lid=.2,up=.4,fr=0,smile=0,op=0,skew=0,q=(0,0
     """p centre, a nod/tilt/turn, q lag of loose things"""
     C=CAST[who]; SK=C['skin']; HA=C['hair']; H=empty(p,a,sc); h=Head(H,SK,a=C['a'],b=C['b'],c=C['c'],jaw=C['jaw']); A=C['a']; style=style or who
     E=dict(priest=(.029,.0275),planter=(.026,.0235),judge=(.026,.023),tia=(.025,.0225)).get(who,(.0255,.0225)); ex=A*.43
+    sad=float(np.clip((-fr-.9)/.4,0,1)) if who in('farmer','son','daughter','writer') else 0   # sad: round open eyes, brows in plain sight, inner ends high
+    if lid<.6: lid=lid*(1-.85*sad)
     for sx in(-1,1):
         ell((sx*(A+.004),.004,-.012),(.018,.024,.033),SK,H)
         eye(h,sx*ex,.008,E[0]*wide,E[1]*wide,look,C['iris'],float(np.clip(lid,-.08,1)),sx,wing=.006 if who=='tia' else 0,w=1 if who=='tia' else .62)
         u=up+(skew*.5 if sx>0 else 0)
         if who in('priest','planter','judge'): brow(h,sx,ex+.004,.055,.032,u*.8,fr,.020,C['brow'])
-        else: brow(h,sx,ex+.002,.050 if who!='tia' else .060,.028,u,fr,.0115,C['brow'])
+        else: brow(h,sx,ex+.002,(.050 if who!='tia' else .060)-.008*sad,.028,u*(1-.95*sad),fr-.35*sad,.0115+.0015*sad,C['brow'])
         if who in('priest','planter','judge','farmer'):
             h.stroke([(sx*ex*.5,-.024),(sx*ex,-.031),(sx*ex*1.5,-.021)],[.001,.003,.001],'#7a4526' if who=='farmer' else '#c07a58',.0025,line=h.id); h.stroke([(sx*.028,-.050),(sx*.044,-.066),(sx*.045,-.084)],[.001,.0030,.001],'#7a4526' if who=='farmer' else '#b96f4e',.0025,line=h.id)
     k=C['nose']; tube([(0,-C['b']*.90,.018),(0,-C['b']*1.08-.006*k,-.010),(0,-C['b']-.026*k,-.032),(0,-C['b']-.004,-.046)],[.009*k,.012*k,.017*k,.010*k],SK,H,line=h.id)
