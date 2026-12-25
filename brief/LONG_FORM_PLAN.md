@@ -1,3 +1,29 @@
+# First long video, new pick (25 Dec 2026). PROPOSED, waiting for Divya
+**Pick:** "Who Said Brown Girls Can't Wear Yellow?" Tia hunts for whoever made the rule. 8 to 10 min, 16:9.
+**Why the change:** muslin (below) was picked on two hits that are 2 and 5 years old. Muslin uploads from small channels in the last year have 231, 153, 111, 10 and 5 views. Calico-ban videos: 733 at best.
+
+## Demand, public YouTube search, 25 Dec 2026 (long videos, about one year old or newer; views · channel size)
+- India and skin colour: 1,089,393 · 1.65M | 413,527 · 772K | 173,076 in 3 weeks · 2.9M | 155,401 · 691K | 94,421 · 58K | 10,365 · 43K. Older: 1,786,739 · 93K.
+- Colour analysis: 391,825 · 111K. Finding undertone for Indian skin, 1 year old: 260,833.
+- None of the results we saw joins the two (unfair rule + which colours do suit you). Search shows winners, so this is a clue, not proof.
+- Top comment on the 1.09M video (9,200 likes) says the people who need it will never watch it. That is our share line.
+
+## Story spine (every line needs a second source before scripting)
+1. Tia picks a yellow dress; an aunty says "not with your skin". Who made that rule?
+2. Suspect 1, the cream: launched 1975; advert where a daughter's darker skin costs her the job, protests 2003; renamed 2020.
+3. Suspect 2, the book: Color Me Beautiful, 1980. Critics say it put all people of colour in "Winter" (secondary source: READ THE BOOK).
+4. Suspect 3, older: marriage adverts, caste, empire. Not one villain; never say the British invented it.
+5. Twist: India already puts brides in turmeric yellow (haldi).
+6. Test: same face, same light, five yellows. One dulls, one glows. It was the shade, never the skin.
+7. What to do at home; the app; share line.
+Care: Colour Truth #1 (haldi) and #3 (same brown) touch this. Reuse at most one fact from each. No skin lightening on screen, ever. Colour analysis is a styling guide, not science.
+
+## Kept for later
+- "The Book That Copied India's Clothes": 1866, 700 real cloth samples, 18 volumes, made so British mills could copy them (LSE poster; registered designs 337083 and 339344, 1879). No long video found, so demand is unproven. Good second or third film.
+- "The last families who can make this saree": 1,042,236 in 3 months on a 168K channel. Needs real filming.
+
+---
+(earlier pick)
 # First long video (24 Dec 2026). PROPOSED, waiting for Divya
 **Pick:** "The Fabric Nobody Can Make Anymore", a hunt for Dhaka muslin. **Length:** 8 to 10 minutes, about 1,600 words. 16:9.
 
