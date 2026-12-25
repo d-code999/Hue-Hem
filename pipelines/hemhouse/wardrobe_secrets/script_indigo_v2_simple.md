@@ -1,5 +1,5 @@
 # Indigo v2: told so a five-year-old can follow (25 Dec 2026). Waiting for Divya
-About 1 min 40 s (estimate: 265 words plus pauses), 165 to 170 words a minute (v1 was about 205). (Brackets) = a character speaking.
+About 2 min 15 s (estimate: 349 words plus pauses), 165 to 170 words a minute (v1 was about 205). (Brackets) = a character speaking.
 **The whole story in one breath:** rich men were unfair to farmers, somebody wrote it down, a priest shared it, the priest went to jail and didn't say who wrote it, and it was the postman beside him all along.
 
 | # | We hear | We see | Leads to the next because |
@@ -14,13 +14,15 @@ About 1 min 40 s (estimate: 265 words plus pauses), 165 to 170 words a minute (v
 | 8 | Now the priest's in big trouble. He didn't write it. But he doesn't say who did. | Court, finger on his lips | The judge decides |
 | 9 | ("Guilty! Pay a thousand rupees, and go to jail for a month!") | Judge, hammer | Can anyone help? |
 | 10 | Then a young man stands up. ("I'll pay!") And he pays for everything. But the priest still has to go to jail. | Coins on the table, then the bars | So who was it? |
-| 11 | So, who wrote it? Remember the postman, right next to him? It was him! | Back to scene one. The camera slides from the priest to the postman | How do they know each other? |
-| 12 | Long ago, he was a boy in this priest's school. And the priest kept his secret. | Boy at his desk, priest behind him, boy grows into the postman | Did it work? |
-| 13 | And years later, people are buying tickets to see that play. | Theatre, crowd, the writer turns and smiles | What was that blue? |
-| 14 | That blue is called indigo. It's the blue of your jeans. Those farmers didn't get to choose. But you do. | Jeans slide away, the farmer behind them | So choose |
-| 15 | So choose a blue that makes you glow. Hue and Hem helps you find it. | Tia tries three blues | |
-| 16 | Follow for more stories, and send this to the friend who always stands up for you. | Envelope flies to the friend | |
-| 17 | And the postman? ("Shhh.") | He stamps an envelope, finger on lips, smiles | Back to "This priest has a secret" |
+| 11 | So, who wrote it? Remember the postman, right next to him? It was him! But why would a postman write a play? | Back to scene one. The camera slides from the priest to the postman | Good question: why? |
+| 12 | Because his job took him from village to village. And again and again, he saw farmers being hurt. ("Somebody has to tell people.") | He walks with his bag, village after village. The farmer from scene 4 sits by an empty bowl. The postman stops, takes out paper | So why hide his name? |
+| 13 | So he wrote it down. But his bosses were friends with those rich men. If they found out, he could lose his job. That's why he left his name off. | Same desk and hand as scene 5, now we see his face. Behind him his boss and the rich man laugh together. He covers the name line | Who knew? |
+| 14 | But the priest knew. Because long ago, that postman was a little boy in his school. And in court, he didn't say his name. | Boy at his desk, priest behind him, boy grows into the postman. Then the court again, finger on lips | Was it worth it? |
+| 15 | And the play? It didn't disappear. Years later, it's on a big stage. People buy tickets. And now everyone can see what happened to those farmers. | Theatre fills, curtain opens on the farmer with his two coins, the crowd goes quiet, the writer turns and smiles | What was that blue? |
+| 16 | That blue is called indigo. It's the blue of your jeans. Those farmers didn't get to choose. But you do. | Jeans slide away, the farmer behind them | So choose |
+| 17 | So choose a blue that makes you glow. Hue and Hem helps you find it. | Tia tries three blues | |
+| 18 | Follow for more stories, and send this to the friend who always stands up for you. | Envelope flies to the friend | |
+| 19 | And the postman? ("Shhh.") | He stamps an envelope, finger on lips, smiles | Back to "This priest has a secret" |
 
 ## Changed from v1
 - Starts at the start: the colour, the farmers, the unfairness. The priest comes back only when we know why he cares.
@@ -33,7 +35,10 @@ About 1 min 40 s (estimate: 265 words plus pauses), 165 to 170 words a minute (v
 Same sources as `scripts_indigo_khaki.md`. Care:
 - "Rich men made poor farmers grow it": the British planters in Bengal. Say so in the description.
 - "Doesn't say who did": safe. Never "refused" (his lawyer said he could name the writer if needed).
-- "Kept his secret" is our reading of that; the play was published without the writer's name.
+- Added 25 Dec after Divya asked for more context in 11 to 13. The writer (Dinabandhu Mitra) travelled for the postal department and saw the planters' cruelty; the Englishmen he served were friends of the planters and he feared for his position (Bankim Chandra Chattopadhyay's sketch of him; Banglapedia; Wikipedia).
+- "He could lose his job": a fear. He was not dismissed. Many people soon guessed the writer, so never say nobody knew.
+- "That's why he left his name off" is the usual reading, not his own words. "The priest knew" rests on his lawyer saying he could name the author. Never say he kept quiet because of the school.
+- The 1872 Calcutta staging was a commercial one, so "people buy tickets" is fair. The play did not end the unfairness by itself: never say it did.
 - He published the English version. "Prints it" is fine; never "wrote it".
 - One known copy reached a newspaper editor. The rich man's desk, the postman standing beside the priest, the tears and all jokes are imagined: keep "scenes imagined" on screen.
 - "It's the blue of your jeans": the colour. Description says today's is mostly made in factories.
