@@ -117,11 +117,11 @@ t(25,1,'C12',"Pink used to be for boys.","A 1918 trade magazine called it 'stron
   "Send to the guy who refuses to wear pink.","Guys: would you wear pink?","Colour analysis (men)","Live Science; Smithsonian via The Society Pages (Paoletti)","Not every family followed it; say so.")
 t(25,2,'D11',"Women's pockets once held two live ducks.","Then fashion took them away.",('stamp','1700s','Tie-on pockets'),'ms_hem',"Fake pockets are a design choice.",
   "Women's pockets used to be big enough to steal two live ducks.",
-  ["From about 1650 to the late 1800s, women wore separate tie-on pockets under their skirts (V&A).","Re-hook: court records list them stolen, one with two live ducks inside. Slimmer dresses made them vanish.","Payoff: check for real pockets before you buy. Fake pockets are a choice someone made."],
+  ["From about 1650 to the late 1800s, women wore separate tie-on pockets under their skirts (V&A).","Re-hook: a thief, Jane Griffiths, made off with a neighbour's two live ducks (V&A). As women's silhouettes changed, tie-on pockets fell out of favour.","Payoff: check for real pockets before you buy. Fake pockets are a choice someone made."],
   "Send to every girl whose jeans have fake pockets.","Real pockets: dealbreaker?","Scan & Decide · Style a piece","V&A, 'Women's tie pockets'","")
 t(25,3,'B6',"Stop washing your jeans after every wear.","One pair uses 3,781 litres of water in its life.",('number','3,781 L','per pair of jeans'),'tia',"I wash mine every time…",
   "One pair of jeans uses 3,781 litres of water over its life.",
-  ["Levi's 2015 life-cycle study of the 501: 3,781 L of water and 33.4 kg CO2e per pair; a large share comes from how we wash and dry them.","Re-hook: the freezer trick? Levi's own CEO reportedly called it an old wives' tale.","Payoff: spot-clean, air out, and wash cold and inside out only when needed."],
+  ["Levi's 2015 life-cycle study of the 501: 3,781 L of water and 33.4 kg CO2e per pair; 68% of the water is growing the cotton, and washing is the part you control.","Re-hook: the freezer trick? Levi's own CEO reportedly called it an old wives' tale.","Payoff: spot-clean, air out, and wash cold and inside out only when needed."],
   "Send to the friend who washes jeans after one wear.","How many wears before you wash yours?","Fabric care · Fabric library","Levi Strauss & Co. LCA (17 Mar 2015)","",True)
 t(25,4,'D12',"Polyester is younger than your grandmother.","Invented in 1941, in a Lancashire lab.",('stamp','1941','Lancashire'),'ms_hem',"Same plastic family as your water bottle.",
   "Polyester was invented in 1941.",

@@ -55,3 +55,9 @@ Followers 152 (+0). Reach on 23 Dec: 4; shares 0. No new post since 19 Dec. View
 
 ## 24 Dec 2026: daily trend trigger (fired 2:47 pm IST again)
 - Followed today's plan (handover mode, no new renders without an approved script): rendered Colour Truth #3 v4 from the head's scene.html fixes. /home/user/hueandhem/HueHem_ColourTruth03_SameBrown_v4.mp4, 63.2 s, pacing_qa 0/0. No new trend reel made.
+
+## 25 Dec morning: no Instagram numbers
+Windsor paused all reads (free plan: 1 account; 2 connected). vidIQ can read hue.hemapp for 5 credits; 2 are left and spending needs Divya's yes. Last reading: 152 followers, 24 Dec. Verdicts unchanged.
+- QA: Colour Truth #2 v2 8/10 and Colour Truth #3 v4 8/10 (both provisional, MP4s not seen by the head). Both ready for Divya; keep them on different days.
+- Calendar facts corrected: 25-2 (the ducks were stolen by the pocket's owner) and 25-3 (68% of the water is cotton growing).
+- The 18 Dec patch was already on main: both commits match by patch-id (ab885dc, 65f3aa9), so git am was not run.
