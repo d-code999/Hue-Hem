@@ -184,5 +184,6 @@ seem to disagree, follow the quote.
   0. A reveal needs its why: when we learn who did it, say why they did it, why they hid it, and what came of it (Divya on the postman: "need more context").
   0b. Explain every thing the story depends on the moment it appears: what it is, and why it matters to the people in it (Divya: "how does it relate to colour indigo", "what play was about"). The main object must be visible or named in every part, not only at the start and end.
   0c. Never say something "ruined" or "destroyed" people without the mechanism, step by step: what was taken, what they got, why they could not stop (Divya: "why indigo destroyed farmers, what was the reason?").
+  0d. Explain a reason as one person living it, step by step, never as a list of reasons ("little more simple explanation").
   1. Before the script, tell the whole story in one plain sentence. 2. Start with what's wrong, then who cares. 3. Introduce every person before they do anything. 4. Join every scene with so, but, then or because, and carry one object across the cut. 5. Everyday words only. 6. Story films at 165 to 170 words a minute with a short breath between scenes; use up to about 1 min 40 s if the story needs it (replaces 205 for stories). 7. Someone who doesn't know the story must be able to tell it back before anything is drawn.
 

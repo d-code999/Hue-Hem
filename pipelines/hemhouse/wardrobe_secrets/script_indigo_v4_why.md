@@ -1,5 +1,5 @@
 # Indigo v4: why the blue hurt the farmers (25 Dec 2026). Waiting for Divya
-About 2 min 35 s (estimate: 403 words plus pauses). Pace 165 to 170 words a minute. (Brackets) = a character speaking. Replaces v2 and v3.
+About 2 min 30 s (estimate: 396 words plus pauses). Pace 165 to 170 words a minute. (Brackets) = a character speaking. Replaces v2 and v3.
 **In one breath:** everybody wanted blue, so rich men made farmers grow blue instead of food; a postman wrote a play about it, a priest shared it, and the priest went to jail without saying who wrote it.
 
 | # | We hear | We see |
@@ -7,10 +7,10 @@ About 2 min 35 s (estimate: 403 words plus pauses). Pace 165 to 170 words a minu
 | 1 | This priest has a secret. And it's going to put him in jail. All because of a color. | Priest behind the envelope, postman beside him, bars drop. The seal on the envelope is blue |
 | 2 | This blue. It's called indigo. Long ago, it came from a plant. And everybody wanted to wear it. | Blue pours out of the envelope. Green leaves in water, a white cloth goes in and comes out blue |
 | 3 | So rich men made poor farmers grow it. ("More! More blue!") | Everyone in blue coats, coins for the rich man, then the farmer bent in the field |
-| 4 | But that blue ruined them. First, it took their food. The fields that grew rice for their children now had to grow blue. And you can't eat blue. | Rice bowls turn into blue plants one by one. A child looks into an empty bowl |
-| 5 | Then, it hardly paid. The rich man sells it for a pile of coins. The farmer gets... one. | Two hands on the table: a tall pile for the rich man, one coin rolls to the farmer |
-| 6 | So why not just stop? Because it was a trap. The rich man lends him two coins to start. ("Take it! It's only a loan.") But one coin can't pay back two. So the loan grows, and grows. Till he owes a hundred and sixty-one! | A friendly hand, two coins, the farmer looks unsure. The coins stack up round him like a wall, up to his chin |
-| 7 | And until he pays, he has to keep growing blue. No food. No money. No way out. | Blue plants close in round the wall of coins. The empty bowl, the one coin, the wall: three pictures on three words |
+| 4 | This farmer has one field. He grows rice in it, so his children can eat. | One small green field, rice bowls, children eating |
+| 5 | Then a rich man comes. ("No more rice. Grow blue! Here, I'll lend you two coins.") And the farmer can't say no. | The rich man's shadow falls over the bowls. Two coins drop into the farmer's hand |
+| 6 | So he grows blue. But you can't eat blue. Now his children are hungry. | The green field turns blue. The same bowls, empty |
+| 7 | And when he sells the blue, he gets one coin. Just one! ("But I gave you two. You still owe me. Grow more!") So he borrows again, to buy food. And he owes even more. Year after year, till he owes a hundred and sixty-one! And he can never stop. | One coin rolls over. The rich man's open hand wants two. The same field, hand and coin repeat faster, the pile rising each time to his chin |
 | 8 | Somebody sees this, and he writes a play. A happy family has rice, and fish, and a home. Then a rich man makes them grow blue. And they lose everything. | The page becomes a small paper stage. Paper family at dinner. Blue plants push up through the floor and the table empties |
 | 9 | He calls it The Indigo Mirror, so the rich men can see what they did. But he leaves off his own name. | The book cover is a mirror with a blue frame. Empty name line |
 | 10 | The priest reads it. ("Everyone has to see this!") So he prints it, and posts it, all over the country. | Priest wipes his eye, books, envelopes fly |
@@ -31,9 +31,9 @@ Sources in `scripts_indigo_khaki.md`, plus the play's own text (Project Gutenber
 - The play: a well-off farming family with rice, fish and a garden is made to grow indigo in its rice fields and is ruined; several die. We say "they lose everything". Never show the deaths.
 - Title: The Indigo Planting Mirror. "So the rich men can look, and see what they did" is our plain wording of it.
 - "You soak the leaves": the plant was steeped in vats, then beaten so the dye turned blue. Simplified.
-- "Now had to grow blue": planters forced it on part of the farmers' land. Not every farmer, not every field. Description says so.
+- "No more rice": planters forced it on part of the farmers' land. Not every farmer, not every field. Description says so.
 - Why it ruined them: planters wanted the best land, where farmers preferred rice; paid a low price; and gave loans up front that kept farmers bound to grow more (Wikipedia, Indigo revolt; study notes on NCERT Class 8 history ch. 3, seen in search, textbook itself not opened). The notes add that land could not be sown with rice after an indigo harvest.
-- "One coin" is a picture of the low price, not a figure. Never use "2.5% of the market price": thin source.
+- "One coin", "one field" and "buys food" are a simple picture of the trap: loan, low price, new loan. One coin is, not a figure. Never use "2.5% of the market price": thin source.
 - "So the loan grows" is the general trap; 161 is one man's case.
 - 2 rupees to 161 is one case raised in Parliament and disputed. Description says so.
 - Writer: travelled for the postal department, saw the cruelty, feared for his position (Bankim Chandra Chattopadhyay's sketch). Not dismissed. "So, no name" is the usual reading. "The priest knew" rests on his lawyer saying he could name the author.
