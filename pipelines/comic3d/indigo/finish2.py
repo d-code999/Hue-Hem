@@ -14,7 +14,7 @@ TXT={'n01':"this priest|has a secret|and it's going to|put him in *jail*|all bec
 'n18':"going from village|to village|he saw what|blue did|to those families|but his bosses|were friends|with the rich men|he could lose|his *job*|so, no *name*",'n19':"the priest knew|because that postman|was once|a little boy|in his *school*",'n20':"and years later|people buy tickets|to see his play|and now everyone|can see what|that blue|really *cost*",'n21':"it's the same blue|as your *jeans*|those farmers|didn't get to choose|but *you* do",
 'n22':"so choose the blue|that makes you *glow*|Hue and Hem|helps you find it",'n23':"follow for|more stories|and send this|to the friend|who *always*|stands up for you",'n24':"and the postman?"}
 # height by time (centre x): kept clear of faces, hands and the thing being shown
-Y=[(0,1290),(5.72,1330),(14.5,1420),(20.12,1450),(41.75,1450),(50.65,1450),(60.72,430),(63.7,1490),(71.8,1450),(77.0,1570),(79.45,1520),(81.2,270),(84.25,1450),(88.05,1250),(91.1,1430),(94.0,1260),(101.2,1240),(106.0,1290),(111.0,1480),(115.3,1485),(121.0,1500),(123.6,1410),(126.3,1480),(133.2,1250),(135.9,1190),(138.4,1300),(141.3,1235,300),(143.5,1350),(145.6,1440),(148.85,1500)]
+Y=[(0,1290),(5.72,1330),(14.5,1420),(20.12,1450),(41.75,1450),(44.4,1565),(50.65,1450),(60.72,430),(63.7,1490),(71.8,1450),(76.3,1570),(79.45,1520),(81.2,270),(83.8,270),(85.2,1450),(88.05,1250),(91.1,1510),(94.0,1260),(101.2,330),(103.5,1240),(106.0,1290),(111.0,1480),(115.3,1485),(121.0,1500),(123.6,1410),(126.3,1480),(133.2,1250),(135.9,1190),(138.4,1300),(141.3,1235,300),(143.5,1350),(145.0,1590),(145.75,1440),(148.7,330)]
 def caps():
     P=json.load(open(W.replace('words','plan'))); R=json.load(open(W)); C=[]; low=lambda x:''.join(c for c in x.lower().replace('hugh','hue') if c.isalnum())
     for id,s0,s1 in P:
@@ -26,7 +26,7 @@ def caps():
             else: st.append(s0 if not st else None); print('NOT HEARD',id,ph)
         for n,ph in enumerate(TXT[id].split('|')):
             a=st[n] if n else s0; b=st[n+1] if n+1<len(st) and st[n+1] else s1+.20; y=[z for z in Y if z[0]<=a+.05][-1]; C.append((a,b,('"' if id[0]!='n' else '')+ph)+tuple(y[1:]))
-    return C+[(150.33,151.7,'"Shhh',1500)]
+    return C+[(150.33,151.7,'"Shhh',330)]
 CAP=caps()
 if len(sys.argv)>5: [print(f'{c[0]:.2f}-{c[1]:.2f} y{c[3]} {c[2]}') for c in CAP]; sys.exit()
 FP=os.path.join(H,'../fonts/Jost-Bold.ttf')
@@ -41,7 +41,7 @@ def cap(im,t):
                 if w[-1]=='*' or w[-1] in '!?' and '*' in w[1:]: big=False
             W=lambda k:sum(ImageFont.truetype(FP,int((98 if g else 76)*k)).getlength(w+' ') for w,g in it); k=min(1,(830 if not cx else 520)/W(1))*(min(1,.80+(t-a)*2.6) if a else 1); x=((cx[0] if cx else 540)-W(k)/2)*sc+8*sc
             for w,g in it: f=ImageFont.truetype(FP,int((98 if g else 76)*k*sc)); d.text((x,y*sc),w,font=f,fill='#ff6a3d' if g else '#fff6e0' if say else '#ffb52e',anchor='ls',stroke_width=int(9*sc),stroke_fill='#1c1230'); x+=d.textlength(w+' ',font=f)
-    if t<138: d.text((48*sc,150*sc),'scenes imagined',font=ImageFont.truetype(FP,int(34*sc)),fill='#fbf1dc',stroke_width=int(4*sc),stroke_fill='#1c1230')
+    if t<138: d.text((48*sc,(325 if 120.6<t<123.9 or 126<t<133 else 95 if 133<=t<135 else 150)*sc),'scenes imagined',font=ImageFont.truetype(FP,int(34*sc)),fill='#fbf1dc',stroke_width=int(4*sc),stroke_fill='#1c1230')
     return im
 os.makedirs('/tmp/claude-0/s/503862990900/scratchpad/ind/cap',exist_ok=True); C='/tmp/claude-0/s/503862990900/scratchpad/ind/cap/'
 [os.remove(x) for x in glob.glob(C+'*.png')]
