@@ -61,3 +61,4 @@ Scripts proposed in `pipelines/hemhouse/wardrobe_secrets/scripts_indigo_khaki.md
 - 24 Dec, night: indigo opening (10.3 s, `pipelines/comic3d/out/indigo_opening_v1.mp4`, rebuilt from code) and Tia's movement test (5 s) sent to Divya. Waiting for the verdict before drawing the other 48 s.
 - 24 Dec, late: full indigo film (58 s) finished and sent to Divya. Pack: `pipelines/comic3d/indigo/POST_PACK.md`. Not posted.
 - 25 Dec: Divya on indigo v1: looks great, story too fast and hard to follow. Simple script v2 written (`pipelines/hemhouse/wardrobe_secrets/script_indigo_v2_simple.md`), waiting for approval.
+- 25 Dec: indigo script v4 recorded in Bella's voice (2:31), sent to Divya to hear before any drawing. `pipelines/hemhouse/wardrobe_secrets/voice/indigo_voice_v4.mp3`
