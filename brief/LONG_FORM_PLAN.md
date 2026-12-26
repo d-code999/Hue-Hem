@@ -1,7 +1,7 @@
-# First long video, third pick (25 Dec 2026). PROPOSED, waiting for Divya
+# First long video, third pick. CHOSEN by Divya 26 Dec 2026. Script v1 sent: `pipelines/hemhouse/long_79_rupees/script_v1.md`
 **Pick:** "He Paid ₹79 to Look Fair. Then He Took Them to Court." 8 to 10 min, 16:9. A true underdog story.
 **Facts so far (press only; get the court order before scripting: CC/53/2013, Nikhil Jain vs Emami Ltd, Delhi Central district consumer commission):**
-- Oct 2012: buys a men's fairness cream for ₹79 after an advert promising results in three weeks; uses it, sees no change (his claim). His brother Paras, a 2nd-year law student, helps him complain (Better India).
+- Oct 2012: buys a men's fairness cream for ₹79 after an advert promising results in three weeks; uses it, sees no change (his claim). His brother Paras helps him complain. (He was a 2nd-year law student in Nov 2015, not in 2012.)
 - 2015: they win. May 2017: State Commission sets it aside, sends it back for a fresh hearing (Legally India).
 - Dec 2024: they win again. ₹15 lakh punitive: ₹14.5 lakh to the state consumer welfare fund, ₹50,000 to him, plus ₹10,000 costs (Social Samosa).
 - Company's side, must be on screen: denied everything; said product was tested and met the rules; said there was no valid receipt or expert proof.

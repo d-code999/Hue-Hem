@@ -45,3 +45,9 @@ One entry before every new video. Newest first.
 - The reference Short opens on one giant face looking at us with a strange act in the first words. Our jeans film opens on a small sideways figure; our older ones on headlines, photos and calendars. (Two outside openings were seen. YouTube blocked the others.)
 **One thing this film does differently:** frame one is the priest's face, caught hiding behind his own envelope, and jail bars drop on the word "jail". First film drawn in the 3D comic look.
 **Did it help?** Compare its own "stayed to watch" with 44.8% after 24 and 48 hours.
+
+## 26 Dec 2026, for the first long video, "He Paid ₹79 to Look Fair"
+**Studied:** public pages for consumer-court videos. (YouTube refused the spoken words, so titles, views and comments only.)
+**Saw:** "I Took India's Favourite Beauty Products to Court" 2.9M; "CHEATED?! Consumer Case Top 5" 768K; "3 Rupee Bag Costs 9000" 112K. "Beauty Brands in Court" has 10. The hits have a person or an absurd small sum in the title; the flop has a subject. Under the 3-rupee one, viewers keep asking how to complain themselves.
+**One thing this film does differently:** the answer is on screen from the first second and the viewer is told to look for it. It also ends with what to do (bill, box, 1915).
+**Did it help?** Fill in after posting.

@@ -188,3 +188,6 @@ seem to disagree, follow the quote.
   1. Before the script, tell the whole story in one plain sentence. 2. Start with what's wrong, then who cares. 3. Introduce every person before they do anything. 4. Join every scene with so, but, then or because, and carry one object across the cut. 5. Everyday words only. 6. Story films at 165 to 170 words a minute with a short breath between scenes; use up to about 1 min 40 s if the story needs it (replaces 205 for stories). 7. Someone who doesn't know the story must be able to tell it back before anything is drawn.
 
   - Drawing note, 25 Dec: a sad face needs its eyebrows in plain sight, inner ends high, and round open eyes. Heavy lids with hidden eyebrows look angry. Check every sad face up close before sending.
+
+- **26 Dec 2026, long videos:** "it should be very well explanatory." Every idea the story needs (what a consumer court is, what an appeal is, why the fine is so big) gets one plain sentence and one everyday picture, such as the cake mix that never mentioned eggs, at the moment it matters.
+- **25 Dec 2026, long-video topics:** "Who said brown girls can't wear yellow" was turned down: "something different but can be around Indian skin colour". Chosen: one real person against a big company, told as a mystery.
