@@ -64,3 +64,9 @@ Windsor paused all reads (free plan: 1 account; 2 connected). vidIQ can read hue
 
 ## 25 Dec 2026: daily trend trigger (fired 2:47 pm IST)
 - Nothing made. Today's plan: handover mode, both Colour Truth films finished and with Divya, render only from approved scripts (board: 0 approved). Pockets and jeans scripts await her yes.
+
+## 26 Dec morning: no Instagram numbers (second day)
+Windsor reads are still paused (free plan: 1 account; 2 connected). vidIQ: 2 credits left, a read costs 5. Last reading: 152 followers, 24 Dec. Verdicts unchanged.
+- QA: no new drafts. Colour Truth #2 v2 and #3 v4 stay at 8/10 (provisional). Today's four calendar frames scored 4-6; fixes are in bots/daily_plan/2026-12-26.md.
+- 26-3 (79% of green claims) is on hold: the original ASCI study wasn't found. 26-1 sources strengthened (Banglapedia).
+- The 18 Dec patch was already on main: both commits match by patch-id (ab885dc, 65f3aa9), so git am was not run.

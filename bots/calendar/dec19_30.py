@@ -131,7 +131,7 @@ t(25,4,'D12',"Polyester is younger than your grandmother.","Invented in 1941, in
 t(26,1,'D6',"A man went to jail over a play about the blue in your jeans.","Bengal, 1861.",('stamp','1859-61','Bengal'),'ms_hem',"Indigo has a history.",
   "In 1861 a man went to jail for publishing a play about indigo.",
   ["1859-60: Bengal farmers refused to grow indigo under planters' coercive contracts.","Re-hook: Dinabandhu Mitra's play Nil Darpan exposed it. Rev. James Long, who published the English translation, was jailed for a month and fined ₹1,000; Kaliprasanna Singha paid the fine on the spot.","Payoff: next time you wear blue, remember who grew it."],
-  "Send to the friend who owns 12 pairs of jeans.","How many jeans do you own?","Colour combo","ThePrint (indigo history); 'Indigo revolt' (Wikipedia)","")
+  "Send to the friend who owns 12 pairs of jeans.","How many jeans do you own?","Colour combo","Banglapedia, 'Long, Rev. James' and 'Indigo Resistance Movement'; ThePrint (indigo history); 'Indigo revolt' (Wikipedia)","Don't claim today's denim uses Bengal indigo. Sources disagree on the translator; don't name one.")
 t(26,2,'S3',"'Round face = square frames' has no study behind it.","We looked.",('vs','Face shape','Fit + colour'),'tia',"So the rule is just… a rule?",
   "The most repeated glasses rule has no peer-reviewed study behind it.",
   ["We found no peer-reviewed study proving 'choose frames opposite to your face shape'.","Re-hook: research shows frames change how people read you; rimless glasses raised perceived trustworthiness (2011).","Payoff: start with face shape, then judge bridge fit, scale and colour against your skin."],
@@ -139,7 +139,7 @@ t(26,2,'S3',"'Round face = square frames' has no study behind it.","We looked.",
 t(26,3,'L8',"79% of green ad claims checked in India were misleading or exaggerated.","There are rules now. Here's how to spot it.",('number','79%','of claims checked (ASCI)'),'mr_markdown',"Eco! Green! Conscious!",
   "India's ad watchdog checked green claims. 79% didn't hold up.",
   ["ASCI's green-claims guidelines took effect in Feb 2024; its study found 79% of checked claims exaggerated or misleading.","Re-hook: the CCPA's Oct 2024 guidelines say 'green', 'eco' and 'sustainable' need evidence, and endorsers share responsibility.","Payoff: ask three things: what exactly, how much, and who verified it?"],
-  "Send to anyone who trusts 'eco' tags.","Drop an eco claim you've seen and we'll decode it.","Scan & Decide","Mongabay India (May 2024); KPMG on the CCPA guidelines (Dec 2024)","Don't accuse Indian brands; show the checklist.",True)
+  "Send to anyone who trusts 'eco' tags.","Drop an eco claim you've seen and we'll decode it.","Scan & Decide","Mongabay India (May 2024); KPMG on the CCPA guidelines (Dec 2024)","Don't accuse Indian brands; show the checklist. HOLD (26 Dec): 79% seen only second-hand (Mongabay quoting a lawyer; no sample size, no mention of fashion). Open the ASCI study before building.",True)
 t(26,4,'B7',"Why it looks different when it arrives.","Colour is the #2 reason clothes go back.",('swatch','On screen','In your room'),'tia',"I ordered coral. I got… salmon?",
   "You ordered coral and got salmon. Here's why.",
   ["In a Coresight survey (US), colour was behind 16% of apparel returns.","Re-hook: phone screens, studio lights and editing can shift colour. And even the right colour can be wrong for your undertone.","Payoff: check customer photos taken in daylight, and know your colours before you buy."],
