@@ -70,3 +70,6 @@ Windsor reads are still paused (free plan: 1 account; 2 connected). vidIQ: 2 cre
 - QA: no new drafts. Colour Truth #2 v2 and #3 v4 stay at 8/10 (provisional). Today's four calendar frames scored 4-6; fixes are in bots/daily_plan/2026-12-26.md.
 - 26-3 (79% of green claims) is on hold: the original ASCI study wasn't found. 26-1 sources strengthened (Banglapedia).
 - The 18 Dec patch was already on main: both commits match by patch-id (ab885dc, 65f3aa9), so git am was not run.
+
+## 26 Dec 2026: daily trend trigger (fired 2:47 pm IST)
+- Nothing made. Today's plan: approval first; no new scripts or renders until Divya picks (vegan leather / pockets / size chart). Colour Truth #2 and #3 are finished and with her.
